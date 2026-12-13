@@ -10,7 +10,7 @@
      "name": "Claude",
      "url": "https://claude.ai/",
      "color": "#1f6fb2",
-     "icon": "icons/t1.webp",
+     "icon": "icons/t1.svg",
      "desc": "AI-assistent van Anthropic voor schrijven, analyse, code en documenten."
     },
     {
@@ -18,7 +18,7 @@
      "name": "Gemini",
      "url": "https://gemini.google.com/",
      "color": "#0e7490",
-     "icon": "icons/t2.webp",
+     "icon": "icons/t2.svg",
      "desc": "AI-assistent van Google, gekoppeld aan Google-diensten."
     },
     {
@@ -26,7 +26,7 @@
      "name": "ChatGPT",
      "url": "https://chatgpt.com/",
      "color": "#0f8a7e",
-     "icon": "icons/t3.webp",
+     "icon": "icons/t3.svg",
      "desc": "AI-assistent van OpenAI."
     },
     {
@@ -34,7 +34,7 @@
      "name": "Perplexity",
      "url": "https://www.perplexity.ai/",
      "color": "#2f8a3a",
-     "icon": "icons/t4.webp",
+     "icon": "icons/t4.svg",
      "desc": "AI-zoekmachine die antwoorden geeft met bronvermelding."
     },
     {
@@ -42,7 +42,7 @@
      "name": "AI Chat HvA",
      "url": "https://aichat.hva.nl/",
      "color": "#a16207",
-     "icon": "icons/t5.webp",
+     "icon": "icons/t5c.webp",
      "desc": "AI-chatomgeving van de HvA voor medewerkers en studenten."
     },
     {
@@ -50,7 +50,7 @@
      "name": "Mistral",
      "url": "https://console.mistral.ai/home",
      "color": "#c2410c",
-     "icon": "icons/t6.webp",
+     "icon": "icons/t6.svg",
      "desc": "Console van Mistral AI: API-sleutels en modellen beheren."
     },
     {
@@ -58,7 +58,7 @@
      "name": "Glean",
      "url": "https://www.glean.com/",
      "color": "#b91c1c",
-     "icon": "icons/t7.webp",
+     "icon": "icons/t7.svg",
      "desc": "AI-zoek- en assistentplatform voor bedrijfskennis."
     }
    ]
@@ -72,20 +72,20 @@
      "name": "NotebookLM",
      "url": "https://notebooklm.google.com/",
      "color": "#1f6fb2",
-     "icon": "icons/t8.webp",
+     "icon": "icons/t8.svg",
      "desc": "Google-tool die vragen beantwoordt en samenvat op basis van je eigen bronnen."
     },
     {
      "id": "t9",
-     "name": "CE AI-Toolkit",
+     "name": "CE Toolkit",
      "url": "https://hva-ai-toolkit-tp29zyg.gamma.site/",
      "color": "#0e7490",
-     "icon": "icons/t9.webp",
+     "icon": "icons/t9.svg",
      "desc": "AI-toolkit voor Commerciële Economie (HvA), gemaakt in Gamma."
     },
     {
      "id": "t10",
-     "name": "AI voor Docenten",
+     "name": "AI Docenten",
      "url": "https://aivoordocenten.nl/",
      "color": "#0f8a7e",
      "icon": "icons/t10.webp",
@@ -104,7 +104,7 @@
      "name": "RankmyAI",
      "url": "https://www.rankmyai.com/",
      "color": "#a16207",
-     "icon": "icons/t12.webp",
+     "icon": "icons/t12c.webp",
      "desc": "Overzicht en ranglijsten van AI-tools."
     }
    ]
@@ -118,7 +118,7 @@
      "name": "ElevenLabs",
      "url": "https://elevenlabs.io/app/home",
      "color": "#1f6fb2",
-     "icon": "icons/t13.webp",
+     "icon": "icons/t13.svg",
      "desc": "AI-stemmen: tekst-naar-spraak en stemklonen."
     },
     {
@@ -126,7 +126,7 @@
      "name": "Good Tape",
      "url": "https://app.goodtape.io/tapes/new",
      "color": "#0e7490",
-     "icon": "icons/t14.webp",
+     "icon": "icons/t14c.webp",
      "desc": "Audio en video automatisch laten transcriberen."
     },
     {
@@ -134,7 +134,7 @@
      "name": "AssemblyAI",
      "url": "https://www.assemblyai.com/dashboard/home",
      "color": "#0f8a7e",
-     "icon": "icons/t15.webp",
+     "icon": "icons/t15.svg",
      "desc": "Dashboard van AssemblyAI: spraak-naar-tekst via API."
     }
    ]
@@ -148,15 +148,15 @@
      "name": "Cursor",
      "url": "https://cursor.com/",
      "color": "#1f6fb2",
-     "icon": "icons/t16.webp",
+     "icon": "icons/t16.svg",
      "desc": "Code-editor met ingebouwde AI."
     },
     {
      "id": "t17",
-     "name": "Google Antigravity",
+     "name": "Antigravity",
      "url": "https://antigravity.google/",
      "color": "#0e7490",
-     "icon": "icons/t17.webp",
+     "icon": "icons/t17.svg",
      "desc": "Ontwikkelomgeving van Google waarin AI-agents code schrijven."
     },
     {
@@ -164,7 +164,7 @@
      "name": "Lovable",
      "url": "https://lovable.dev/",
      "color": "#0f8a7e",
-     "icon": "icons/t18.webp",
+     "icon": "icons/t18.svg",
      "desc": "Webapps bouwen door in gewone taal te beschrijven wat je wilt."
     },
     {
@@ -172,15 +172,15 @@
      "name": "Framer",
      "url": "https://framer.com/",
      "color": "#2f8a3a",
-     "icon": "icons/t19.webp",
+     "icon": "icons/t19.svg",
      "desc": "Websites ontwerpen en publiceren zonder code."
     },
     {
      "id": "t20",
-     "name": "Glide · Create Apps",
+     "name": "Glide",
      "url": "https://go.glideapps.com/o/0",
      "color": "#a16207",
-     "icon": "icons/t20.webp",
+     "icon": "icons/t20.svg",
      "desc": "No-code apps maken op basis van spreadsheets of tabellen."
     },
     {
@@ -188,7 +188,7 @@
      "name": "GitHub",
      "url": "https://github.com/",
      "color": "#b91c1c",
-     "icon": "icons/t22.webp",
+     "icon": "icons/t22.svg",
      "desc": "Code opslaan, versiebeheer en publiceren (o.a. GitHub Pages)."
     },
     {
@@ -196,7 +196,7 @@
      "name": "Replicate",
      "url": "https://replicate.com/",
      "color": "#a21caf",
-     "icon": "icons/t23.webp",
+     "icon": "icons/t23.svg",
      "desc": "AI-modellen draaien via een API."
     }
    ]
@@ -218,7 +218,7 @@
      "name": "Venngage",
      "url": "https://venngage.com/",
      "color": "#0e7490",
-     "icon": "icons/t25.webp",
+     "icon": "icons/t25.svg",
      "desc": "Infographics en visuele rapporten maken."
     },
     {
@@ -226,7 +226,7 @@
      "name": "Pika",
      "url": "https://pika.art/",
      "color": "#0f8a7e",
-     "icon": "icons/t26.webp",
+     "icon": "icons/t26.svg",
      "desc": "Korte video's genereren met AI."
     }
    ]
@@ -240,7 +240,7 @@
      "name": "n8n",
      "url": "https://n8n.io/",
      "color": "#1f6fb2",
-     "icon": "icons/t27.webp",
+     "icon": "icons/t27.svg",
      "desc": "Workflows en koppelingen tussen apps automatiseren."
     },
     {
@@ -248,7 +248,7 @@
      "name": "Cloudflare",
      "url": "https://dash.cloudflare.com/",
      "color": "#0e7490",
-     "icon": "icons/t28.webp",
+     "icon": "icons/t28.svg",
      "desc": "Cloudflare-dashboard van het eigen account (o.a. Pages-hosting)."
     },
     {
@@ -256,7 +256,7 @@
      "name": "Bitwarden",
      "url": "https://vault.bitwarden.eu/",
      "color": "#0f8a7e",
-     "icon": "icons/t29.webp",
+     "icon": "icons/t29.svg",
      "desc": "Wachtwoordkluis (EU-server), webversie."
     },
     {
@@ -264,7 +264,7 @@
      "name": "Shortwave",
      "url": "https://www.shortwave.com/",
      "color": "#2f8a3a",
-     "icon": "icons/t30.webp",
+     "icon": "icons/t30.svg",
      "desc": "E-mailclient met AI voor Gmail."
     },
     {
@@ -272,7 +272,7 @@
      "name": "Link",
      "url": "https://link.com/nl",
      "color": "#a16207",
-     "icon": "icons/t31.webp",
+     "icon": "icons/t31.svg",
      "desc": "Link (van Stripe): opgeslagen betaalgegevens voor snel online afrekenen."
     }
    ]
@@ -283,34 +283,34 @@
    "tiles": [
     {
      "id": "t32",
-     "name": "Vergader-App (MemoMax)",
+     "name": "MemoMax",
      "url": "https://vergader-app.pages.dev/",
      "color": "#1f6fb2",
-     "icon": "icons/t32.webp",
+     "icon": "icons/t32.svg",
      "desc": "Eigen app: opnames per project, verslagen en actielijst."
     },
     {
      "id": "t33",
-     "name": "eGym → Garmin",
+     "name": "egym2garmin",
      "url": "https://tuguntke.github.io/egym2garmin/",
      "color": "#0e7490",
-     "icon": "icons/t33.webp",
+     "icon": "icons/t33.svg",
      "desc": "Eigen app: eGym-trainingen omzetten naar Garmin Connect."
     },
     {
      "id": "t34",
-     "name": "Garmin Connect: Import Data",
+     "name": "Garmin import",
      "url": "https://connect.garmin.com/app/import-data",
      "color": "#0f8a7e",
-     "icon": "icons/t34.webp",
+     "icon": "icons/t34.svg",
      "desc": "Activiteitsbestanden importeren in Garmin Connect."
     },
     {
      "id": "t35",
-     "name": "Afspraak plannen met Michael Tuguntke",
+     "name": "Afspraak",
      "url": "https://script.google.com/macros/s/AKfycbzEN1j3WmosyKCxlzf_hTj8omfIp6TxlTdTN1EdK98KGaZZm1YIU0KBxL7BcZKNXNSV/exec",
      "color": "#2f8a3a",
-     "icon": "icons/t35.webp",
+     "icon": "icons/t35.svg",
      "desc": "Boekingspagina om een afspraak met Michael in te plannen."
     }
    ]

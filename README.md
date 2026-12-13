@@ -8,17 +8,17 @@ Een persoonlijke startpagina met tegels in groepen, vergelijkbaar met Symbaloo, 
 ## Wat het doet
 
 1. Alle tegels staan op één pagina, in groepen met een kopje (bijvoorbeeld *AI-assistenten*, *Bouwen & code*). Kleine groepen staan naast elkaar.
-2. De tegels zijn zo groot mogelijk zolang alles op het scherm past, maximaal 96 pixels breed. Bij veel tegels worden ze kleiner, tot 48 pixels. Past het dan nog niet, dan scrol je.
-3. Elke tegel toont een logo en een korte beschrijving. Bij kleine tegels (onder 80 pixels) verdwijnt de beschrijving; die staat dan nog in de tooltip en telt mee bij het zoeken. Een klik opent de site in een nieuw tabblad.
+2. De tegels zijn zo groot mogelijk zolang alles op het scherm past, maximaal 104 pixels breed. Bij veel tegels worden ze kleiner, tot 56 pixels. Past het dan nog niet, dan scrol je.
+3. Elke tegel is een wit vlak met een groot logo en een korte naam eronder (Symbaloo-stijl). De beschrijving staat in de tooltip en telt mee bij het zoeken. Een klik opent de site in een nieuw tabblad.
 4. **Rechtsklik** op een tegel (op een telefoon: lang indrukken) opent direct het venster om de naam, de link, de beschrijving of het logo te wijzigen, ook buiten Bewerken.
 5. Het zoekveld zoekt in alle tegels. Met `/` spring je naar het zoekveld, Enter opent het eerste resultaat.
-6. Onder **Bewerken** voeg je tegels en groepen toe, wijzig je ze of verwijder je ze. Je kiest een kleur (de tegel krijgt daar een lichte tint van), een korte beschrijving, eventueel een eigen logo-adres, sleept tegels in een andere volgorde of naar een andere groep, en kunt een verwijdering ongedaan maken.
+6. Onder **Bewerken** voeg je tegels en groepen toe, wijzig je ze of verwijder je ze. Je kiest een kleur (gebruikt voor de letters als er geen logo is), een korte beschrijving, eventueel een eigen logo-adres, sleept tegels in een andere volgorde of naar een andere groep, en kunt een verwijdering ongedaan maken.
 
 In `links.json` heten groepen nog `themes`, zodat bestaande bestanden blijven werken.
 
 ### Logo's
 
-De logo's van de huidige tegels staan als bestanden in de map `icons/` van deze repo (overgenomen uit de Symbaloo-webmix). Die laden altijd, ook offline, en er gaat geen verzoek naar andere sites. In `links.json` staat dan bijvoorbeeld `"icon": "icons/t1.webp"`.
+De logo's van de huidige tegels staan als bestanden in de map `icons/` van deze repo (merklogo's als SVG uit de open pakketten simple-icons en LobeHub Icons, een paar uitsneden uit de Symbaloo-webmix, en lettertegels waar geen goed logo was). Die laden altijd, ook offline, en er gaat geen verzoek naar andere sites. In `links.json` staat dan bijvoorbeeld `"icon": "icons/t1.svg"`.
 
 Voor tegels zonder eigen logo haalt de pagina het logo rechtstreeks bij de site op: eerst `/apple-touch-icon.png`, daarna `/favicon.ico`. Veel sites blokkeren dat of hebben die bestanden niet. Dan verschijnen letters. Er zit geen externe logodienst tussen, zoals die van Google of DuckDuckGo. Zo'n dienst zou de lijst van al je sites te zien krijgen. Per site onthoudt de browser wat werkte. Werkte niets, dan probeert hij het na een dag opnieuw. Vindt de pagina geen logo of een verkeerd logo, vul dan bij de tegel een **Logo-adres** in: een https-adres van een afbeelding, of `icons/<naam>` voor een bestand dat je zelf in de map `icons/` zet. Dat komt in `links.json` als `icon`. Een beschrijving komt in `links.json` als `desc`.
 

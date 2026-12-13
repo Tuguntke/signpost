@@ -1,5 +1,13 @@
 # Wijzigingen
 
+## 1.5.0 – 2026-12-13
+
+### Gewijzigd
+- Tegels in Symbaloo-stijl: wit vlak met schaduw op een lichtgrijze achtergrond, groot logo (58% van de tegel), korte naam op één regel. De beschrijving staat niet meer op de tegel, alleen in de tooltip en bij zoeken.
+- Tegels maximaal 104 pixels, minimaal 56. Kopjes in hoofdletters, smallere kopbalk.
+- Nieuwe logo's: scherpe SVG-merklogo's (simple-icons, LobeHub Icons) in plaats van de wazige Symbaloo-uitsneden met ingebakken tekst. Waar geen goed logo was (Glean, CE Toolkit, Venngage, Shortwave, Link, MemoMax) een gekleurde lettertegel; egym2garmin gebruikt het eigen app-icoon.
+- Kortere namen in `links.json`: Antigravity, Glide, CE Toolkit, AI Docenten, MemoMax, egym2garmin, Garmin import, Afspraak.
+
 ## 1.4.0 – 2026-12-13
 
 ### Gewijzigd
