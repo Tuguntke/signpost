@@ -1,5 +1,17 @@
 # Wijzigingen
 
+## 1.6.0 – 2026-12-13
+
+### Toegevoegd
+- Tabbladen (weer): `tabs` in `links.json` en `tab` per groep. Tabbladen Home, CE Next N2, HvA, Minor MMCI, Vabok 4 en AI. Laatst gekozen tabblad wordt onthouden; `#tabblad` in het adres opent het. Zoeken werkt over alle tabbladen.
+- In Bewerken: **+ Tabblad**, **Tabblad wijzigen** (naam, volgorde, verwijderen als het leeg is) en per groep een keuze voor het tabblad.
+- **Lokale tegels**: een aparte lijst die alleen in de browser van dat apparaat staat, nooit in `links.json` of de Back-up. In te laden uit een bestand. Lokale tegels hebben een oranje stip.
+- 99 nieuwe tegels uit de Symbaloo-webmixen Home, CE next niveau 2, HvA, Minor MMCI en Vabok 4 Business Services, met korte namen, beschrijvingen en scherpe logo's (simple-icons, LobeHub) of lettertegels. Geen uitsneden uit schermafbeeldingen.
+
+### Gewijzigd
+- `http://`-links zijn toegestaan als je `http://` zelf typt (router, sites zonder https). Zonder voorvoegsel blijft het `https://`.
+- Groepen ▲▼ verplaatsen binnen het eigen tabblad.
+
 ## 1.5.0 – 2026-12-13
 
 ### Gewijzigd

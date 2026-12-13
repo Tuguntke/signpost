@@ -7,14 +7,20 @@ Een persoonlijke startpagina met tegels in groepen, vergelijkbaar met Symbaloo, 
 
 ## Wat het doet
 
-1. Alle tegels staan op één pagina, in groepen met een kopje (bijvoorbeeld *AI-assistenten*, *Bouwen & code*). Kleine groepen staan naast elkaar.
+1. Tegels staan in **tabbladen** (Home, CE Next N2, HvA, Minor MMCI, Vabok 4, AI) en binnen een tabblad in groepen met een kopje. Kleine groepen staan naast elkaar. De pagina onthoudt welk tabblad je het laatst open had.
 2. De tegels zijn zo groot mogelijk zolang alles op het scherm past, maximaal 104 pixels breed. Bij veel tegels worden ze kleiner, tot 56 pixels. Past het dan nog niet, dan scrol je.
 3. Elke tegel is een wit vlak met een groot logo en een korte naam eronder (Symbaloo-stijl). De beschrijving staat in de tooltip en telt mee bij het zoeken. Een klik opent de site in een nieuw tabblad.
 4. **Rechtsklik** op een tegel (op een telefoon: lang indrukken) opent direct het venster om de naam, de link, de beschrijving of het logo te wijzigen, ook buiten Bewerken.
-5. Het zoekveld zoekt in alle tegels. Met `/` spring je naar het zoekveld, Enter opent het eerste resultaat.
-6. Onder **Bewerken** voeg je tegels en groepen toe, wijzig je ze of verwijder je ze. Je kiest een kleur (gebruikt voor de letters als er geen logo is), een korte beschrijving, eventueel een eigen logo-adres, sleept tegels in een andere volgorde of naar een andere groep, en kunt een verwijdering ongedaan maken.
+5. Het zoekveld zoekt in alle tegels van alle tabbladen. Met `/` spring je naar het zoekveld, Enter opent het eerste resultaat.
+6. Onder **Bewerken** voeg je tegels, groepen en tabbladen toe (een groep verplaats je naar een ander tabblad via **Wijzigen** bij het kopje), wijzig je ze of verwijder je ze. Je kiest een kleur (gebruikt voor de letters als er geen logo is), een korte beschrijving, eventueel een eigen logo-adres, sleept tegels in een andere volgorde of naar een andere groep, en kunt een verwijdering ongedaan maken.
 
-In `links.json` heten groepen nog `themes`, zodat bestaande bestanden blijven werken.
+In `links.json` heten groepen nog `themes`, zodat bestaande bestanden blijven werken. Tabbladen staan in `tabs` en elke groep heeft een `tab`. Een bestand zonder `tabs` werkt nog steeds; dan zijn er geen tabbladen.
+
+Een link mag ook met `http://` beginnen (voor een router of een oude site zonder https). Typ je geen `http://`, dan wordt het `https://`.
+
+### Lokale tegels (alleen op dit apparaat)
+
+Links die niet openbaar mogen (bank, verzekering, pensioen, gezondheid, NAS, router, SharePoint-mappen, Claude-artifacts) staan **niet** in `links.json`, maar in een apart bestand dat je zelf bewaart (`Signpost lokale tegels.json`). Zet het op elk apparaat via **Bewerken → Lokale tegels → Bestand kiezen → Opslaan**. Daarna verschijnen die tegels gewoon in hun tabblad en groep, met een oranje stip. Ze gaan nooit naar GitHub en zitten niet in de Back-up. Wijzigen of wissen doe je in hetzelfde venster. Rechtsklik op een lokale tegel opent dus niet het tegelvenster.
 
 ### Logo's
 
@@ -44,7 +50,7 @@ De repo is openbaar, want GitHub Pages werkt bij een gratis GitHub-account allee
 ## Instellen als startpagina in Chrome
 
 **Instellingen** → **Bij opstarten** → **Specifieke pagina of reeks pagina's openen** → **Een nieuwe pagina toevoegen** → `https://tuguntke.github.io/signpost/`.
-Naar een groep springen kan met de groep achter een `#`, bijvoorbeeld `…/signpost/#ai-assistenten`.
+Naar een tabblad of groep springen kan met de naam achter een `#`, bijvoorbeeld `…/signpost/#hva` of `…/signpost/#ai-assistenten`.
 
 ## Op je telefoon installeren
 

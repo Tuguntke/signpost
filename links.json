@@ -1,9 +1,975 @@
 {
  "v": 1,
+ "tabs": [
+  {
+   "id": "home",
+   "name": "Home"
+  },
+  {
+   "id": "ce-next",
+   "name": "CE Next N2"
+  },
+  {
+   "id": "hva",
+   "name": "HvA"
+  },
+  {
+   "id": "mmci",
+   "name": "Minor MMCI"
+  },
+  {
+   "id": "vabok",
+   "name": "Vabok 4"
+  },
+  {
+   "id": "ai",
+   "name": "AI"
+  }
+ ],
  "themes": [
+  {
+   "id": "home-geld",
+   "name": "Geld & verzekeringen",
+   "tab": "home",
+   "tiles": [
+    {
+     "id": "h5",
+     "name": "Crypto",
+     "url": "https://coinmarketcap.com/",
+     "color": "#a16207",
+     "icon": "icons/s-coinmarketcap.svg",
+     "desc": "CoinMarketCap: koersen en grafieken van cryptomunten."
+    }
+   ]
+  },
+  {
+   "id": "home-overheid",
+   "name": "Overheid & pensioen",
+   "tab": "home",
+   "tiles": [
+    {
+     "id": "h6",
+     "name": "Belasting",
+     "url": "https://mijn.belastingdienst.nl/mbd-pmb/Overzicht",
+     "color": "#1f6fb2",
+     "icon": "icons/l-bd4de0.svg",
+     "desc": "Mijn Belastingdienst: overzicht."
+    },
+    {
+     "id": "h7",
+     "name": "MijnOverheid",
+     "url": "https://www.mijnoverheid.nl/startpagina/index",
+     "color": "#0e7490",
+     "icon": "icons/l-7c7f9b.svg",
+     "desc": "Berichtenbox en persoonlijke gegevens bij de overheid."
+    },
+    {
+     "id": "h8",
+     "name": "Pensioen",
+     "url": "https://www.mijnpensioenoverzicht.nl/",
+     "color": "#0f8a7e",
+     "icon": "icons/l-353bcf.svg",
+     "desc": "Mijnpensioenoverzicht.nl: al je pensioenen bij elkaar."
+    },
+    {
+     "id": "h12",
+     "name": "Gem. Arnhem",
+     "url": "https://www.arnhem.nl/",
+     "color": "#b91c1c",
+     "icon": "icons/l-4ef7ea.svg",
+     "desc": "Website van de gemeente Arnhem."
+    }
+   ]
+  },
+  {
+   "id": "home-wonen",
+   "name": "Wonen & energie",
+   "tab": "home",
+   "tiles": [
+    {
+     "id": "h17",
+     "name": "Ziggo",
+     "url": "https://www.ziggo.nl/",
+     "color": "#a16207",
+     "icon": "icons/s-ziggo.svg",
+     "desc": "Website van Ziggo: internet en tv."
+    },
+    {
+     "id": "h18",
+     "name": "Gaslicht",
+     "url": "https://www.gaslicht.com/",
+     "color": "#c2410c",
+     "icon": "icons/l-d441c2.svg",
+     "desc": "Energieprijzen vergelijken."
+    }
+   ]
+  },
+  {
+   "id": "home-apparaten",
+   "name": "Apparaten & opslag",
+   "tab": "home",
+   "tiles": [
+    {
+     "id": "h21",
+     "name": "Synology",
+     "url": "https://account.synology.com/",
+     "color": "#0f8a7e",
+     "icon": "icons/s-synology.svg",
+     "desc": "Synology-account: apparaten en licenties."
+    },
+    {
+     "id": "h22",
+     "name": "Vind toestel",
+     "url": "https://www.google.com/android/devicemanager",
+     "color": "#2f8a3a",
+     "icon": "icons/s-android.svg",
+     "desc": "Google Find My Device: telefoon zoeken."
+    },
+    {
+     "id": "h23",
+     "name": "Acer service",
+     "url": "https://www.acer.com/ac/nl/NL/content/service-contact",
+     "color": "#a16207",
+     "icon": "icons/s-acer.svg",
+     "desc": "Contact met Acer-service."
+    },
+    {
+     "id": "h24",
+     "name": "CamScanner",
+     "url": "https://www.camscanner.com/files/holder",
+     "color": "#c2410c",
+     "icon": "icons/l-f26c2d.svg",
+     "desc": "Gescande documenten in CamScanner."
+    },
+    {
+     "id": "h25",
+     "name": "Dropbox",
+     "url": "https://www.dropbox.com/",
+     "color": "#b91c1c",
+     "icon": "icons/s-dropbox.svg",
+     "desc": "Bestanden in Dropbox (in Symbaloo heette deze tegel \"Buurtquiz\")."
+    }
+   ]
+  },
+  {
+   "id": "home-reizen",
+   "name": "Reizen & vervoer",
+   "tab": "home",
+   "tiles": [
+    {
+     "id": "h26",
+     "name": "NS",
+     "url": "https://www.ns.nl/selfservice/home",
+     "color": "#1f6fb2",
+     "icon": "icons/s-nederlandsespoorwegen.svg",
+     "desc": "Mijn NS: reizen, abonnement en declaraties."
+    },
+    {
+     "id": "h27",
+     "name": "OV-chipkaart",
+     "url": "https://www.ov-chipkaart.nl/",
+     "color": "#0e7490",
+     "icon": "icons/l-02a88d.svg",
+     "desc": "OV-chipkaart: saldo en reishistorie."
+    },
+    {
+     "id": "h28",
+     "name": "Greenwheels",
+     "url": "https://greenwheels.com/",
+     "color": "#0f8a7e",
+     "icon": "icons/l-91e5eb.svg",
+     "desc": "Deelauto huren."
+    },
+    {
+     "id": "h29",
+     "name": "SnappCar",
+     "url": "https://www.snappcar.nl/",
+     "color": "#2f8a3a",
+     "icon": "icons/l-019d91.svg",
+     "desc": "Auto huren van particulieren."
+    },
+    {
+     "id": "h30",
+     "name": "Airbnb",
+     "url": "https://www.airbnb.nl/",
+     "color": "#a16207",
+     "icon": "icons/s-airbnb.svg",
+     "desc": "Overnachtingen bij particulieren."
+    },
+    {
+     "id": "h31",
+     "name": "Booking",
+     "url": "https://www.booking.com/",
+     "color": "#c2410c",
+     "icon": "icons/s-bookingdotcom.svg",
+     "desc": "Hotels en accommodaties boeken."
+    },
+    {
+     "id": "h32",
+     "name": "Skyscanner",
+     "url": "https://www.skyscanner.nl/",
+     "color": "#b91c1c",
+     "icon": "icons/l-24bb8f.svg",
+     "desc": "Vliegtickets vergelijken."
+    }
+   ]
+  },
+  {
+   "id": "home-vrije-tijd",
+   "name": "Vrije tijd & winkelen",
+   "tab": "home",
+   "tiles": [
+    {
+     "id": "h33",
+     "name": "YouTube",
+     "url": "https://www.youtube.com/",
+     "color": "#1f6fb2",
+     "icon": "icons/s-youtube.svg",
+     "desc": "Video's kijken."
+    },
+    {
+     "id": "h34",
+     "name": "Netflix",
+     "url": "https://www.netflix.com/",
+     "color": "#0e7490",
+     "icon": "icons/s-netflix.svg",
+     "desc": "Films en series."
+    },
+    {
+     "id": "h35",
+     "name": "WhatsApp",
+     "url": "https://web.whatsapp.com/",
+     "color": "#0f8a7e",
+     "icon": "icons/s-whatsapp.svg",
+     "desc": "WhatsApp Web."
+    },
+    {
+     "id": "h36",
+     "name": "Focus",
+     "url": "https://www.focusarnhem.nl/",
+     "color": "#2f8a3a",
+     "icon": "icons/l-80988b.svg",
+     "desc": "Focus Filmtheater Arnhem."
+    },
+    {
+     "id": "h37",
+     "name": "Rozet",
+     "url": "https://mijn.rozet.nl/",
+     "color": "#a16207",
+     "icon": "icons/l-c8900e.svg",
+     "desc": "Mijn Rozet (Arnhem): cursussen en tickets."
+    },
+    {
+     "id": "h38",
+     "name": "Museumkaart",
+     "url": "https://www.museumkaart.nl/",
+     "color": "#c2410c",
+     "icon": "icons/l-3dc688.svg",
+     "desc": "Museumkaart: musea zoeken, kaart beheren."
+    },
+    {
+     "id": "h39",
+     "name": "Datumprikker",
+     "url": "https://datumprikker.nl/events/",
+     "color": "#b91c1c",
+     "icon": "icons/l-c9f52d.svg",
+     "desc": "Datum plannen met een groep."
+    },
+    {
+     "id": "h40",
+     "name": "NKBV",
+     "url": "https://nkbv.nl/mijn-nkbv/profiel",
+     "color": "#a21caf",
+     "icon": "icons/l-c276b1.svg",
+     "desc": "Mijn NKBV: klim- en bergsportvereniging."
+    },
+    {
+     "id": "h41",
+     "name": "Bol",
+     "url": "https://www.bol.com/",
+     "color": "#6d28d9",
+     "icon": "icons/l-730633.svg",
+     "desc": "Webwinkel bol."
+    },
+    {
+     "id": "h42",
+     "name": "AH",
+     "url": "https://ah.nl/",
+     "color": "#374151",
+     "icon": "icons/s-albertheijn.svg",
+     "desc": "Albert Heijn: boodschappen."
+    }
+   ]
+  },
+  {
+   "id": "home-zeilen",
+   "name": "Zeilen",
+   "tab": "home",
+   "tiles": [
+    {
+     "id": "h43",
+     "name": "Planning",
+     "url": "https://ulepanne.nl/zeilinstructeurs/instructeurspost.php",
+     "color": "#1f6fb2",
+     "icon": "icons/l-4c8a1f.svg",
+     "desc": "Instructeurspost van zeilschool Ule Panne."
+    },
+    {
+     "id": "h44",
+     "name": "Lesgeven",
+     "url": "https://www.zeilschoolulepanne.nl/over-ons/instructeurspagina/beschikbaarheid-lesgeven",
+     "color": "#0e7490",
+     "icon": "icons/l-4c8a1f.svg",
+     "desc": "Ule Panne: beschikbaarheid voor lesgeven doorgeven."
+    }
+   ]
+  },
+  {
+   "id": "home-gezondheid",
+   "name": "Gezondheid",
+   "tab": "home",
+   "tiles": [
+    {
+     "id": "h45",
+     "name": "Thuisarts",
+     "url": "https://www.thuisarts.nl/",
+     "color": "#1f6fb2",
+     "icon": "icons/l-0b2ffa.svg",
+     "desc": "Betrouwbare informatie over gezondheid (NHG)."
+    }
+   ]
+  },
+  {
+   "id": "home-persoonlijk",
+   "name": "Persoonlijk",
+   "tab": "home",
+   "tiles": [
+    {
+     "id": "h51",
+     "name": "MathWorks",
+     "url": "https://nl.mathworks.com/",
+     "color": "#2f8a3a",
+     "icon": "icons/l-0b07e5.svg",
+     "desc": "MATLAB en Simulink."
+    }
+   ]
+  },
+  {
+   "id": "ce-brightspace",
+   "name": "Brightspace",
+   "tab": "ce-next",
+   "tiles": [
+    {
+     "id": "c1",
+     "name": "RE2 B2 26/27",
+     "url": "https://dlo.mijnhva.nl/d2l/home/774681",
+     "color": "#1f6fb2",
+     "icon": "icons/l-a00fea.svg",
+     "desc": "Brightspace: RE2 blok 2, 2026-27."
+    },
+    {
+     "id": "c2",
+     "name": "Kennisbites",
+     "url": "https://dlo.mijnhva.nl/d2l/le/lessons/774767/lessons/2995267",
+     "color": "#0e7490",
+     "icon": "icons/l-ef57ba.svg",
+     "desc": "Brightspace: RE2 blok 2, kennisbites."
+    },
+    {
+     "id": "c3",
+     "name": "WC2 B1",
+     "url": "https://dlo.mijnhva.nl/d2l/home/774695",
+     "color": "#0f8a7e",
+     "icon": "icons/l-0667fc.svg",
+     "desc": "Brightspace: WC2 blok 1."
+    },
+    {
+     "id": "c4",
+     "name": "GoodHabitz",
+     "url": "https://dlo.mijnhva.nl/d2l/le/lessons/774767/units/2998131",
+     "color": "#2f8a3a",
+     "icon": "icons/l-3e2540.svg",
+     "desc": "Brightspace: GoodHabitz-onderdeel."
+    },
+    {
+     "id": "c5",
+     "name": "RE2 25/26 S1",
+     "url": "https://dlo.mijnhva.nl/d2l/home/698401",
+     "color": "#a16207",
+     "icon": "icons/l-85d8cf.svg",
+     "desc": "Brightspace: RE2 2025-26, semester 1."
+    },
+    {
+     "id": "c6",
+     "name": "RE2 B3",
+     "url": "https://dlo.mijnhva.nl/d2l/home/698405",
+     "color": "#c2410c",
+     "icon": "icons/l-85d8cf.svg",
+     "desc": "Brightspace: RE2 blok 3."
+    },
+    {
+     "id": "c7",
+     "name": "RE2 B4",
+     "url": "https://dlo.mijnhva.nl/d2l/home/698407",
+     "color": "#b91c1c",
+     "icon": "icons/l-85d8cf.svg",
+     "desc": "Brightspace: RE2 blok 4."
+    },
+    {
+     "id": "c8",
+     "name": "KB2 B2 25/26",
+     "url": "https://dlo.mijnhva.nl/d2l/home/698339",
+     "color": "#a21caf",
+     "icon": "icons/l-2d7706.svg",
+     "desc": "Brightspace: KB2 blok 2, 2025-26."
+    },
+    {
+     "id": "c9",
+     "name": "Leergang N2",
+     "url": "https://dlo.mijnhva.nl/d2l/home/676017",
+     "color": "#6d28d9",
+     "icon": "icons/l-463405.svg",
+     "desc": "Brightspace: leergang niveau 2."
+    },
+    {
+     "id": "c10",
+     "name": "Real. 24/25",
+     "url": "https://dlo.mijnhva.nl/d2l/home/619633",
+     "color": "#374151",
+     "icon": "icons/l-9eff46.svg",
+     "desc": "Brightspace: Realiseren 2024-25 niveau 2."
+    }
+   ]
+  },
+  {
+   "id": "ce-ai",
+   "name": "Gems & GPT",
+   "tab": "ce-next",
+   "tiles": [
+    {
+     "id": "c31",
+     "name": "RE2 GPT",
+     "url": "https://chatgpt.com/g/g-6851c89a78688191aca13c5b8e3be846-programma-en-opdrachten-realiseren-niveau-2",
+     "color": "#1f6fb2",
+     "icon": "icons/t3.svg",
+     "desc": "Eigen GPT: programma en opdrachten Realiseren niveau 2."
+    },
+    {
+     "id": "c32",
+     "name": "KB2 Challenge",
+     "url": "https://gemini.google.com/gem/11OtecL_20CErY0e9X28bXTJKDykYBHfP",
+     "color": "#0e7490",
+     "icon": "icons/t2.svg",
+     "desc": "Gemini-gem KB2 Challenge."
+    },
+    {
+     "id": "c33",
+     "name": "KB2 Portfolio",
+     "url": "https://gemini.google.com/gem/16Afk_Yi-YtACf1_xrdepNU3IflBZ3eiM",
+     "color": "#0f8a7e",
+     "icon": "icons/t2.svg",
+     "desc": "Gemini-gem KB2 Portfolio."
+    },
+    {
+     "id": "c34",
+     "name": "KB2 Sprint 0",
+     "url": "https://gemini.google.com/gem/14zaS2k47QzrKzHwLf0KYeapdX92XQGe0",
+     "color": "#2f8a3a",
+     "icon": "icons/t2.svg",
+     "desc": "Gemini-gem KB2 Sprint 0."
+    },
+    {
+     "id": "c35",
+     "name": "KB2 Sprint 1",
+     "url": "https://gemini.google.com/gem/1GGYxyKocfotF4QV8WQPfgLWZkH5jVXNg",
+     "color": "#a16207",
+     "icon": "icons/t2.svg",
+     "desc": "Gemini-gem KB2 Sprint 1."
+    },
+    {
+     "id": "c36",
+     "name": "KB2 Sprint 2",
+     "url": "https://gemini.google.com/gem/1H7jQljalJsQq6-ZN0mifFoMuSsd4xvpz",
+     "color": "#c2410c",
+     "icon": "icons/t2.svg",
+     "desc": "Gemini-gem KB2 Sprint 2."
+    },
+    {
+     "id": "c37",
+     "name": "KB2 Sprint 3",
+     "url": "https://gemini.google.com/gem/1EarMrk2Gr67tEE0n415JhhxdihTK6MUe",
+     "color": "#b91c1c",
+     "icon": "icons/t2.svg",
+     "desc": "Gemini-gem KB2 Sprint 3."
+    },
+    {
+     "id": "c38",
+     "name": "NotebookLM",
+     "url": "https://notebooklm.google.com/",
+     "color": "#a21caf",
+     "icon": "icons/t8.svg",
+     "desc": "Vragen en samenvattingen op basis van je eigen bronnen."
+    },
+    {
+     "id": "c39",
+     "name": "CE Toolkit",
+     "url": "https://hva-ai-toolkit-tp29zyg.gamma.site/",
+     "color": "#6d28d9",
+     "icon": "icons/t9.svg",
+     "desc": "AI-toolkit voor Commerciële Economie (HvA), gemaakt in Gamma."
+    },
+    {
+     "id": "c40",
+     "name": "Firefly",
+     "url": "https://firefly.adobe.com/",
+     "color": "#374151",
+     "icon": "icons/s-adobefirefly-color.svg",
+     "desc": "Adobe Firefly: beelden genereren met AI."
+    }
+   ]
+  },
+  {
+   "id": "ce-tools",
+   "name": "Tools",
+   "tab": "ce-next",
+   "tiles": [
+    {
+     "id": "c41",
+     "name": "Attendance",
+     "url": "https://hva.aattendance.nl/employee/dashboard",
+     "color": "#1f6fb2",
+     "icon": "icons/l-a20a21.svg",
+     "desc": "Academy Attendance: aanwezigheid registreren."
+    },
+    {
+     "id": "c42",
+     "name": "MeisterTask",
+     "url": "https://www.meistertask.com/",
+     "color": "#0e7490",
+     "icon": "icons/l-ba1e7e.svg",
+     "desc": "Taken- en projectbeheer."
+    },
+    {
+     "id": "c43",
+     "name": "Wooclap",
+     "url": "https://app.wooclap.com/events/MPNURJ/live-session",
+     "color": "#0f8a7e",
+     "icon": "icons/l-5a4a90.svg",
+     "desc": "Wooclap-sessie MPNURJ (interactieve vragen in de les)."
+    }
+   ]
+  },
+  {
+   "id": "hva-systemen",
+   "name": "Systemen",
+   "tab": "hva",
+   "tiles": [
+    {
+     "id": "hv1",
+     "name": "Mijn HvA",
+     "url": "https://start.mijnhva.nl/Paginas/default.aspx",
+     "color": "#1f6fb2",
+     "icon": "icons/l-9d48fa.svg",
+     "desc": "Intranet van de HvA."
+    },
+    {
+     "id": "hv2",
+     "name": "Rooster",
+     "url": "http://rooster.hva.nl/",
+     "color": "#0e7490",
+     "icon": "icons/l-7207dc.svg",
+     "desc": "HvA-rooster."
+    },
+    {
+     "id": "hv3",
+     "name": "SiS",
+     "url": "https://sis.hva.nl/",
+     "color": "#0f8a7e",
+     "icon": "icons/l-a9efd4.svg",
+     "desc": "Studie-informatiesysteem (cijfers, inschrijvingen)."
+    },
+    {
+     "id": "hv4",
+     "name": "DSPM",
+     "url": "https://dspm.mijnhva.nl/",
+     "color": "#2f8a3a",
+     "icon": "icons/l-59a191.svg",
+     "desc": "DSPM van de HvA."
+    },
+    {
+     "id": "hv5",
+     "name": "Inzetplanning",
+     "url": "https://inzetplanning.hva.nl/",
+     "color": "#a16207",
+     "icon": "icons/l-297c2d.svg",
+     "desc": "Inzetplanning van docenten."
+    },
+    {
+     "id": "hv6",
+     "name": "Studiegids",
+     "url": "https://studiegids.hva.nl/",
+     "color": "#c2410c",
+     "icon": "icons/l-db6936.svg",
+     "desc": "Studiegids van de HvA."
+    }
+   ]
+  },
+  {
+   "id": "hva-service",
+   "name": "Service",
+   "tab": "hva",
+   "tiles": [
+    {
+     "id": "hv7",
+     "name": "Serviceportal",
+     "url": "https://serviceportal.hva.nl/",
+     "color": "#1f6fb2",
+     "icon": "icons/l-508089.svg",
+     "desc": "Serviceportal van de HvA."
+    },
+    {
+     "id": "hv8",
+     "name": "ICTS Topdesk",
+     "url": "https://hva-icts.topdesk.net/tas/public/ssp/",
+     "color": "#0e7490",
+     "icon": "icons/l-62fb90.svg",
+     "desc": "ICT-meldingen (Topdesk)."
+    },
+    {
+     "id": "hv9",
+     "name": "Surfspot",
+     "url": "https://www.surfspot.nl/",
+     "color": "#0f8a7e",
+     "icon": "icons/l-3b1415.svg",
+     "desc": "Software en hardware met onderwijskorting."
+    }
+   ]
+  },
+  {
+   "id": "hva-bronnen",
+   "name": "Bronnen",
+   "tab": "hva",
+   "tiles": [
+    {
+     "id": "hv10",
+     "name": "Mediatheek",
+     "url": "http://www.bib.hva.nl/",
+     "color": "#1f6fb2",
+     "icon": "icons/l-c141f6.svg",
+     "desc": "HvA Bibliotheek."
+    },
+    {
+     "id": "hv11",
+     "name": "Van Dale",
+     "url": "http://rps.hva.nl:3093/",
+     "color": "#0e7490",
+     "icon": "icons/l-f85acc.svg",
+     "desc": "Van Dale-woordenboek via de HvA."
+    },
+    {
+     "id": "hv12",
+     "name": "Lexis",
+     "url": "http://rps.hva.nl:2168/",
+     "color": "#0f8a7e",
+     "icon": "icons/l-bfefe3.svg",
+     "desc": "Lexis Company Dashboard via de HvA."
+    },
+    {
+     "id": "hv13",
+     "name": "Onderwijs",
+     "url": "https://www.onderwijsnieuwsdienst.nl/",
+     "color": "#2f8a3a",
+     "icon": "icons/l-d04df2.svg",
+     "desc": "Onderwijsnieuwsdienst: nieuws over onderwijs."
+    },
+    {
+     "id": "hv14",
+     "name": "Udacity",
+     "url": "https://www.udacity.com/",
+     "color": "#a16207",
+     "icon": "icons/s-udacity.svg",
+     "desc": "Online cursussen."
+    },
+    {
+     "id": "hv15",
+     "name": "Padlet",
+     "url": "https://hva.padlet.org/dashboard",
+     "color": "#c2410c",
+     "icon": "icons/s-padlet.svg",
+     "desc": "Padlet van de HvA."
+    }
+   ]
+  },
+  {
+   "id": "hva-overig",
+   "name": "Reizen & personeel",
+   "tab": "hva",
+   "tiles": [
+    {
+     "id": "hv16",
+     "name": "NS Zakelijk",
+     "url": "https://www.ns.nl/mijnnszakelijk/login",
+     "color": "#1f6fb2",
+     "icon": "icons/s-nederlandsespoorwegen.svg",
+     "desc": "Mijn NS Zakelijk."
+    },
+    {
+     "id": "hv17",
+     "name": "NS Go",
+     "url": "https://app.nsgo.nl/login",
+     "color": "#0e7490",
+     "icon": "icons/s-nederlandsespoorwegen.svg",
+     "desc": "NS Go: zakelijk reizen."
+    }
+   ]
+  },
+  {
+   "id": "mmci-brightspace",
+   "name": "Brightspace",
+   "tab": "mmci",
+   "tiles": [
+    {
+     "id": "m1",
+     "name": "M42",
+     "url": "https://dlo.mijnhva.nl/d2l/home/764519",
+     "color": "#1f6fb2",
+     "icon": "icons/l-da6410.svg",
+     "desc": "Brightspace: MMCI M42."
+    },
+    {
+     "id": "m2",
+     "name": "M41",
+     "url": "https://dlo.mijnhva.nl/d2l/home/697753",
+     "color": "#0e7490",
+     "icon": "icons/l-34cc42.svg",
+     "desc": "Brightspace: MMCI M41."
+    },
+    {
+     "id": "m3",
+     "name": "M40",
+     "url": "https://dlo.mijnhva.nl/d2l/home/697755",
+     "color": "#0f8a7e",
+     "icon": "icons/l-c433b7.svg",
+     "desc": "Brightspace: MMCI M40."
+    },
+    {
+     "id": "m4",
+     "name": "M38",
+     "url": "https://dlo.mijnhva.nl/d2l/home/615267",
+     "color": "#2f8a3a",
+     "icon": "icons/l-a984f9.svg",
+     "desc": "Brightspace: MMCI M38."
+    }
+   ]
+  },
+  {
+   "id": "mmci-eigen",
+   "name": "Eigen bestanden",
+   "tab": "mmci",
+   "tiles": [
+    {
+     "id": "m8",
+     "name": "Instagram",
+     "url": "https://www.instagram.com/p/B32Jr3UnXqy/",
+     "color": "#2f8a3a",
+     "icon": "icons/s-instagram.svg",
+     "desc": "Een Instagram-bericht (uit de webmix, inhoud niet gecontroleerd)."
+    }
+   ]
+  },
+  {
+   "id": "mmci-tools",
+   "name": "Tools",
+   "tab": "mmci",
+   "tiles": [
+    {
+     "id": "m9",
+     "name": "Glide",
+     "url": "https://go.glideapps.com/o/0",
+     "color": "#1f6fb2",
+     "icon": "icons/t20.svg",
+     "desc": "No-code apps maken op basis van spreadsheets."
+    },
+    {
+     "id": "m10",
+     "name": "Typeset",
+     "url": "https://typeset.io/",
+     "color": "#0e7490",
+     "icon": "icons/l-e16c3c.svg",
+     "desc": "AI-hulp bij wetenschappelijke artikelen (in Symbaloo: \"AI Sciene\")."
+    },
+    {
+     "id": "m11",
+     "name": "Pitch",
+     "url": "https://app.pitch.com/",
+     "color": "#0f8a7e",
+     "icon": "icons/l-cd56c5.svg",
+     "desc": "Presentaties maken."
+    },
+    {
+     "id": "m12",
+     "name": "Replicate",
+     "url": "https://replicate.com/",
+     "color": "#2f8a3a",
+     "icon": "icons/t23.svg",
+     "desc": "AI-modellen draaien via een API."
+    },
+    {
+     "id": "m13",
+     "name": "Playground",
+     "url": "https://playground.com/",
+     "color": "#a16207",
+     "icon": "icons/l-f09a19.svg",
+     "desc": "Afbeeldingen maken met AI."
+    },
+    {
+     "id": "m14",
+     "name": "GitHub",
+     "url": "https://github.com/",
+     "color": "#c2410c",
+     "icon": "icons/t22.svg",
+     "desc": "Code opslaan en publiceren."
+    },
+    {
+     "id": "m15",
+     "name": "Figma",
+     "url": "https://www.figma.com/",
+     "color": "#b91c1c",
+     "icon": "icons/s-figma-color.svg",
+     "desc": "Ontwerpen en prototypes."
+    },
+    {
+     "id": "m16",
+     "name": "QR Monkey",
+     "url": "https://www.qrcode-monkey.com/",
+     "color": "#a21caf",
+     "icon": "icons/l-571e7b.svg",
+     "desc": "QR-codes maken."
+    },
+    {
+     "id": "m17",
+     "name": "Link",
+     "url": "https://link.com/nl",
+     "color": "#6d28d9",
+     "icon": "icons/t31.svg",
+     "desc": "Link (van Stripe), aanname, niet gecontroleerd."
+    }
+   ]
+  },
+  {
+   "id": "mmci-creativiteit",
+   "name": "Creativiteit & kennis",
+   "tab": "mmci",
+   "tiles": [
+    {
+     "id": "m18",
+     "name": "Creatief",
+     "url": "http://creatingminds.org/tools/tools_all.htm",
+     "color": "#1f6fb2",
+     "icon": "icons/l-28dd23.svg",
+     "desc": "CreatingMinds: overzicht van creatieve technieken."
+    },
+    {
+     "id": "m19",
+     "name": "Brainwash",
+     "url": "https://www.brainwash.nl/",
+     "color": "#0e7490",
+     "icon": "icons/l-c170f4.svg",
+     "desc": "Brainwash: ideeën en gesprekken."
+    },
+    {
+     "id": "m20",
+     "name": "Argumenten",
+     "url": "https://www.argumentenfabriek.nl/",
+     "color": "#0f8a7e",
+     "icon": "icons/l-7c7525.svg",
+     "desc": "De Argumentenfabriek: denken in kaarten."
+    },
+    {
+     "id": "m21",
+     "name": "Womima",
+     "url": "http://nl.womima.com/",
+     "color": "#2f8a3a",
+     "icon": "icons/l-5d2247.svg",
+     "desc": "Worldwide Mindmap."
+    },
+    {
+     "id": "m22",
+     "name": "Leren.nl",
+     "url": "https://www.leren.nl/cursus/persoonlijke-effectiviteit/creatief-denken/",
+     "color": "#a16207",
+     "icon": "icons/l-4e9498.svg",
+     "desc": "Leren.nl: cursus creatief denken."
+    },
+    {
+     "id": "m23",
+     "name": "COCD",
+     "url": "https://www.cocd.org/",
+     "color": "#c2410c",
+     "icon": "icons/l-3ad37a.svg",
+     "desc": "COCD: training en advies in creativiteit."
+    },
+    {
+     "id": "m24",
+     "name": "21st c. skills",
+     "url": "https://www.p21.org/",
+     "color": "#b91c1c",
+     "icon": "icons/l-00e42c.svg",
+     "desc": "21st century skills."
+    },
+    {
+     "id": "m25",
+     "name": "Beleidsimpuls",
+     "url": "http://www.beleidsimpuls.nl/index.php",
+     "color": "#a21caf",
+     "icon": "icons/l-7e9cdd.svg",
+     "desc": "Beleidsimpuls."
+    },
+    {
+     "id": "m26",
+     "name": "TFC",
+     "url": "https://www.trainingsactiviteiten.nl/Content/Resultaten.aspx",
+     "color": "#6d28d9",
+     "icon": "icons/l-696614.svg",
+     "desc": "Trainingsactiviteiten.nl: werkvormen."
+    },
+    {
+     "id": "m27",
+     "name": "Natuurkunde",
+     "url": "https://www.natuurkunde.nl/",
+     "color": "#374151",
+     "icon": "icons/l-f21bea.svg",
+     "desc": "Natuurkunde.nl."
+    },
+    {
+     "id": "m28",
+     "name": "WisFaq",
+     "url": "http://www.wisfaq.nl/",
+     "color": "#1f6fb2",
+     "icon": "icons/l-47fc75.svg",
+     "desc": "WisFaq: vragen over wiskunde."
+    }
+   ]
+  },
+  {
+   "id": "vabok-links",
+   "name": "Vabok 4",
+   "tab": "vabok",
+   "tiles": [
+    {
+     "id": "vb3",
+     "name": "Declareren",
+     "url": "https://declaraties.hva.nl/",
+     "color": "#0f8a7e",
+     "icon": "icons/l-415d52.svg",
+     "desc": "HvA-declaraties voor externen."
+    }
+   ]
+  },
   {
    "id": "ai-assistenten",
    "name": "AI-assistenten",
+   "tab": "ai",
    "tiles": [
     {
      "id": "t1",
@@ -66,6 +1032,7 @@
   {
    "id": "kennis-en-onderzoek",
    "name": "Kennis & onderzoek",
+   "tab": "ai",
    "tiles": [
     {
      "id": "t8",
@@ -112,6 +1079,7 @@
   {
    "id": "spraak-en-audio",
    "name": "Spraak & audio",
+   "tab": "ai",
    "tiles": [
     {
      "id": "t13",
@@ -142,6 +1110,7 @@
   {
    "id": "bouwen-en-code",
    "name": "Bouwen & code",
+   "tab": "ai",
    "tiles": [
     {
      "id": "t16",
@@ -204,6 +1173,7 @@
   {
    "id": "ontwerp-en-beeld",
    "name": "Ontwerp & beeld",
+   "tab": "ai",
    "tiles": [
     {
      "id": "t24",
@@ -234,6 +1204,7 @@
   {
    "id": "automatisering-en-beheer",
    "name": "Automatisering & beheer",
+   "tab": "ai",
    "tiles": [
     {
      "id": "t27",
@@ -280,6 +1251,7 @@
   {
    "id": "eigen-apps-en-links",
    "name": "Eigen apps & links",
+   "tab": "ai",
    "tiles": [
     {
      "id": "t32",
