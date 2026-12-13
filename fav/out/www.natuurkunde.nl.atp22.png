@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <title>Natuurkunde.nl </title>
+  <meta name="copyright" content="Stichting natuurkunde.nl" />
+  <meta name="google-site-verification" content="eSl2iyLulRhE7Zz6vhalQ5vkWkycoYbFXf4AvpdMLOg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {
+      padding: 10px;
+    }
+    #header-container, h1, p, a {
+      color: white;
+      font-family: Arial;
+    }
+    #header-container {
+      font-size: 35px;
+    }
+  </style>
+</head>
+
+<body style="background-color: black">
+
+  <header id="header">
+
+    <div id="header-container" class="container" style="height: 100px;">
+      Natuurkunde.nl
+    </div>
+
+  </header>
+
+  <div id="content" class="container errors error404">
+
+
+    <section id="article" class="container content-padding">
+
+      <h1>Oops, niet gevonden.</h1>
+
+      <p>
+        Sorry! We kunnen de pagina die je probeert te openen niet vinden.
+        Klik <a href="javascript:history.back()">hier</a> om terug te gaan naar de vorige pagina.
+      </p>
+
+    </section>
+
+  </div>
+
+</body>
+</html>

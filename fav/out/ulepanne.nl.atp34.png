@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Ulepanne">
+    <meta name="author" content="de Ulepanne - Peter Keus">
+    <meta name="robots" content="index,follow">    
+    <title>Ulepanne | 404 Pagina onvindbaar</title>
+	
+	<!-- core CSS -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/font-awesome.min.css" rel="stylesheet">
+    <link href="css/animate.min.css" rel="stylesheet">
+    <link href="css/prettyPhoto.css" rel="stylesheet">
+    <link href="css/main.css" rel="stylesheet">
+    <link href="css/responsive.css" rel="stylesheet">
+    <!--[if lt IE 9]>
+    <script src="js/html5shiv.js"></script>
+    <script src="js/respond.min.js"></script>
+  <!--  <script src="js/bootstrap.min.js"></script> -->
+  <!--  <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script> -->
+    <![endif]-->       
+    <link rel="shortcut icon" href="images/ico/favicon.ico">
+  <!--  <link rel="stylesheet" href="css/bootstrap.min.css"> -->
+    <link rel="apple-touch-icon-precomposed" sizes="144x144" href="images/ico/apple-touch-icon-144-precomposed.png">
+    <link rel="apple-touch-icon-precomposed" sizes="114x114" href="images/ico/apple-touch-icon-114-precomposed.png">
+    <link rel="apple-touch-icon-precomposed" sizes="72x72" href="images/ico/apple-touch-icon-72-precomposed.png">
+    <link rel="apple-touch-icon-precomposed" href="images/ico/apple-touch-icon-57-precomposed.png">
+    <style>
+        .carousel-inner > .item > img,
+        .carousel-inner > .item > a > img {
+        width: 100%;
+        margin: auto;
+        }
+    </style>
+</head><!--/head-->
+
+<body class="homepage">
+  <header id="header">
+    <nav class="navbar navbar-inverse navbar-fixed-top" role="banner">
+      <div class="container">
+        <div class="navbar-header">
+          <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
+            <span class="sr-only">Toggle navigation</span>
+            <span class="icon-bar"></span>
+            <span class="icon-bar"></span>
+            <span class="icon-bar"></span>                       
+          </button>
+          <a class="navbar-brand" href="index.php"><img src="images/logoup.png" alt=logo style="width:210px; height: auto;"></a> 
+        </div>
+        <div class="collapse navbar-collapse navbar-right">
+          <ul class="nav navbar-nav">
+            <li class="dropdown">
+              <a href="#" class="dropdown-toggle" data-toggle="dropdown">ZEILSCHOOL</a>
+              <ul class="dropdown-menu">
+                <li><a href="https://www.zeilschoolulepanne.nl/aanbod">Volwassenen</a></li>
+                <li><a href="https://www.zeilschoolup.nl/">Jeugd 8 tot 18</a></li>
+                <li><a href="https://www.zeilschoolulepanne.nl/aanbod/gezinnen">Gezinnen</a></li>
+                <li><a href="instructeursopleiding.php">Instructeursopleiding</a></li>
+              </ul>
+            </li>
+            <li class="dropdown">
+              <a href="#" class="dropdown-toggle" data-toggle="dropdown">GROEPSVERBLIJF</a>
+              <ul class="dropdown-menu">
+                <li><a href="groepsaccommodatie.php">Verhuur</a></li>                               
+                <li><a href="werkweken.php">Werkweken voor scholen</a></li>
+                <li><a href="groepsarrangementen.php">Groepsarrangementen</a></li>                     
+              </ul>
+            </li>
+            <li class="dropdown">
+              <a href="#" class="dropdown-toggle" data-toggle="dropdown">JACHTVERHUUR</a>
+              <ul class="dropdown-menu">
+                <li><a href="polyvalk.php">Polyvalk</a></li>
+                <li><a href="fox.php">Fox</a></li>
+                <li><a href="keus22.php">Keus 22</a></li>
+                <li><a href="kano.php">Kano en Sup</a></li>
+                <li><a href="bootmetpension.php">Boot, bed en brochje</a></li>                                
+              </ul>
+            </li>  
+            <li class="dropdown">
+              <a href="#" class="dropdown-toggle" data-toggle="dropdown">CONTACT</a>
+              <ul class="dropdown-menu">
+                <li><a href="https://www.zeilschoolulepanne.nl/over-ons/contact">Contactgegevens</a></li>
+                <li><a href="route.php#route">Route</a></li>
+                <li><a href="wiezijnwij.php">Wie zijn wij</a></li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </div><!--/.container-->
+    </nav><!--/nav-->
+  </header><!--/header-->
+<section id="boekjongeren" class="service-item">    
+  <div class="container wow fadeInDown" data-wow-duration="1000ms" data-wow-delay="600ms">
+    <div class="row">                
+      <div class="col-sm-3">
+        <div class="dropdown">
+          <button class="btn btn-primary" type="button" title="Contact" data-toggle="dropdown"><h1>404</h1></button>
+        </div> 
+      </div>
+        
+      <div class="col-sm-9">
+      
+        <div class="feature-wrap">
+           <br><a href=tel:0514602982 title="Telefonisch boeken is eenvoudig en persoonlijk"><i class="fa fa-phone"></i></a>
+           <h1>Vragen? Bel</h1><h2><a href=tel:0514602982 title="Telefonisch boeken is eenvoudiger en persoonlijker. "><mark>&nbsp;+31(0)514 602982&nbsp;</mark></a></h2>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+    
+  <ul id="horizontallist">
+    <li><a href="index.php">Home > </a></li>
+    <li> 404 Onvindbaar</li>
+  </ul>
+    
+<div class="container">   
+  <div class="center wow fadeInDown">
+      <p class="lead"><p class="lead"><font color="grey" size="3">Sorry, er ging iets fout in de paginaverwijzing</font></p>
+    <h2><a href="../index.php">Naar <i>homepage</i></a>    <i class="material-icons" style="font-size:48px;"><img src="images/services/route.gif" alt="home" style="width: 80px"></i></h2>  
+  </div>
+</div>    
+  
+    
+ 
+  
+                
+
+<!--footer-->    
+<section id="bottom">
+
+  <div class="container wow fadeInDown" data-wow-duration="1000ms" data-wow-delay="600ms">
+    <div class="row">
+      <div class="col-md-3 col-sm-4 col-xs-6">
+        <div class="widget">
+          <h3><a href="zeilschool.php">Zeilschool</a></h3>
+          <ul>
+            <li><a href="https://www.zeilschoolulepanne.nl/"><b>VOLWASSENEN</b></a></li>
+            <li><a href="https://www.zeilschoolulepanne.nl/aanbod">   Zoek en boek</a></li>
+            <li><a href="https://www.zeilschoolulepanne.nl/bootkeuze">   Boottype en cursus</a></li>
+            <li><a href="https://www.zeilschoolulepanne.nl/faq">   Veel gestelde vragen</a></li>
+            <li></li>
+            <li><a href="https://www.zeilschoolup.nl/"><b>JEUGD 8-18</b></a></li>
+            <li><a href="https://www.zeilschoolup.nl/prijs-beschikbaarheid">   Zoek en boek</a></li>
+            <li><a href="https://www.zeilschoolup.nl/zeilkampen/bootkeuze">   Boottype en cursus</a></li>
+            <li><a href="https://www.zeilschoolup.nl/faq">   Veel gestelde vragen</a></li>                        
+          </ul>
+        </div>    
+      </div><!--/.col-md-3-->
+
+      <div class="col-md-3 col-sm-4 col-xs-6">
+        <div class="widget">
+          <h3><a href="zeilschool.php">Zeilschool</a></h3>
+          <ul>
+            <li><a href="https://www.zeilschoolulepanne.nl/aanbod/gezinnen"><b>GEZINNEN</b></a></li> 
+            <li><a href="https://www.zeilschoolulepanne.nl/aanbod/gezinnen">   Zoek en boek</a></li>
+            <li><a href="https://www.zeilschoolulepanne.nl/aanbod/gezinnen">   Boottype en cursus</a></li>
+            <li><a href="https://www.zeilschoolulepanne.nl/faq">   Veel gestelde vragen</a></li>
+            <li></li>
+            <li><a href="../instructeursopleiding.php"><b>INSTRUCTEURSOPLEIDING</b></a></li>
+            <li><a href="../instructeurstraining.php">   Trainingsactiviteiten</a></li>
+            <li><a href="../instructeursextra.php">   Extra activiteiten</a></li>
+            <li><a href="../instructeursvragen.php">   Veel gestelde vragen</a></li>
+          </ul>
+        </div>    
+      </div><!--/.col-md-3-->
+
+      <div class="col-md-3 col-sm-4 col-xs-6">
+        <div class="widget">
+          <h3><a href="groepsaccommodatie.php">Groepsverblijf</a></h3>
+          <ul>
+            <li><a href="../verhuurvoorhuis.php">Voorhuis</a> | <a href="../verhuurboerderij.php">Boerderij</a> | <a href="../verhuurkubus.php">Kubus</a></li>
+            <li><a href="../werkweken.php">Werkweken voor scholen</a></li>
+            <li><a href="../groepsarrangementen.php">Groepsarrangementen</a></li>
+          </ul>            
+          <h3><a href="../jachtverhuur.php">Jachtverhuur</a></h3>
+          <ul>
+            <li><a href="../polyvalk.php#huurvalk">Polyvalk</a> | <a href="../fox.php#huurfox">Fox</a> | <a href="../keus22.php#huurkeus22">Keus 22</a>
+            <li><a href="../kano.php">Kano's en sup's</a></li>
+            <li><a href="../bootmetpension.php">Boot, bed en brochje</a></li> 
+          </ul>
+        </div>    
+      </div><!--/.col-md-3-->
+
+       <div class="col-md-3 col-sm-4 col-xs-6">
+        <div class="widget">
+          <h3><a href="https://www.zeilschoolulepanne.nl/over-ons/contact">Contact</a></h3>                        
+          <ul>
+            <li><a href="../route.php#route">Route en plattegrond</a></li>
+            <li><a href="../nieuws.php#nieuws">Nieuws</a></li>                            
+          </ul>                        
+        </div> 
+        <div class="widget">
+          <h3><a href="#">Team</a></h3>                        
+          <ul>
+            <li><a href="../wiezijnwij.php">Wie zijn wij</a></li>
+            <li><a href="../instructeursplanning.php#zeillesgeven">Instructeursplanning</a></li>
+            <li><a href="../kampstaf.php">Sport, spel en kampstaf</a></li>              
+            <li><a href="../zeilinstructeurs/instructeurspost.php">Zeilinstructeurs</a></li>   
+            <li><a href="../huishouding/walstaf.php">Walstaf</a></li>                 
+          </ul>                        
+          <img src="../images/logoup.png" alt=logo style="width:210px; height: auto;">                     
+        </div>
+      </div><!--/.col-md-3-->
+    </div>
+  </div>
+</section><!--/#bottom-->
+
+
+        <div class="foot-bar">
+          <div class="container">
+            <div class="row">
+              <div class="col-sm-6 col-xs-12">
+                <div class="social">
+                  <ul class="social-share">
+                    <li><a href="http://www.ulepanne.nl/index.php" title="Homepage" target="_blank"><i class="fa fa-home fa-3x"></i></a></li>
+                    <li><a href=tel:0514602982 title="Bel nu met iemand van de Ulepanne"><i class="fa fa-phone fa-3x"></i></a></li>    
+                    <li><a href="http://www.ulepanne.nl/contact.php#contact" title="Contactpagina"><i class="fa fa-envelope fa-3x"></i></a></li>                 
+                  </ul>
+                </div>                      
+              </div>                    
+
+                    <div class="col-sm-6 col-xs-12">
+                       <div class="social">
+                            <ul class="social-share">
+                                <li><a href="https://www.facebook.com/ulepanne" target="_blank"><i class="fa fa-facebook fa-3x"></i></a></li>
+                                <li><a href="https://www.instagram.com/ulepanne/?hl=nl" target="_blank"><i class="fa fa-instagram fa-3x"></i></a></li>                                
+                                <li><a href="#"><i class="fa fa-youtube fa-3x"></i></a></li>
+                            </ul>
+                       </div>
+                    </div>
+            </div>
+          </div><!--/.container-->
+        </div><!--/.top-bar-->
+
+
+    <footer id="footer" class="midnight-blue">
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-6 col-xs-12">
+                       
+                  <div class="top-number" color="white">
+                    &copy; 2025 <a href="http://www.ulepanne.nl" title="Ulepanne">Ulepanne watersport  |  </a>  
+                    <a href=tel:0514602982 title="Bel mij nu">+31(0)514 602982</a> | <a href="mailto:info@ulepanne.nl" >info@ulepanne.nl</a></div>                  
+
+                </div>                
+
+                <div class="col-sm-6 col-xs-12">
+                    <ul class="pull-right">
+                        <li><a href="http://www.ulepanne.nl/index.php">Home</a></li>
+                        <li><a href="http://www.ulepanne.nl/contact.php#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+            </div>
+        </div>
+    </footer><!--/#footer-->
+    <script src="js/jquery.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/jquery.prettyPhoto.js"></script>
+    <script src="js/jquery.isotope.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/wow.min.js"></script>
+</body>
+</html>

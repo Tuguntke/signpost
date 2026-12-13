@@ -1,0 +1,180 @@
+dlo.mijnhva.nl 404
+dlo.mijnhva.nl atp/apple-touch-icon.png 200
+dlo.mijnhva.nl atp/apple-touch-icon-precomposed.png 200
+start.mijnhva.nl 404
+start.mijnhva.nl atp/apple-touch-icon.png 200
+start.mijnhva.nl atp/apple-touch-icon-precomposed.png 200
+sis.hva.nl 404
+sis.hva.nl atp/apple-touch-icon.png 404
+sis.hva.nl atp/apple-touch-icon-precomposed.png 404
+hva-icts.topdesk.net 404
+hva-icts.topdesk.net atp/apple-touch-icon.png 404
+hva-icts.topdesk.net atp/apple-touch-icon-precomposed.png 404
+vergader-app.pages.dev 404
+vergader-app.pages.dev atp/apple-touch-icon.png 200
+vergader-app.pages.dev atp/apple-touch-icon-precomposed.png 200
+nl.womima.com 404
+nl.womima.com atp/apple-touch-icon.png 404
+nl.womima.com atp/apple-touch-icon-precomposed.png 404
+www.trainingsactiviteiten.nl 404
+www.trainingsactiviteiten.nl atp/apple-touch-icon.png 000
+www.trainingsactiviteiten.nl atp/apple-touch-icon-precomposed.png 000
+www.wisfaq.nl 404
+www.wisfaq.nl atp/apple-touch-icon.png 301
+www.wisfaq.nl atp/apple-touch-icon-precomposed.png 301
+creatingminds.org 404
+creatingminds.org atp/apple-touch-icon.png 404
+creatingminds.org atp/apple-touch-icon-precomposed.png 404
+mijn.belastingdienst.nl 200
+mijn.belastingdienst.nl atp/apple-touch-icon.png 200
+mijn.belastingdienst.nl atp/apple-touch-icon-precomposed.png 200
+www.mijnoverheid.nl 200
+www.mijnoverheid.nl atp/apple-touch-icon.png 200
+www.mijnoverheid.nl atp/apple-touch-icon-precomposed.png 200
+www.mijnpensioenoverzicht.nl 200
+www.mijnpensioenoverzicht.nl atp/apple-touch-icon.png 404
+www.mijnpensioenoverzicht.nl atp/apple-touch-icon-precomposed.png 404
+www.arnhem.nl 200
+www.arnhem.nl atp/apple-touch-icon.png 404
+www.arnhem.nl atp/apple-touch-icon-precomposed.png 404
+www.gaslicht.com 200
+www.gaslicht.com atp/apple-touch-icon.png 200
+www.gaslicht.com atp/apple-touch-icon-precomposed.png 404
+www.camscanner.com 200
+www.camscanner.com atp/apple-touch-icon.png 200
+www.camscanner.com atp/apple-touch-icon-precomposed.png 200
+www.ov-chipkaart.nl 200
+www.ov-chipkaart.nl atp/apple-touch-icon.png 404
+www.ov-chipkaart.nl atp/apple-touch-icon-precomposed.png 404
+greenwheels.com 200
+greenwheels.com atp/apple-touch-icon.png 200
+greenwheels.com atp/apple-touch-icon-precomposed.png 200
+www.snappcar.nl 200
+www.snappcar.nl atp/apple-touch-icon.png 404
+www.snappcar.nl atp/apple-touch-icon-precomposed.png 404
+www.skyscanner.nl 200
+www.skyscanner.nl atp/apple-touch-icon.png 404
+www.skyscanner.nl atp/apple-touch-icon-precomposed.png 404
+www.focusarnhem.nl 200
+www.focusarnhem.nl atp/apple-touch-icon.png 404
+www.focusarnhem.nl atp/apple-touch-icon-precomposed.png 404
+mijn.rozet.nl 200
+mijn.rozet.nl atp/apple-touch-icon.png 404
+mijn.rozet.nl atp/apple-touch-icon-precomposed.png 404
+www.museumkaart.nl 200
+www.museumkaart.nl atp/apple-touch-icon.png 000
+www.museumkaart.nl atp/apple-touch-icon-precomposed.png 000
+datumprikker.nl 200
+datumprikker.nl atp/apple-touch-icon.png 404
+datumprikker.nl atp/apple-touch-icon-precomposed.png 404
+nkbv.nl 200
+nkbv.nl atp/apple-touch-icon.png 404
+nkbv.nl atp/apple-touch-icon-precomposed.png 404
+www.bol.com 200
+www.bol.com atp/apple-touch-icon.png 200
+www.bol.com atp/apple-touch-icon-precomposed.png 200
+ulepanne.nl 200
+ulepanne.nl atp/apple-touch-icon.png 404
+ulepanne.nl atp/apple-touch-icon-precomposed.png 404
+www.zeilschoolulepanne.nl 200
+www.zeilschoolulepanne.nl atp/apple-touch-icon.png 404
+www.zeilschoolulepanne.nl atp/apple-touch-icon-precomposed.png 404
+www.thuisarts.nl 200
+www.thuisarts.nl atp/apple-touch-icon.png 404
+www.thuisarts.nl atp/apple-touch-icon-precomposed.png 404
+nl.mathworks.com 200
+nl.mathworks.com atp/apple-touch-icon.png 403
+nl.mathworks.com atp/apple-touch-icon-precomposed.png 403
+www.d2l.com 200
+www.d2l.com atp/apple-touch-icon.png 200
+www.d2l.com atp/apple-touch-icon-precomposed.png 200
+www.goodhabitz.com 200
+www.goodhabitz.com atp/apple-touch-icon.png 404
+www.goodhabitz.com atp/apple-touch-icon-precomposed.png 404
+gamma.app 200
+gamma.app atp/apple-touch-icon.png 404
+gamma.app atp/apple-touch-icon-precomposed.png 404
+hva.aattendance.nl 200
+hva.aattendance.nl atp/apple-touch-icon.png 404
+hva.aattendance.nl atp/apple-touch-icon-precomposed.png 404
+www.meistertask.com 200
+www.meistertask.com atp/apple-touch-icon.png 404
+www.meistertask.com atp/apple-touch-icon-precomposed.png 404
+www.wooclap.com 200
+www.wooclap.com atp/apple-touch-icon.png 404
+www.wooclap.com atp/apple-touch-icon-precomposed.png 404
+www.hva.nl 200
+www.hva.nl atp/apple-touch-icon.png 404
+www.hva.nl atp/apple-touch-icon-precomposed.png 404
+www.topdesk.com 200
+www.topdesk.com atp/apple-touch-icon.png 403
+www.topdesk.com atp/apple-touch-icon-precomposed.png 403
+www.surfspot.nl 200
+www.surfspot.nl atp/apple-touch-icon.png 200
+www.surfspot.nl atp/apple-touch-icon-precomposed.png 200
+www.vandale.nl 200
+www.vandale.nl atp/apple-touch-icon.png 404
+www.vandale.nl atp/apple-touch-icon-precomposed.png 404
+www.lexisnexis.com 200
+www.lexisnexis.com atp/apple-touch-icon.png 404
+www.lexisnexis.com atp/apple-touch-icon-precomposed.png 404
+www.onderwijsnieuwsdienst.nl 200
+www.onderwijsnieuwsdienst.nl atp/apple-touch-icon.png 200
+www.onderwijsnieuwsdienst.nl atp/apple-touch-icon-precomposed.png 404
+typeset.io 200
+typeset.io atp/apple-touch-icon.png 404
+typeset.io atp/apple-touch-icon-precomposed.png 404
+scispace.com 200
+scispace.com atp/apple-touch-icon.png 404
+scispace.com atp/apple-touch-icon-precomposed.png 404
+pitch.com 200
+pitch.com atp/apple-touch-icon.png 404
+pitch.com atp/apple-touch-icon-precomposed.png 404
+playground.com 200
+playground.com atp/apple-touch-icon.png 404
+playground.com atp/apple-touch-icon-precomposed.png 404
+www.qrcode-monkey.com 200
+www.qrcode-monkey.com atp/apple-touch-icon.png 200
+www.qrcode-monkey.com atp/apple-touch-icon-precomposed.png 200
+link.com 200
+link.com atp/apple-touch-icon.png 404
+link.com atp/apple-touch-icon-precomposed.png 404
+www.brainwash.nl 200
+www.brainwash.nl atp/apple-touch-icon.png 200
+www.brainwash.nl atp/apple-touch-icon-precomposed.png 200
+www.argumentenfabriek.nl 200
+www.argumentenfabriek.nl atp/apple-touch-icon.png 200
+www.argumentenfabriek.nl atp/apple-touch-icon-precomposed.png 200
+www.leren.nl 200
+www.leren.nl atp/apple-touch-icon.png 200
+www.leren.nl atp/apple-touch-icon-precomposed.png 404
+www.cocd.org 200
+www.cocd.org atp/apple-touch-icon.png 200
+www.cocd.org atp/apple-touch-icon-precomposed.png 404
+www.battelleforkids.org 200
+www.battelleforkids.org atp/apple-touch-icon.png 404
+www.battelleforkids.org atp/apple-touch-icon-precomposed.png 404
+www.beleidsimpuls.nl 200
+www.beleidsimpuls.nl atp/apple-touch-icon.png 200
+www.beleidsimpuls.nl atp/apple-touch-icon-precomposed.png 200
+www.natuurkunde.nl 200
+www.natuurkunde.nl atp/apple-touch-icon.png 404
+www.natuurkunde.nl atp/apple-touch-icon-precomposed.png 404
+www.glean.com 200
+www.glean.com atp/apple-touch-icon.png 404
+www.glean.com atp/apple-touch-icon-precomposed.png 404
+venngage.com 200
+venngage.com atp/apple-touch-icon.png 404
+venngage.com atp/apple-touch-icon-precomposed.png 404
+www.shortwave.com 200
+www.shortwave.com atp/apple-touch-icon.png 404
+www.shortwave.com atp/apple-touch-icon-precomposed.png 404
+declaraties.hva.nl 200
+declaraties.hva.nl atp/apple-touch-icon.png 404
+declaraties.hva.nl atp/apple-touch-icon-precomposed.png 404
+rooster.hva.nl 200
+rooster.hva.nl atp/apple-touch-icon.png 404
+rooster.hva.nl atp/apple-touch-icon-precomposed.png 404
+www.bib.hva.nl 404
+www.bib.hva.nl atp/apple-touch-icon.png 000
+www.bib.hva.nl atp/apple-touch-icon-precomposed.png 000

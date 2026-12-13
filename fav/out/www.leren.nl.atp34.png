@@ -1,0 +1,11 @@
+<?php require("alg-head.php"); ?>
+<title>Pagina niet gevonden</title>
+<meta name="robots" content="noindex,follow">
+<?php require("kop.php"); ?>
+<h1 class="breadcrumbs"><A href="/">Leren</A>&nbsp;&gt; Pagina niet gevonden</h1>
+<h2>Pagina niet gevonden</h2>
+<p>De pagina die u heeft opgevraagd is niet beschikbaar.
+Misschien is de pagina verwijderd of klopt de URL die u volgde niet.</p>
+<p>Ga verder naar de <a href="/">homepage</a> of gebruik het zoekvakje bovenaan deze pagina
+om informatie op Leren.nl te zoeken.</p>
+<?php require("footer.php"); ?>

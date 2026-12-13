@@ -1,0 +1,1635 @@
+<!doctype html>
+<html lang="nl" class="no-js ">
+<head>
+<meta charset="utf-8" />
+<title>Pagina niet gevonden</title>
+<script>
+LUX = function () { function n() { return Date.now ? Date.now() : +new Date } var r, e = n(), t = window.performance || {}, a = t.timing || { navigationStart: (null === (r = window.LUX) || void 0 === r ? void 0 : r.ns) || e }; function o() { return t.now ? (r = t.now(), Math.floor(r)) : n() - a.navigationStart; var r } (LUX = window.LUX || {}).ac = [], LUX.addData = function (n, r) { return LUX.cmd(["addData", n, r]) }, LUX.cmd = function (n) { return LUX.ac.push(n) }, LUX.getDebug = function () { return [[e, 0, []]] }, LUX.init = function () { return LUX.cmd(["init"]) }, LUX.mark = function () { for (var n = [], r = 0; r < arguments.length; r++)n[r] = arguments[r]; if (t.mark) return t.mark.apply(t, n); var e = n[0], a = n[1] || {}; void 0 === a.startTime && (a.startTime = o()); LUX.cmd(["mark", e, a]) }, LUX.markLoadTime = function () { return LUX.cmd(["markLoadTime", o()]) }, LUX.measure = function () { for (var n = [], r = 0; r < arguments.length; r++)n[r] = arguments[r]; if (t.measure) return t.measure.apply(t, n); var e, a = n[0], i = n[1], u = n[2]; e = "object" == typeof i ? n[1] : { start: i, end: u }; e.duration || e.end || (e.end = o()); LUX.cmd(["measure", a, e]) }, LUX.send = function () { return LUX.cmd(["send"]) }, LUX.ns = e; var i = LUX; if (window.LUX_ae = [], window.addEventListener("error", (function (n) { window.LUX_ae.push(n) })), window.LUX_al = [], "function" == typeof PerformanceObserver && "function" == typeof PerformanceLongTaskTiming) { var u = new PerformanceObserver((function (n) { for (var r = n.getEntries(), e = 0; e < r.length; e++)window.LUX_al.push(r[e]) })); try { u.observe({ type: "longtask" }) } catch (n) { } } return i }();
+LUX.addData('has-session', 'true');
+LUX.addData('is-loggedin', 'false');
+</script>
+<script src="https://cdn.speedcurve.com/js/lux.js?id=4316920607" defer crossorigin="anonymous"></script>
+<script>
+dataLayer = [
+{
+'Error': '404'
+}
+];
+function logError() {
+GTM.dlError('404', 'https://www.gaslicht.com/Error/404?404;http://www.gaslicht.com:80/apple-touch-icon-precomposed.png', '');
+}
+setTimeout(logError, 3000);
+</script>
+<!-- Google Tag Manager -->
+<script>
+(function(n,t,i,r,u){n[r]=n[r]||[];n[r].push({"gtm.start":(new Date).getTime(),event:"gtm.js"});var e=t.getElementsByTagName(i)[0],f=t.createElement(i),o=r!="dataLayer"?"&l="+r:"";f.async=!0;f.src="//www.googletagmanager.com/gtm.js?id="+u+o;e.parentNode.insertBefore(f,e)})(window,document,"script","dataLayer","GTM-M8VFTRW")</script>
+<!-- End Google Tag Manager -->
+<script>
+var iframedSite=!1,cdnLocation="https://static2.gaslicht.com/sc/2026127-1-1/gaslicht",cookiesAllowed=!0,showCookieLayer=!1,loadExtendedModules=!0,inputUrl="https://www.gaslicht.com/partials/inputbox",dataLayerEnabled=!0,dataLayerUrl="https://tracking.gaslicht.com/trackevent",initWatermelonChatDelay=-1,watermelonWidgetId="14E0mxhDm68",watermelonSettingsId="11782";window.aspSessionId="gpsnkioxdj1zt3ziarhw0epu"</script>
+<script>function _typeof(n){return(_typeof="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(n){return typeof n}:function(n){return n&&"function"==typeof Symbol&&n.constructor===Symbol&&n!==Symbol.prototype?"symbol":typeof n})(n)}!function(n,t,i){function l(n,t){return _typeof(n)===t}function s(n){return"function"!=typeof t.createElement?t.createElement(n):b?t.createElementNS.call(t,"http://www.w3.org/2000/svg",n):t.createElement.apply(t,arguments)}function et(n,i,r,u){var e,l,a,f,c="modernizr",h=s("div");if((f=t.body)||((f=s(b?"svg":"body")).fake=!0),parseInt(r,10))for(;r--;)(l=s("div")).id=u?u[r]:c+(r+1),h.appendChild(l);return(e=s("style")).type="text/css",e.id="s"+c,(f.fake?f:h).appendChild(e),f.appendChild(h),e.styleSheet?e.styleSheet.cssText=n:e.appendChild(t.createTextNode(n)),h.id=c,f.fake&&(f.style.background="",f.style.overflow="hidden",a=o.style.overflow,o.style.overflow="hidden",o.appendChild(f)),e=i(h,n),f.fake?(f.parentNode.removeChild(f),o.style.overflow=a,o.offsetHeight):h.parentNode.removeChild(h),!!e}function lt(n){return n.replace(/([A-Z])/g,function(n,t){return"-"+t.toLowerCase()}).replace(/^ms-/,"-ms-")}function yt(t,r){var u=t.length,f;if("CSS"in n&&"supports"in n.CSS){for(;u--;)if(n.CSS.supports(lt(t[u]),r))return!0;return!1}if("CSSSupportsRule"in n){for(f=[];u--;)f.push("("+lt(t[u])+":"+r+")");return et("@supports ("+(f=f.join(" or "))+") { #modernizr { position: absolute; } }",function(t){return"absolute"==(t=t,f=null,u="position","getComputedStyle"in n?(i=getComputedStyle.call(n,t,f),r=n.console,null!==i?u&&(i=i.getPropertyValue(u)):r&&r[r.error?"error":"log"].call(r,"getComputedStyle returning null, its possible modernizr test results are inaccurate")):i=!f&&t.currentStyle&&t.currentStyle[u],i);var f,u,i,r})}return i}function at(n,t,r,u,f){var h=n.charAt(0).toUpperCase()+n.slice(1),nt=(n+" "+st.join(h+" ")+h).split(" "),it,v,rt,o,ut,b;if(l(t,"string")||l(t,"undefined")){var w=nt,tt=t,c=u,a=f;if((a=!l(a,"undefined")&&a,!l(c,"undefined"))&&(u=yt(w,c),!l(u,"undefined")))return u;for(b=["modernizr","tspan","samp"];!e.style&&b.length;)it=!0,e.modElem=s(b.shift()),e.style=e.modElem.style;function k(){it&&(delete e.style,delete e.modElem)}for(rt=w.length,v=0;v<rt;v++)if(o=w[v],ut=e.style[o],~(""+o).indexOf("-")&&(o=o.replace(/([a-z])-([a-z])/g,function(n,t,i){return t+i.toUpperCase()}).replace(/^-/,"")),e.style[o]!==i){if(a||l(c,"undefined"))return k(),"pfx"!=tt||o;try{e.style[o]=c}catch(n){}if(e.style[o]!=ut)return k(),"pfx"!=tt||o}return k(),!1}var y,ft,et,d,p=nt=(n+" "+ht.join(h+" ")+h).split(" "),g=t,ot=r;for(y in p)if(p[y]in g)return!1===ot?p[y]:l(d=g[p[y]],"function")?(ft=d,et=ot||g,function(){return ft.apply(et,arguments)}):d;return!1}function vt(n,t,r){return at(n,i,i,t,r)}var ut=[],v=[],f={_version:"3.6.0",_config:{classPrefix:"",enableClasses:!0,enableJSClass:!0,usePrefixes:!0},_q:[],on:function(n,t){var i=this;setTimeout(function(){t(i[n])},0)},addTest:function(n,t,i){v.push({name:n,fn:t,options:i})},addAsyncTest:function(n){v.push({name:null,fn:n})}},r=function(){},p,h,k,d,g,c,it,ct,a,w,rt,e,nt;r.prototype=f;(r=new r).addTest("localstorage",function(){var n="modernizr";try{return localStorage.setItem(n,n),localStorage.removeItem(n),!0}catch(n){return!1}});r.addTest("sessionstorage",function(){var n="modernizr";try{return sessionStorage.setItem(n,n),sessionStorage.removeItem(n),!0}catch(n){return!1}});var o=t.documentElement,b="svg"===o.nodeName.toLowerCase(),tt=f._config.usePrefixes?" -webkit- -moz- -o- -ms- ".split(" "):["",""];f._prefixes=tt;r.addTest("csspositionsticky",function(){var n="position:",t=s("a").style;return t.cssText=n+tt.join("sticky;"+n).slice(0,-n.length),-1!==t.position.indexOf("sticky")});r.addTest("placeholder","placeholder"in s("input")&&"placeholder"in s("textarea"));var u=s("input"),y="search tel url email datetime date month week time datetime-local number range color".split(" "),ft={};r.inputtypes=function(n){for(var r,s,f,h=n.length,e=0;e<h;e++)u.setAttribute("type",r=n[e]),(f="text"!==u.type&&"style"in u)&&(u.value="1)",u.style.cssText="position:absolute;visibility:hidden;",/^range$/.test(r)&&u.style.WebkitAppearance!==i?(o.appendChild(u),f=(s=t.defaultView).getComputedStyle&&"textfield"!==s.getComputedStyle(u,null).WebkitAppearance&&0!==u.offsetHeight,o.removeChild(u)):/^(search|tel)$/.test(r)||(f=/^(url|email)$/.test(r)?u.checkValidity&&!1===u.checkValidity():"1)"!=u.value)),ft[n[e]]=!!f;return ft}(y);var ot=f.testStyles=et,y=(r.addTest("hiddenscroll",function(){return ot("#modernizr {width:100px;height:100px;overflow:scroll}",function(n){return n.offsetWidth===n.clientWidth})}),r.addTest("touchevents",function(){var i,r;return"ontouchstart"in n||n.DocumentTouch&&t instanceof DocumentTouch?i=!0:(r=["@media (",tt.join("touch-enabled),("),"heartz",")","{#modernizr{top:9px;position:absolute}}"].join(""),ot(r,function(n){i=9===n.offsetTop})),i}),"Moz O ms Webkit"),st=f._config.usePrefixes?y.split(" "):[],ht=(f._cssomPrefixes=st,f._config.usePrefixes?y.toLowerCase().split(" "):[]);f._domPrefixes=ht;rt={elem:s("modernizr")};e=(r._q.push(function(){delete rt.elem}),{style:rt.elem.style});for(it in r._q.unshift(function(){delete e.style}),f.testAllProps=at,f.testAllProps=vt,r.addTest("cssanimations",vt("animationName","a",!0)),v)if(v.hasOwnProperty(it)){if(p=[],(h=v[it]).name&&(p.push(h.name.toLowerCase()),h.options&&h.options.aliases&&h.options.aliases.length))for(k=0;k<h.options.aliases.length;k++)p.push(h.options.aliases[k].toLowerCase());for(d=l(h.fn,"function")?h.fn():h.fn,g=0;g<p.length;g++)1===(c=p[g].split(".")).length?r[c[0]]=d:(!r[c[0]]||r[c[0]]instanceof Boolean||(r[c[0]]=new Boolean(r[c[0]])),r[c[0]][c[1]]=d),ut.push((d?"":"no-")+c.join("-"))}for(y=ut,a=o.className,w=r._config.classPrefix||"",b&&(a=a.baseVal),r._config.enableJSClass&&(ct=new RegExp("(^|\\s)"+w+"no-js(\\s|$)"),a=a.replace(ct,"$1"+w+"js$2")),r._config.enableClasses&&(a+=" "+w+y.join(" "+w),b?o.className.baseVal=a:o.className=a),delete f.addTest,delete f.addAsyncTest,nt=0;nt<r._q.length;nt++)r._q[nt]();n.Modernizr=r}(window,document)</script>
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+<meta name="description" content="" />
+<meta name="robots" content="index, follow" />
+<meta http-equiv="x-ua-compatible" content="ie=edge">
+<meta name="apple-mobile-web-app-title" content="Gaslicht.com">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:url" content="https://www.gaslicht.com/apple-touch-icon-precomposed.png" />
+<meta property="og:title" content="Pagina niet gevonden - Gaslicht.com" />
+<meta property="og:description" content="" />
+<meta property="og:image" content="https://static2.gaslicht.com/sc/2026127-1-1/img/graphics/og-image.jpg" />
+<link href="https://static2.gaslicht.com/sc/2026127-1-1/gaslicht/js/basic.min.js" rel="preload" as="script" />
+<link href="https://static2.gaslicht.com" rel="preconnect" crossorigin />
+<link rel="canonical" href="https://www.gaslicht.com/apple-touch-icon-precomposed.png" />
+<link href="/Static/fonts/SourceSans3VF-Upright.woff2" rel="preload" as="font" crossorigin>
+<link href="/Static/fonts/SourceSans3VF-Italic.woff2" rel="preload" as="font" crossorigin>
+<link href="/Static/fonts/oxygen-v8-latin-700.woff2" rel="preload" as="font" crossorigin>
+<style >@font-face{font-family:'Source Sans 3 VF';font-weight:400 600;font-style:normal;font-stretch:normal;src:url('/Static/fonts/SourceSans3VF-Upright.woff2') format('woff2'),url('/Static/fonts/SourceSans3VF-Upright.woff') format('woff')}@font-face{font-family:'Source Sans 3 VF';font-weight:400 700;font-style:italic;font-stretch:normal;src:url('/Static/fonts/SourceSans3VF-Italic.woff2') format('woff2'),url('/Static/fonts/SourceSans3VF-Italic.woff') format('woff')}@font-face{font-family:'Oxygen';font-style:normal;font-weight:700;font-display:swap;src:local('Oxygen Bold'),local('Oxygen-Bold'),url('/Static/fonts/oxygen-v8-latin-700.woff2') format('woff2'),url('/Static/fonts/oxygen-v8-latin-700.woff') format('woff')}</style>
+<link href="https://www.googletagmanager.com" rel="preconnect" crossorigin />
+<link href="https://www.google-analytics.com" rel="preconnect" crossorigin />
+<link href="https://stats.g.doubleclick.net" rel="preconnect" crossorigin />
+<link href="https://www.dwin1.com" rel="preconnect" crossorigin />
+<link href="https://bat.bing.com" rel="preconnect" crossorigin />
+<link href="https://www.google.com" rel="preconnect" crossorigin />
+<link href="https://www.google.nl" rel="preconnect" crossorigin />
+<link href="https://googleads.g.doubleclick.net" rel="preconnect" crossorigin />
+<link href="https://www.googleadservices.com" rel="preconnect" crossorigin />
+<link rel="icon" href="/favicon.ico" sizes="any" />
+<link rel="icon" href="/icon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<meta name="theme-color" content="#30816F">
+<script>function onloadCSS(n,t){function i(){!r&&t&&(r=!0,t.call(n))}var r;n.addEventListener&&n.addEventListener("load",i);n.attachEvent&&n.attachEvent("onload",i);"isApplicationInstalled"in navigator&&"onloadcssdefined"in n&&n.onloadcssdefined(i)}!function(n){"use strict";function t(t,i,r){function o(n){for(var i=u.href,t=c.length;t--;)if(c[t].href===i)return n();setTimeout(function(){o(n)})}function s(){u.addEventListener&&u.removeEventListener("load",s);u.media=r||"all"}var h,e,f=n.document,u=f.createElement("link"),c=(e=i||(h=(f.body||f.getElementsByTagName("head")[0]).childNodes)[h.length-1],f.styleSheets);return u.rel="stylesheet",u.href=t,u.media="only x",function t(n){if(f.body)return n();setTimeout(function(){t(n)})}(function(){e.parentNode.insertBefore(u,i?e:e.nextSibling)}),u.addEventListener&&u.addEventListener("load",s),u.onloadcssdefined=o,o(s),u}"undefined"!=typeof exports?exports.loadCSS=t:n.loadCSS=t}("undefined"!=typeof global?global:this)</script><style id="inline-styles">h1,h2,h4,h6{margin:0}h1,h2,h4,h6,strong{font-weight:700}h1,h2,img{font-style:italic}.c-bencom-specialisten{position:absolute;right:10px;bottom:0}.c-bencom-specialisten--in-block{bottom:0!important}@media screen and (min-width:47em) and (max-width:74.9375em){.c-bencom-specialisten--in-block{width:45%}}@media screen and (min-width:75em),print{.c-bencom-specialisten--in-block{width:240px}}@media screen and (min-width:90.0625em){.c-bencom-specialisten--in-block{width:auto}.desk-wide-mr{margin-right:20px!important}}@media screen and (min-width:47em) and (max-width:74.9375em){.c-bencom-specialisten--small{width:35%}}.c-providers__item--top3:nth-of-type(1) .c-providers__score-bubble .c-providers__svg{color:#ecbf0b}.c-providers__item--top3:nth-of-type(2) .c-providers__score-bubble .c-providers__svg{color:#b7b7b7}.c-providers__item--top3:nth-of-type(3) .c-providers__score-bubble .c-providers__svg{color:#cd8d53}.c-providers__svg{display:block;position:absolute;top:0;right:0;bottom:0;left:0;z-index:-1}.c-providers__score-bubble{font-size:16px;font-size:1rem;font-style:normal;font-weight:700;position:absolute;text-align:center;right:-1em;bottom:-1em;width:2.4rem;height:2.4rem;line-height:2.4rem;z-index:1;color:#fff}.c-providers__score-bubble .c-providers__svg{color:#30816f}@media screen and (max-width:63.9375em) and (max-width:46.9375em){.c-site__header-part--avatar{order:4;width:45px;align-self:flex-end;text-align:right}.c-site__header-part--avatar img{margin-left:5px;max-height:45px;filter:drop-shadow(0 0 6px rgba(255,255,255,.3))}.c-site__header-part--logo{width:150px;order:1}.c-site__header-part--helpdesk{flex-grow:1;text-align:right}.c-site__header-part--account{width:calc(50% - 150px/2)}}@media screen and (min-width:47em),print{.u-1\/5-default{width:20%!important;flex:none!important}.u-7\/24-default{width:29.1666666667%!important;flex:none!important}}@media screen and (max-width:46.9375em){img[data-lazyload-src][height],img[data-lazyload-src][style*=height],img[src][height]{height:auto!important;max-width:100%!important}.c-providers__score-bubble{display:none}.palm-mt--{margin-top:5px!important}.palm-pt{padding-top:20px!important}}@media screen and (min-width:47em) and (max-width:74.9375em){.lap-mt0{margin-top:0!important}.lap-pt{padding-top:20px!important}}@media screen and (max-width:46.9375em){.palm-pt--{padding-top:5px!important}.palm-ph-{padding-right:10px!important}.palm-ph-{padding-left:10px!important}.palm-pt-,.palm-pv-{padding-top:10px!important}.palm-pb-,.palm-pv-{padding-bottom:10px!important}.palm-p-{padding:10px!important}}.u-bg-color-white{background-color:#fff}@media screen and (max-width:74.9375em){.u-portable-display--none{display:none!important}}@media screen and (min-width:75em),print{.u-1\/2-desk{width:50%!important;flex:none!important}.u-1\/4-desk{width:25%!important;flex:none!important}.u-5\/24-desk{width:20.8333333333%!important;flex:none!important}.u-12\/24-desk{width:50%!important;flex:none!important}}@media screen and (min-width:47em),print{.default-pt\+,.default-pv\+{padding-top:40px!important}.default-pv\+{padding-bottom:40px!important}}@media screen and (max-width:46.9375em){.palm-delta{font-size:23px;font-size:1.4375rem;line-height:30px;font-style:normal}.palm-default-font-size{font-size:16px;font-size:1rem;line-height:30px;font-style:normal}}input[type=checkbox],input[type=radio]{display:inline-block}svg:not(:root){overflow:hidden}p,ul{margin-top:0;margin-bottom:20px}.u-text-transform--uppercase,input[name*=postal]{text-transform:uppercase}html{font-family:sans-serif;box-sizing:border-box}header,main,nav,section{display:block}[hidden]{display:none}a{background-color:transparent;-webkit-text-decoration-skip:objects;color:inherit}abbr[title]{-webkit-text-decoration:underline dotted;text-decoration:underline dotted;text-decoration:none}button,input,select{font:inherit;margin:0}button,input{overflow:visible}button,select{text-transform:none}[type=submit],button,html [type=button]{-webkit-appearance:button}[type=button]::-moz-focus-inner,[type=submit]::-moz-focus-inner,button::-moz-focus-inner{border-style:none;padding:0}[type=button]:-moz-focusring,[type=submit]:-moz-focusring,button:-moz-focusring{outline:ButtonText dotted 1px}[type=checkbox],[type=radio]{box-sizing:border-box;padding:0}[type=number]::-webkit-inner-spin-button,[type=number]::-webkit-outer-spin-button{height:auto}::-webkit-input-placeholder{opacity:.54;color:#767676}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}*,:after,:before{box-sizing:inherit}fieldset{border:0;margin:0;padding:0}h1,h2,h3,h4,h6{margin:0}ul{padding-left:20px;list-style-type:disc}[type=button],[type=submit],button{box-sizing:border-box}[type=button],[type=submit],button{background:0 0;border:0;color:inherit;font:inherit;line-height:inherit;overflow:visible;padding:0;margin:0;-webkit-appearance:button;-moz-appearance:button;appearance:button}h1,h2,h3,h4,h6,strong{font-weight:700}h1,h2,h3,img{font-style:italic}button::-moz-focus-inner,input::-moz-focus-inner{border:0;padding:0}button,fieldset,input,option,select{box-sizing:border-box;outline:0;font-family:"Source Sans 3 VF",sans-serif;vertical-align:top}input:invalid{box-shadow:none}input[type=email],input[type=number],input[type=password],input[type=text],select{-webkit-appearance:none;-moz-appearance:none;appearance:none}input[type=checkbox],input[type=radio]{vertical-align:middle}input[type=number]{-moz-appearance:textfield}input[type=number]::-webkit-inner-spin-button,input[type=number]::-webkit-outer-spin-button{-webkit-appearance:none;appearance:none;margin:0}input:-webkit-autofill{-webkit-box-shadow:0 0 0 30px #fff inset}html{scrollbar-gutter:stable;scroll-padding-top:100px;font-size:1em;line-height:1.875;background-color:#fff;color:#3d3d3d;overflow-y:scroll;min-height:100%;-webkit-text-size-adjust:100%;-ms-text-size-adjust:100%;-moz-osx-font-smoothing:grayscale;-webkit-font-smoothing:antialiased}img{border-style:none;vertical-align:middle}img[height],img[width]{max-width:none}body{margin:0;font-family:"Source Sans 3 VF",sans-serif}h1{font-size:48px;font-size:3rem;line-height:50px}@media screen and (max-width:46.9375em){h1{font-size:32px;font-size:2rem;line-height:35px}}h2{font-size:32px;font-size:2rem;line-height:35px}@media screen and (max-width:46.9375em){h2{font-size:28px;font-size:1.75rem;line-height:28px}}h3{font-size:28px;font-size:1.75rem;line-height:28px}@media screen and (max-width:46.9375em){h3{font-size:23px;font-size:1.4375rem;line-height:30px}img[data-lazyload-src][height],img[data-lazyload-src][style*=height],img[src][height]{height:auto!important;max-width:100%!important}}h4{font-size:23px;font-size:1.4375rem;line-height:30px;font-style:normal}h6{font-size:14px;font-size:.875rem;line-height:20px;font-style:normal}a,button{text-decoration:none}img{max-width:100%}button{text-align:inherit;margin:0;padding:0}label{display:block}input[type=email],input[type=number],input[type=password],input[type=text],select{font-size:14px;font-size:.875rem;line-height:20px;font-style:normal;background-color:#fff;border-radius:16px;border:1px solid #d5d5d5;color:#3d3d3d;padding:14px 15px;width:100%}@media screen and (max-width:46.9375em){input[type=email],input[type=number],input[type=password],input[type=text],select{font-size:16px;font-size:1rem;line-height:20px}}input[type=email]:-moz-read-only,input[type=number]:-moz-read-only,input[type=password]:-moz-read-only,input[type=text]:-moz-read-only{background-color:#f7f7f7;box-shadow:none!important}::-moz-placeholder{color:#767676}input:-ms-input-placeholder{color:#767676}.hamburger{padding:13px 10px;display:none;font:inherit;color:inherit;text-transform:none;background-color:transparent;border:0;margin:0;overflow:visible;position:absolute;right:0;top:7px}@media screen and (max-width:46.9375em){.hamburger{display:block}}.hamburger-box{width:22px;height:18px;display:inline-block;position:relative}.hamburger-inner{display:block;top:50%;margin-top:-2px}.hamburger-inner,.hamburger-inner::after,.hamburger-inner::before{width:22px;height:4px;background-color:#004a6b;border-radius:0;position:absolute}.hamburger-inner::after,.hamburger-inner::before{content:"";display:block}.hamburger-inner::before{top:-7px}.hamburger-inner::after{bottom:-7px}.layout{display:flex;list-style:none;margin:0 0 0 -20px;padding:0;flex-wrap:wrap}.o-container{margin-right:auto;position:relative;max-width:100%}.layout__item{display:inline-block;width:100%;padding-left:20px;font-size:16px;font-size:1rem}.layout--small{margin-left:-10px}.layout--small>.layout__item{padding-left:10px}.layout--flush{margin-left:0}.o-container{margin-left:auto}.layout--flush>.layout__item{padding-left:0}.layout--rev{flex-direction:row-reverse}.layout--middle{align-items:center}.layout--auto>.layout__item{flex-basis:content}.layout--flex{display:flex;align-items:stretch;flex-wrap:nowrap}@media screen and (max-width:46.9375em){.layout--flex{flex-wrap:wrap}.layout--flex__mobile{flex-wrap:nowrap}}.layout__item--flex-fill{flex-grow:1}.c-site__header-part{flex-basis:0}.layout__item--flex-center{align-self:center}.o-container{width:83.75em;padding-left:20px;padding-right:20px}@media screen and (max-width:46.9375em){.o-container{padding-left:10px;padding-right:10px}}@media screen and (min-width:75em),print{.o-container{width:75.625em}}@media screen and (min-width:90.0625em){.o-container{width:86.25em}}.o-list-links{margin:0;padding:0;list-style:none}.o-list-links>li{margin-bottom:10px}.o-list-links a{color:#1471d2;text-decoration:none}.o-list-arrows{list-style:none;padding-left:0}.o-list-arrows li{position:relative;margin-bottom:5px;padding-left:20px;background-image:url(https://static2.gaslicht.com/sc/2026127-1-1/img/icons/arrow-right.svg);background-position:left 12px;background-repeat:no-repeat}.o-list-arrows.zeta li{background-position:left 7px}.o-list-arrows--white li{background-image:url(https://static2.gaslicht.com/sc/2026127-1-1/img/icons/arrow-right-white.svg)}.o-select{position:relative}.o-select select{padding-right:30px}.o-select select::-ms-expand{display:none}.o-select__arrow{position:absolute;right:15px;top:50%;margin-top:-15px;z-index:1;height:30px;line-height:30px;width:25px;text-align:right}.o-toggle__trigger-instant~.o-toggle__wrapper{display:none}.o-toggle__trigger-instant~.o-toggle__wrapper--inverse{display:block}.c-account-button-mobile{background-repeat:no-repeat;background-position:center center}:root{--account-loading-time:1500ms}.c-account-button-mobile{position:absolute;fill:#004a6b;right:70px;padding:0 10px;top:0;bottom:0}.c-account-button-mobile svg{height:100%}.c-account-profile__picture--navigation{background-color:#f7f7f7;background-repeat:no-repeat;overflow:hidden}.c-account-profile__picture--navigation{background-size:cover;background-position:center center;-webkit-clip-path:circle(13px at center);clip-path:circle(13px at center);height:27px;width:27px;display:inline-block;margin-top:2px;margin-right:5px}@media screen and (max-width:63.9375em){.c-account-profile__picture--navigation{margin-top:-2px}}@media screen and (max-width:48em){.c-account-profile__picture--navigation{display:none}}.c-account-profile__picture--navigation-sticky{display:inline-block!important;background-repeat:no-repeat;overflow:hidden;-webkit-clip-path:circle(20px at center);clip-path:circle(20px at center);height:41px;width:41px;background-position:center 2px;background-size:contain;margin-top:-2px;margin-right:15px;vertical-align:middle}.c-account-feature-bg{background-color:rgba(83,174,233,.2)}.c-action-header{position:absolute;left:520px;right:330px;top:10px;text-align:center}@media screen and (min-width:75em),print{.c-action-header{padding-left:40px}.c-action-header__pw-arrow:before{content:"";background-image:url(https://static2.gaslicht.com/sc/2026127-1-1/img/icons/curly-pointer-down2.svg);background-repeat:no-repeat;background-size:contain;transform:scaleY(-1) rotate(110deg);display:block;position:absolute;transform-origin:bottom left;width:30px;height:70px;left:-20px;bottom:-17px;opacity:.5}}@media screen and (max-width:69em){.c-action-header{left:240px}.c-action-header+.c-bencom-label .c-bencom-label__ankeiler{display:none}}@media screen and (min-width:47em) and (max-width:74.9375em){.c-action-header{top:10px}.c-ben-woldring{margin-right:5px}}@media screen and (max-width:46.9375em){.c-account-profile__picture--navigation-sticky{margin-right:5px;background-repeat:no-repeat;background-position:center center;overflow:hidden;-webkit-clip-path:circle(10px at center);clip-path:circle(10px at center);height:21px;width:21px;background-size:contain}.c-action-header{right:90px;left:160px;top:7px}.c-ben-woldring{display:none}}@media screen and (min-width:90.0625em){.c-action-header{padding-left:120px}.c-action-header__pw-arrow:before{width:50px;height:90px;left:30px}}.c-ben-woldring{position:absolute;right:0;bottom:0;z-index:1;height:100px;max-height:100%;padding-top:3px}.c-button{border-radius:16px;text-align:center}.c-button{font-size:18px;font-size:1.125rem;line-height:20px;color:#fff;fill:#fff;display:inline-block;text-decoration:none;padding:15px 20px;background-color:#c11e42;position:relative;vertical-align:middle;transform:translateZ(0);backface-visibility:hidden;overflow:hidden;margin-bottom:20px}@media screen and (max-width:46.9375em){.c-button{display:block;width:100%}}.c-button::before{content:"";position:absolute;z-index:-1;top:0;left:0;right:0;bottom:0;background:#000;opacity:0;transform:scale(.5);transform-origin:50% 50%;border-radius:999em}.c-button--small{font-size:14px;font-size:.875rem;line-height:20px;font-style:normal;padding-top:10px;padding-bottom:10px;border-radius:8px}.c-button--cta{background-color:#1471d2}.c-button--fullwidth{display:block;width:100%}.c-button--back svg{transform:rotate(-90deg) translateX(2px) translateY(-13px)}.c-cookiebanner{opacity:0;box-sizing:border-box;border-radius:8px;border:2px solid #d5d5d5;width:90%;box-shadow:-1px 1px 20px 8px rgba(0,0,0,.5);left:5%;bottom:20px;padding:20px;position:fixed;z-index:3000}@media screen and (max-width:74.9375em){.c-cookiebanner{width:calc(100% - 20px);left:10px;padding:10px}}@media screen and (min-width:75em){.c-cookiebanner{transform:translate(-50%,0);left:50%;max-width:1200px}}.c-ekomi__logo{width:80px}.c-ekomi__rating{font-size:32px;font-size:2rem;line-height:28px;font-family:Oxygen,sans-serif;font-style:normal}.c-filter-section__sub-heading{font-weight:700;font-size:16px;font-size:1rem;line-height:30px;font-style:normal;display:inline-block}.c-inputfields__label{font-size:14px;font-size:.875rem;line-height:20px;font-style:normal}.c-inputfields__input--checkbox~.c-inputfields__label,.c-inputfields__input--radio~.c-inputfields__label{padding-left:35px;display:inline-block;position:relative}.c-inputfields__input--checkbox~.c-inputfields__label::before,.c-inputfields__input--radio~.c-inputfields__label::before{content:"";position:absolute;top:-1px;left:0;height:20px;width:20px;background-color:#fff;border:1px solid #d5d5d5}.c-inputfields__input--checkbox~.c-inputfields__label::after,.c-inputfields__input--radio~.c-inputfields__label::after{content:"";position:absolute;top:-1px;left:0;height:20px;width:20px;opacity:0;transform:scale(0)}.c-inputfields__input--checkbox~.c-inputfields__label--tight{padding-left:30px}.c-inputfields__input--checkbox~.c-inputfields__label--small::before{transform:scale(.7);border-color:#767676}.c-inputfields__input--radio:checked~.c-inputfields__label::after{opacity:1;transform:scale(1)}.c-inputfields__input--radio~.c-inputfields__label::before{border-radius:999em}.c-inputfields__input--radio~.c-inputfields__label::after{border-radius:999em;background-color:#1471d2}.c-inputfields__input--radio:checked~.c-inputfields__label::after{transform:scale(.6)}.c-icon-info{display:inline-block}.c-inputfields__input--checkbox~.c-inputfields__label::before{border-radius:4px}.c-inputfields__input--checkbox~.c-inputfields__label::after{background:url(https://static2.gaslicht.com/sc/2026127-1-1/img/icons/check-blue.svg) center center no-repeat}.c-helpdesk-icon-mobile{position:absolute;fill:#004a6b;right:45px;top:18px}.c-helpdesk-header-button{background-color:rgba(255,255,255,.1);border-radius:16px;display:flex!important;align-items:center;padding:10px 20px!important;white-space:nowrap}.c-helpdesk-header-button__icon svg{display:block;width:30px;height:30px}@media screen and (min-width:47em) and (max-width:74.9375em){.c-helpdesk-header-button{height:50px;padding:5px 10px!important}.c-homepage__compareform-col{width:30%}}@media screen and (max-width:64em){.c-homepage__compareform-col{width:40%}}@media screen and (min-width:75em),print{.c-homepage__compareform-col{width:35%}}@media screen and (min-width:90.0625em){.c-homepage__compareform-col{width:30%}}@media screen and (max-width:46.9375em){.c-cookiebanner{bottom:10px}.c-helpdesk-header-button{height:30px;padding:5px 10px!important;background-color:transparent}.c-helpdesk-header-button__icon svg{height:25px;width:25px}.c-homepage__compareform-col{width:100%;background:#4b969a;background:linear-gradient(to bottom,#4b969a 0,#5bae71 100%);padding:0 10px 0 30px}}@media screen and (min-width:47em) and (max-width:74.9375em){.c-homepage__top5-col{width:70%}}@media screen and (max-width:64em){.c-homepage__top5-col{width:60%}}@media screen and (max-width:46.9375em){.c-homepage__top5-col{width:100%}.c-homepage__top5-col{padding-left:30px}}@media screen and (min-width:75em),print{.c-homepage__top5-col{width:65%}}@media screen and (min-width:90.0625em){.c-homepage__top5-col{width:70%}}.c-icon-info{height:11px;width:5px;background:url(https://static2.gaslicht.com/sc/2026127-1-1/img/icons/info.svg) center center no-repeat;margin-left:5px}.c-icon-info--border{border:1px solid #767676;border-radius:999em;padding:9px 10px 10px;margin-bottom:-3px}.c-icon-info--input{position:absolute;width:40px;height:auto;right:0;top:0;bottom:0}.c-main-navigation__hamburger:after,.c-main-navigation__hamburger:before{content:""}.c-bencom-25year,.c-list-checkmark--blue>li,.c-list-checkmark>li{background-repeat:no-repeat}.c-latest-news{gap:20px}@media screen and (min-width:47em),print{.c-homepage__compareform{margin-top:-110px}.c-latest-news{flex-wrap:nowrap}.c-bencom-label{float:left;white-space:nowrap}}.c-latest-news__item{flex-grow:1}[data-lazyload-src]{opacity:0;font-size:12px;font-size:.75rem;line-height:16px;font-style:normal}.c-link{font-size:14px;font-size:.875rem;line-height:20px;font-style:normal;color:inherit;font-weight:700;display:inline-block}.c-link--cta{color:#1471d2}.c-link--underline{font-weight:400;text-decoration:underline}.c-list li{padding-left:30px;list-style:none;position:relative}.c-list-checkmark{padding-left:0;margin-bottom:0}.c-list-checkmark>li{list-style:none;padding-left:30px;background-position:left 9px;background-image:url(https://static2.gaslicht.com/sc/2026127-1-1/img/icons/check.svg)}.c-list-checkmark--blue>li{background-image:url(https://static2.gaslicht.com/sc/2026127-1-1/img/icons/check-blue.svg)}.c-list-checkmark--small>li{font-size:14px;font-size:.875rem;line-height:20px;font-style:normal;background-size:13px auto;padding-left:20px;background-position:left 5px;margin-bottom:5px}.c-bencom-label{position:absolute;top:50%;transform:translateY(-50%)}.c-bencom-label__logo{display:inline-block}@media screen and (min-width:47em),print{.c-bencom-label__logo{margin-right:5px}.c-main-navigation__list{white-space:nowrap}}.c-bencom-label__ankeiler{font-size:14px;font-size:.875rem;line-height:20px;font-style:normal;font-weight:700;display:inline-block;color:#004a6b}@media screen and (max-width:57.875em){.c-bencom-label__ankeiler{display:none}}.c-bencom-25year{font-size:14px;font-size:.875rem;line-height:20px;font-style:normal;z-index:1;color:#3d3d3d;fill:#004a6b;position:absolute;right:20px;top:7px;margin-right:100px;padding:20px 40px 20px 20px;background-image:url(https://static2.gaslicht.com/sc/2026127-1-1/img/graphics/confetti.svg);background-size:contain;background-position:right center}@media screen and (max-width:46.9375em){.c-bencom-label__logo--smaller{width:48vw}.c-bencom-25year{right:0;left:0;top:0;transform:translateX(-100%);margin-right:0;padding-right:0}}.c-main-navigation__list{list-style:none;margin:0;padding:0;font-size:0}.c-main-navigation__hamburger{display:inline-block;margin-right:15px;width:26px;position:relative;vertical-align:middle;margin-bottom:3px}.c-main-navigation__hamburger,.c-main-navigation__hamburger:after,.c-main-navigation__hamburger:before{height:3px;border-radius:4px;background-color:#fff}@media screen and (max-width:46.9375em){.c-main-navigation__hamburger{display:none}.c-main-navigation__hamburger,.c-main-navigation__hamburger:after,.c-main-navigation__hamburger:before{background-color:#004a6b}}.c-main-navigation__hamburger:after,.c-main-navigation__hamburger:before{position:absolute;left:0;right:0}.c-main-navigation__hamburger:before{top:-9px}.c-main-navigation__hamburger:after{bottom:-9px}@media screen and (min-width:47em) and (max-width:74.9375em){.c-main-navigation__hamburger{width:16px;margin-right:10px}.c-main-navigation__hamburger,.c-main-navigation__hamburger:after,.c-main-navigation__hamburger:before{height:2px}.c-main-navigation__hamburger:before{top:-7px}.c-main-navigation__hamburger:after{bottom:-7px}}.c-main-navigation__list-item{font-size:16px;font-size:1rem;line-height:30px;font-style:normal;color:#fff;letter-spacing:.4px;display:inline-block;height:50px;vertical-align:top}@media screen and (max-width:63.9375em){.c-main-navigation__list-item{font-size:14px;font-size:.875rem;line-height:24px;letter-spacing:0}}.c-main-navigation__list-item--sticky{font-size:16px;font-size:1rem;line-height:30px;font-style:normal;color:#fff;display:inline-block}.c-main-navigation__list-item--sticky a{text-decoration:none;font-weight:700;display:block;padding-top:0;padding-bottom:0}@media screen and (min-width:75em),print{.c-main-navigation__list-item--sticky a{height:60px;line-height:50px;margin-top:10px;padding-left:12px;padding-right:12px}}@media screen and (min-width:90.0625em){.c-main-navigation__list-item--sticky a{padding-left:15px;padding-right:15px}}@media screen and (min-width:47em) and (max-width:74.9375em){.c-main-navigation__list-item--sticky a{height:60px;line-height:50px;margin-top:10px;padding-left:12px;padding-right:12px}}@media screen and (max-width:46.9375em){.c-main-navigation__list-item--sticky a{height:45px;line-height:35px;margin-top:5px;padding-left:5px;padding-right:5px}}.c-main-navigation__list-item a{text-decoration:none;color:#004a6b;position:relative;height:50px;padding:11px 19px 9px;display:block}@media screen and (min-width:47em) and (max-width:74.9375em){.c-main-navigation__list-item a{padding:11px 14px 9px}}@media screen and (min-width:47em) and (max-width:46.9375em){.c-main-navigation__list-item a.c-main-navigation__current{padding-right:40px}}@media screen and (max-width:63.9375em){.c-main-navigation__list-item a{padding:14px 8px 12px;font-weight:400}}.c-main-navigation__list-item-tab{border-radius:16px 16px 0 0}@media screen and (min-width:47em),print{.c-main-navigation__list-item--sticky{text-align:left}.c-main-navigation__list-item a{color:#fff}.c-main-navigation__list-item a.c-main-navigation__current{background-color:#286f63;text-decoration:none;font-weight:700}.c-main-navigation__list-item+.c-subnavigation{display:none;position:absolute;left:0;right:0;color:#3d3d3d;background-color:#fff;z-index:1001;white-space:wrap;font-size:16px;font-size:1rem;line-height:30px;font-style:normal;box-shadow:0 10px 35px 0 rgba(0,0,0,.35)}}@media screen and (max-width:46.9375em){.c-main-navigation__list-item-tab{border-radius:8px 8px 0 0}.c-main-navigation{display:none;border-top:1px solid #004a6b;padding-top:70px;position:absolute;min-height:100vh;top:0;left:0;right:0;background-color:#fff;z-index:3;transform:translateX(-100%);transform-origin:right top;opacity:0;text-align:center}.c-main-navigation__list-item{font-size:23px;font-size:1.4375rem;line-height:30px;font-style:normal;display:block;padding:20px 0;height:auto}.c-main-navigation__list-item a{width:100%;display:block;padding:0;height:auto;font-size:23px;font-size:1.4375rem;line-height:30px;font-style:normal;font-weight:700}.c-subnavigation{position:absolute;min-height:100vh;height:100vh;padding-top:30px;top:0;overflow:hidden;z-index:3;left:0;right:0;background-color:#fff;transform:translateX(-100%) translateY(0);transform-origin:left center;opacity:0;display:block!important;white-space:wrap;font-size:16px;font-size:1rem;line-height:30px;font-style:normal}}.c-header-notification{background-color:rgba(0,0,0,.15);color:#fff;padding:10px 20px 4px}.c-site{position:relative}.c-site__header-sticky{background-color:rgba(40,111,99,.95);position:fixed;top:0;left:0;width:100dvw;z-index:6;will-change:transform;transform:translateY(-100%);opacity:0}.c-site__body{background-color:#f7f7f7}.c-site__header-part--account,.c-site__header-part--helpdesk{text-align:right}.c-site__header-part--logo{align-self:center}@media screen and (max-width:63.9375em){.c-site__header-part{flex-basis:auto}.c-site__header-part--logo{width:202px;order:3}.c-site__header-part--helpdesk{text-align:left;order:2;width:calc(50% - 202px/2)}.c-site__header-part--account{order:4;width:calc(50% - 202px/2)}}@media screen and (max-width:46.9375em){.c-header-notification{padding-left:10px;padding-right:10px}.c-site__header-part--logo img{max-width:100%!important}.c-site__header-inner{min-height:64px}}.c-site__header-inner--sticky{height:70px}.c-site__navigation{position:absolute;left:0;right:0}@media screen and (min-width:47em),print{.c-site__header-inner{min-height:100px;padding-top:50px}.c-site__body--nav-offset{margin-top:50px}.c-site__navigation{top:100px;height:50px;background-color:#30816f}}.c-spec{font-size:20px;font-size:1.25rem;line-height:28px;font-family:Oxygen,sans-serif;font-style:normal}@media screen and (max-width:46.9375em){.c-site__header-inner--sticky{height:50px}.c-site__navigation{top:64px;height:0}.c-spec{font-size:14px;font-size:.875rem;line-height:20px}}.c-spec--amount{font-size:28px;font-size:1.75rem;line-height:28px}@media screen and (max-width:46.9375em){.c-spec--amount{font-size:16px;font-size:1rem;line-height:20px}}.c-star-rating{position:relative;height:18px;width:100px}.c-star-rating__empty,.c-star-rating__full{display:block;position:absolute;top:0;left:0;bottom:0}.c-star-rating__empty{right:0;background:url(https://static2.gaslicht.com/sc/2026127-1-1/img/icons/star-empty.svg) left center repeat-x}.c-star-rating__full{background:url(https://static2.gaslicht.com/sc/2026127-1-1/img/icons/star-full.svg) left center repeat-x}.c-tooltip{display:none}.c-tag{font-size:14px;font-size:.875rem;line-height:20px;padding:3px 10px 2px;display:inline-block;border-radius:4px}.c-tag--border{border:1px solid}.c-tag--small{padding:0 7px 1px;margin-top:2px;white-space:nowrap;font-size:12px;font-size:.75rem;line-height:16px;font-style:normal}.c-tag--blue{font-weight:700;color:#004a6b;background-color:#dfedfc}.c-gl-input-box--vertical [disabled],.c-gl-input-box--vertical [disabled]~*{opacity:.2}.c-gl-compare-widget__usage-box{display:none;vertical-align:middle}.c-gl-compare-widget__input:checked~.c-gl-compare-widget__usage-box{display:block}.c-gl-compare-widget__usage-box.estimate{line-height:1;padding:12px}.c-gl-compare-widget__person-wrapper{border:1px solid #d5d5d5;border-radius:16px;display:flex;justify-content:space-around;align-items:center;height:50px}@media screen and (min-width:75em),print{.c-gl-compare-widget__person-wrapper{padding-left:5px;padding-right:5px}}.c-gl-compare-widget__electricity-usage,.c-gl-compare-widget__gas-usage{padding-left:20px;background-position:left center;background-repeat:no-repeat}.c-gl-compare-widget__person{color:#d5d5d5}.c-gl-compare-widget__person.active{color:#3d3d3d}.c-gl-compare-widget__person svg{fill:currentColor;display:block}.c-gl-compare-widget__electricity-redelivery,.c-gl-compare-widget__electricity-usage,.c-gl-compare-widget__gas-usage{color:#767676;font-size:14px;white-space:nowrap;padding-top:1px}.c-gl-compare-widget__electricity-usage{background-image:url(https://static2.gaslicht.com/sc/2026127-1-1/img/icons/electricity.svg)}.c-gl-compare-widget__gas-usage{background-image:url(https://static2.gaslicht.com/sc/2026127-1-1/img/icons/gas.svg)}.c-gl-compare-widget__electricity-redelivery{background-image:url(https://static2.gaslicht.com/sc/2026127-1-1/img/icons/solar-panel.svg);background-repeat:no-repeat;padding-left:30px;background-position:left 3px}.c-gl-compare-widget__electricity-input,input.c-gl-compare-widget__electricity-input{background-image:url(https://static2.gaslicht.com/sc/2026127-1-1/img/icons/electricity.svg);background-repeat:no-repeat;padding-left:20px;background-position:10px center;padding-right:44px;text-align:right}.c-gl-compare-widget__gas-input,input.c-gl-compare-widget__gas-input{background-image:url(https://static2.gaslicht.com/sc/2026127-1-1/img/icons/gas.svg);background-repeat:no-repeat;padding-left:20px;background-position:10px center;padding-right:36px;text-align:right}.c-gl-compare-widget__redelivery-input,input.c-gl-compare-widget__redelivery-input{background-image:url(https://static2.gaslicht.com/sc/2026127-1-1/img/icons/solar-panel.svg);background-repeat:no-repeat;padding-left:30px;background-position:5px center;padding-right:44px;text-align:right}.c-gl-compare-widget__usage-unit{position:absolute;top:50%;transform:translateY(-50%);font-size:14px;font-size:.875rem;line-height:15px;color:#767676;right:10px}.u-border--top{border-top:1px solid #d5d5d5}.c-gl-compare-widget__gas-input-wrapper{width:50%}.c-gl-compare-widget__no-gas-wrapper{width:50%}.c-gl-compare-widget__no-gas-info-icon{margin-bottom:-6px}.c-gl-compare-widget__no-gas-label{margin-left:5px;color:#767676}@media screen and (max-width:46.9375em){.c-gl-compare-widget__no-gas-label{font-size:14px;font-size:.875rem;line-height:20px;font-style:normal}}@media screen and (min-width:47em) and (max-width:74.9375em){.c-homepage__compareform-col .c-gl-compare-widget__no-gas-label{font-size:12px;font-size:.75rem;line-height:16px;font-style:normal}}@media screen and (min-width:72em){.c-homepage__compareform-col .c-gl-compare-widget__no-gas-label{font-size:14px;font-size:.875rem;line-height:20px;font-style:normal}}.c-gl-compare-widget__reset{background-image:url(https://static2.gaslicht.com/sc/2026127-1-1/img/icons/trash-grey.svg);background-repeat:no-repeat;font-size:12px;font-size:.75rem;line-height:15px;color:#767676;display:inline-block;background-position:left center;padding-left:25px}input.c-gl-compare-widget__solarpanel-input{text-align:center;padding-right:2px;padding-left:2px}.c-gl-compare-widget__solarpanel-min,.c-gl-compare-widget__solarpanel-plus{text-align:center;font-size:30px;line-height:20px;border:1px solid #d5d5d5;width:100%;padding-top:14px;padding-bottom:14px}.c-gl-compare-widget__solarpanel-min{border-right:none}.c-gl-compare-widget__solarpanel-plus{border-left:none}@media screen and (min-width:47em),print{.c-gl-landing-page{background-color:#5bae71;background:linear-gradient(to bottom,#5bae71 0,#4b969a 100%)}.c-gl-landing-page__header{min-height:150px}}.c-gl-landing-page p{margin-bottom:0}@media screen and (max-width:46.9375em){.c-gl-landing-page__header{background-color:#5bae71;background:linear-gradient(to bottom,#5bae71 0,#4b969a 100%)}}.c-gl-landing-page__content{background-image:url(https://static2.gaslicht.com/sc/2026127-1-1/img/graphics/gaslicht/landing-page-footer.svg);background-repeat:no-repeat;background-position:right bottom;background-size:75%}.mb{margin-bottom:20px!important}.mr{margin-right:20px!important}.mt{margin-top:20px!important}.u-1\/1{width:100%!important}.u-1\/2{width:50%!important;flex:none!important}.u-1\/3{flex:none!important}.u-1\/3{width:33.3333333333%!important}.u-1\/4{flex:none!important}.u-1\/4{width:25%!important}.u-3\/4{flex:none!important}.u-3\/4{width:75%!important}@media screen and (max-width:46.9375em){.c-gl-landing-page__content{background-color:#5bae71;background-size:140% auto;background-position:10px bottom}.u-1\/1-palm{width:100%!important}.u-1\/2-palm{width:50%!important;flex:none!important}}@media screen and (min-width:47em) and (max-width:74.9375em){.u-1\/2-lap{width:50%!important;flex:none!important}.u-1\/3-lap{width:33.3333333333%!important;flex:none!important}.u-3\/4-lap{width:75%!important;flex:none!important}.u-1\/5-lap{width:20%!important;flex:none!important}.u-3\/5-lap{width:60%!important;flex:none!important}.u-3\/10-lap{width:30%!important;flex:none!important}}@media screen and (min-width:47em),print{.u-1\/3-default{width:33.3333333333%!important;flex:none!important}.u-1\/5-default{width:20%!important;flex:none!important}}.ml{margin-left:20px!important}.mt--{margin-top:5px!important}.mb--{margin-bottom:5px!important}.mh-,.mr-{margin-right:10px!important}.mh-,.ml-{margin-left:10px!important}.mt-{margin-top:10px!important}.mb-{margin-bottom:10px!important}.mt\+{margin-top:40px!important}.mb\+{margin-bottom:40px!important}.ml0{margin-left:0!important}.mb0{margin-bottom:0!important}.p{padding:20px!important}.pt{padding-top:20px!important}.pr{padding-right:20px!important}.pb{padding-bottom:20px!important}.pl{padding-left:20px!important}.ph{padding-right:20px!important;padding-left:20px!important}.ph--,.pr--{padding-right:5px!important}.ph--,.pl--{padding-left:5px!important}.pv{padding-top:20px!important;padding-bottom:20px!important}.pt--{padding-top:5px!important}.pb--{padding-bottom:5px!important}.pr-{padding-right:10px!important}.pl-{padding-left:10px!important}.pt-,.pv-{padding-top:10px!important}.pb-,.pv-{padding-bottom:10px!important}.p-{padding:10px!important}.ph\+{padding-right:40px!important}.ph\+{padding-left:40px!important}.pv\+{padding-top:40px!important}.pv\+{padding-bottom:40px!important}.pb\+\+{padding-bottom:80px!important}.ph0{padding-right:0!important}.ph0{padding-left:0!important}.p0{padding:0!important}@media screen and (max-width:46.9375em){.palm-mb{margin-bottom:20px!important}.palm-mt--{margin-top:5px!important}.palm-mt-{margin-top:10px!important}}@media screen and (min-width:47em),print{.default-mr-{margin-right:10px!important}.default-mt-{margin-top:10px!important}.default-ph{padding-right:20px!important}.default-ph{padding-left:20px!important}.default-pb{padding-bottom:20px!important}.default-p{padding:20px!important}}@media screen and (min-width:47em) and (max-width:74.9375em){.lap-mt0{margin-top:0!important}.lap-pr{padding-right:20px!important}.lap-pt{padding-top:20px!important}}@media screen and (max-width:74.9375em){.u-11\/24-portable{width:45.8333333333%!important;flex:none!important}.u-13\/24-portable{width:54.1666666667%!important;flex:none!important}.portable-mb{margin-bottom:20px!important}.portable-ph{padding-right:20px!important}.portable-ph{padding-left:20px!important}}@media screen and (min-width:75em),print{.u-1\/2-desk{width:50%!important;flex:none!important}.u-2\/3-desk{width:66.6666666667%!important;flex:none!important}.u-1\/4-desk{width:25%!important;flex:none!important}.u-12\/24-desk{width:50%!important;flex:none!important}.desk-mb--{margin-bottom:5px!important}.desk-mb\+\+{margin-bottom:80px!important}.desk-pr{padding-right:20px!important}.desk-pl{padding-left:20px!important}}@media screen and (min-width:90.0625em){.desk-wide-pl{padding-left:20px!important}}@media screen and (max-width:46.9375em){.palm-mb\+\+{margin-bottom:80px!important}.palm-pt,.palm-pv{padding-top:20px!important}.palm-pv{padding-bottom:20px!important}.palm-pt--{padding-top:5px!important}.palm-ph-,.palm-pr-{padding-right:10px!important}.palm-ph-{padding-left:10px!important}.palm-pt-,.palm-pv-{padding-top:10px!important}.palm-pb-,.palm-pv-{padding-bottom:10px!important}.palm-p-{padding:10px!important}.palm-pb\+{padding-bottom:40px!important}}@media screen and (min-width:47em) and (max-width:74.9375em){.lap-ph-{padding-right:10px!important}.lap-ph-,.lap-pl-{padding-left:10px!important}.lap-pl\+{padding-left:40px!important}}@media screen and (min-width:47em),print{.default-pr\+{padding-right:40px!important}.default-pt\+,.default-pv\+{padding-top:40px!important}.default-pv\+{padding-bottom:40px!important}.default-ph0{padding-right:0!important}.default-ph0{padding-left:0!important}}@media screen and (min-width:75em),print{.desk-pt\+{padding-top:40px!important}}.u-flex--vertical-center{display:flex;align-items:center}.u-block--vertical-center{position:absolute;top:50%;transform:translateY(-50%)}.u-vertical-align--middle{vertical-align:middle}.u-vertical-align--top{vertical-align:top}.u-text-align--right{text-align:right}.u-text-align--left{text-align:left}.u-text-align--center{text-align:center}@media screen and (max-width:46.9375em){.palm-pt0{padding-top:0!important}.palm-p0{padding:0!important}.u-palm-text-align--center{text-align:center}}.u-float--left{float:left}.u-perfect-square{aspect-ratio:1/1}.u-border{border:1px solid #d5d5d5}.u-border-radius{border-radius:16px}.u-border-radius-{border-radius:8px}.u-border-radius--none{border-radius:0!important}.u-border-radius--bottom{border-top-left-radius:0;border-top-right-radius:0}.u-border-radius--right{border-top-left-radius:0;border-bottom-left-radius:0}.u-border-radius--left{border-top-right-radius:0;border-bottom-right-radius:0}.u-text-color-grey{color:#767676}.u-text-color-grey--base{color:#767676}.u-text-color-grey--dark{color:#3d3d3d}.u-text-color-grey--light{color:#d5d5d5}.u-text-color-white{color:#fff}.u-bg-color-grey--x-light{background-color:#f7f7f7}.u-bg-color-white,.u-bg-color-white--base{background-color:#fff}.u-text-color-black{color:#000}.u-text-color-brand--support{color:#004a6b}.u-text-color-brand--cta{color:#1471d2}.u-bg-color-brand--cta{background-color:#1471d2}.u-display--inline-block{display:inline-block}.u-display--block{display:block}.u-display--none{display:none}@media screen and (max-width:46.9375em){.u-palm-display--block{display:block!important}.u-palm-display--none{display:none!important}}@media screen and (min-width:47em) and (max-width:74.9375em){.u-lap-display--none{display:none!important}}@media screen and (min-width:47em),print{.u-default-display--inline-block{display:inline-block!important}.u-default-display--none{display:none!important}}.u-whiten{filter:grayscale(100%) brightness(100) opacity(.5)}.u-position--relative{position:relative}.u-position--static{position:static}.beta{font-weight:700;font-style:italic}.u-dropshadow{box-shadow:0 5px 25px 0 rgba(0,0,0,.2)}.u-dropshadow--hover{position:relative;transform-origin:top left;color:#3d3d3d}.u-dropshadow--hover::after{content:"";position:absolute;top:0;right:0;bottom:0;left:0;opacity:0;box-shadow:0 0 10px 0 rgba(0,0,0,.3);border-radius:inherit}.u-text-shadow{text-shadow:0 2px 10px rgba(0,0,0,.1)}svg{fill:currentColor}svg .u-svg-fill{fill:inherit}.beta{font-size:32px;font-size:2rem;line-height:35px}@media screen and (max-width:46.9375em){.u-dropshadow--hover::after{box-shadow:0 0 20px 0 rgba(0,0,0,.2)}.beta{font-size:28px;font-size:1.75rem;line-height:28px}}.delta,.epsilon{line-height:30px}.default-font-size,.delta,.epsilon,.zeta{font-style:normal}.delta{font-size:23px;font-size:1.4375rem}.epsilon{font-size:20px;font-size:1.25rem}.zeta{font-size:14px;font-size:.875rem;line-height:20px}.default-font-size{font-size:16px;font-size:1rem;line-height:30px}.u-base-line-height{line-height:1.2!important}@media screen and (max-width:46.9375em){.palm-delta{font-size:23px;font-size:1.4375rem;line-height:30px;font-style:normal}.palm-epsilon{font-size:20px;font-size:1.25rem;line-height:30px;font-style:normal}.palm-default-font-size{font-size:16px;font-size:1rem;line-height:30px;font-style:normal}.palm-small{font-size:12px;font-size:.75rem;line-height:16px;font-style:normal}.u-palm-visuallyhidden{border:0!important;clip:rect(0 0 0 0)!important;height:1px!important;margin:-1px!important;overflow:hidden!important;padding:0!important;position:absolute!important;width:1px!important}}@media screen and (min-width:47em) and (max-width:74.9375em){.lap-gamma{font-size:28px;font-size:1.75rem;line-height:28px;font-weight:700;font-style:italic}}.u-weight--normal{font-weight:400}.u-weight--bold{font-weight:700}.u-weight--italic-bold{font-weight:700;font-style:italic}.u-font-style--italic{font-style:italic}.u-text-transform--uppercase[type=text]::-webkit-input-placeholder{text-transform:none}.u-text-transform--uppercase[type=text]::-moz-placeholder{text-transform:none}.u-text-transform--uppercase[type=text]:-ms-input-placeholder{text-transform:none}.u-text-decoration--dashed-underline{-webkit-text-decoration-line:underline;text-decoration-line:underline;-webkit-text-decoration-style:dashed;text-decoration-style:dashed;text-underline-offset:.2rem;text-decoration-thickness:from-font}.u-white-space--nowrap{white-space:nowrap}@media screen and (min-width:75em),print{.u-desk-text-align--left{text-align:left}.u-desk-display--none{display:none!important}.u-desk-white-space--nowrap{white-space:nowrap}}@media screen and (min-width:47em),print{.u-default-visuallyhidden{border:0!important;clip:rect(0 0 0 0)!important;height:1px!important;margin:-1px!important;overflow:hidden!important;padding:0!important;position:absolute!important;width:1px!important}}.u-visibility--hidden{visibility:hidden}.c-inputfields__input--checkbox,.c-inputfields__input--radio,.u-visuallyhidden{border:0!important;clip:rect(0 0 0 0)!important;height:1px!important;margin:-1px!important;overflow:hidden!important;padding:0!important;position:absolute!important;width:1px!important}.u-zindex--1{z-index:1}.u-clearfix{display:flow-root}.u-clearfix::after{content:"";display:table;clear:both}</style>
+<script id="loadcss">
+var inlineStyles=loadCSS("https://static2.gaslicht.com/sc/2026127-1-1/gaslicht/css/styles.min.css",document.getElementById("loadcss"));onloadCSS(inlineStyles,function(){var n=new Date;n.setDate(n.getDate()+14);document.cookie="cdnversion=2026127-1-1; expires="+n+";";document.getElementById("inline-styles")&&(document.getElementById("inline-styles").innerHTML="")});
+</script>
+<noscript><link rel="stylesheet" href="https://static2.gaslicht.com/sc/2026127-1-1/gaslicht/css/styles.min.css" lazyload /></noscript>
+</head>
+<body class="consument">
+<!-- Google Tag Manager -->
+<noscript><iframe src="//www.googletagmanager.com/ns.html?id=GTM-M8VFTRW" height="0" width="0" style="display: none; visibility: hidden"></iframe></noscript>
+<!-- End Google Tag Manager -->
+<section class="c-site">
+<header class="js-site-header c-site__header c-site__header-sticky">
+<div class="o-container">
+<div class="layout layout--flush layout--flex c-site__header-inner--sticky">
+<div class="layout__item c-site__header-part c-site__header-part--logo">
+<a href="#top" class="js-smooth-scroll">
+<img src="https://static2.gaslicht.com/sc/2026127-1-1/img/logos/logo-internal/logo-gaslicht-white.svg" alt="Logo Gaslicht.com" width="200" height="34" />
+</a>
+</div>
+<div class="layout__item c-site__header-part c-site__header-part--avatar u-default-display--none">
+<img src="https://static2.gaslicht.com/sc/2026127-1-1/img/graphics/ben-thumbsup.svg" title="Oprichter Ben Woldring" />
+</div>
+<div class="layout__item layout__item--flex-center c-site__header-part--helpdesk">
+<button type="button" class="js-tooltip-account c-main-navigation__list-item-tab ph0 u-display--inline-block u-hover-text-decoration--none u-text-color-white pb- default-mt- palm-mt-- palm-pt--" data-subnavigation="#nav-helpdesk" data-tooltip-trigger="click" title="Helpdesk">
+<div class="c-helpdesk-header-button">
+<div class="c-helpdesk-header-button__icon default-mr-"><svg width="18" height="19" viewBox="0 0 18 19" xmlns="http://www.w3.org/2000/svg"><title></title><path d="M11.543 10.414c.102 0 .482.172 1.143.516.66.343 1.01.55 1.048.62a.5.5 0 0 1 .024.177c0 .257-.067.554-.2.89-.124.305-.402.56-.831.768-.43.207-.829.31-1.196.31-.445 0-1.187-.242-2.226-.726a6.688 6.688 0 0 1-1.992-1.383c-.563-.57-1.141-1.293-1.735-2.168-.562-.836-.84-1.594-.832-2.273V7.05c.024-.711.313-1.328.867-1.852a.887.887 0 0 1 .61-.258c.047 0 .117.006.21.018.094.012.169.018.223.018.149 0 .252.025.31.076.06.05.12.158.182.322.063.156.192.5.387 1.031.195.532.293.824.293.88 0 .163-.135.388-.404.673-.27.285-.404.467-.404.545 0 .055.02.113.058.176.266.57.664 1.105 1.195 1.605.438.414 1.028.809 1.77 1.184a.52.52 0 0 0 .258.082c.117 0 .328-.19.633-.569.304-.378.507-.568.609-.568zm-2.379 6.211c.992 0 1.943-.195 2.854-.586a7.421 7.421 0 0 0 2.35-1.57 7.421 7.421 0 0 0 1.57-2.35 7.17 7.17 0 0 0 .585-2.853 7.17 7.17 0 0 0-.585-2.854 7.421 7.421 0 0 0-1.57-2.35 7.421 7.421 0 0 0-2.35-1.57 7.162 7.162 0 0 0-2.854-.586 7.17 7.17 0 0 0-2.853.586c-.91.39-1.694.914-2.35 1.57a7.421 7.421 0 0 0-1.57 2.35 7.162 7.162 0 0 0-.586 2.854c0 1.586.468 3.023 1.406 4.312l-.926 2.73 2.836-.902a7.206 7.206 0 0 0 4.043 1.219zm0-16.195c1.195 0 2.338.234 3.428.703A8.924 8.924 0 0 1 15.41 3.02a8.924 8.924 0 0 1 1.887 2.818A8.586 8.586 0 0 1 18 9.266a8.586 8.586 0 0 1-.703 3.427 8.924 8.924 0 0 1-1.887 2.819 8.924 8.924 0 0 1-2.818 1.886 8.586 8.586 0 0 1-3.428.704A8.7 8.7 0 0 1 4.887 17L0 18.57l1.594-4.746A8.625 8.625 0 0 1 .328 9.266a8.58 8.58 0 0 1 .703-3.428A8.924 8.924 0 0 1 2.918 3.02a8.924 8.924 0 0 1 2.818-1.887A8.586 8.586 0 0 1 9.164.43z" fill="#43d854" class="u-svg-fill" fill-rule="evenodd"/></svg></div>
+<div class="u-base-line-height u-palm-display--none">
+<strong>Hulp nodig?</strong>
+</div>
+</div>
+</button>
+<section id="nav-helpdesk" class="c-tooltip c-subnavigation">
+<div class="default-p palm-p- mh-" style="width: 320px">
+<div class="epsilon mb- u-weight--bold">Heeft u een vraag?</div>
+<a href="/contact" class="js-helpdesk-popup js-close-tooltip c-button c-button--small c-button--cta">Neem contact op</a>
+<ul class="o-list-links zeta u-weight--bold">
+<li><a href="/veelgestelde-vragen">Veelgestelde vragen</a></li>
+<li><a href="/zoeken">Zoeken op de site</a></li>
+</ul>
+</div>
+</section>
+</div>
+<div class="layout__item c-site__header-part c-site__header-part--account u-palm-display--none">
+<div class="c-main-navigation__list-item--sticky desk-wide-pl desk-pl lap-pl-">
+<a href="https://account.gaslicht.com/login" rel="nofollow" data-subnavigation="#nav-account" class="js-tooltip-account u-white-space--nowrap c-main-navigation__list-item-tab desk-pr" data-tooltip-trigger="click">
+<span style="background-image: url(https://static2.gaslicht.com/sc/2026127-1-1/img/graphics/ben-avatar.svg)" class="c-account-profile__picture--navigation c-account-profile__picture--navigation-sticky"></span>
+<span class="u-display--inline-block u-vertical-align--top">Inloggen</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</header>
+<header role="banner" class="c-site__header">
+<div class="o-container palm-ph- u-clearfix c-site__header-inner">
+<section class="c-action-header c-action-header--gl c-action-header__pw-arrow u-palm-display--none u-block--vertical-center">
+<a href="https://www.poliswijzer.nl/zorgverzekering?utm_source=gaslicht&utm_medium=referral&utm_campaign=pwzorg2027&utm_content=Header" rel="noopener nofollow" onclick="GTM.dlClickOut('Poliswijzer.nl','Header')" target="_blank" class="layout layout--auto layout--middle layout--small u-desk-text-align--left">
+<div class="layout__item">
+</div>
+<div class="layout__item u-lap-display--none zeta">
+<h6 class="default-font-size mb-- u-base-line-height">Vergelijk via ons je zorgverzekering</h6>
+<div class="zeta u-text-color-grey">
+Voor 31 december via
+<span class="c-link c-link--cta">Poliswijzer.nl</span>
+</div>
+</div>
+<div class="layout__item u-desk-display--none">
+<h6 class="default-font-size desk-mb-- u-base-line-height">Zorgverzekering?</h6>
+</div>
+</a>
+</section>
+<section class="c-bencom-label">
+<a href="/" title="Gaslicht.com homepage" class="c-bencom-label__logo c-bencom-label__logo--smaller">
+<img src="https://static2.gaslicht.com/sc/2026127-1-1/img/logos/logo-internal/logo-gaslicht.svg" alt="Logo Gaslicht.com" width="201" height="36" />
+</a>
+<div class="c-bencom-label__ankeiler u-palm-visuallyhidden">De onafhankelijke energievergelijker</div>
+</section>
+<a href="/uitleg/18674" rel="noopener nofollow" class="js-popup c-ben-woldring" onclick="GTM.dlClickOut('Website van het jaar','Header')" target="_blank">
+<img data-lazyload-src="https://static2.gaslicht.com/sc/2026127-1-1/img/logos/logo-external/websitevanhetjaar2026.svg" alt="Logo Website van het jaar 2026" height="85" />
+<img src="https://static2.gaslicht.com/sc/2026127-1-1/img/graphics/ben-wvhjwin.svg" width="155" height="100" alt="Ben Woldring" title="Oprichter Ben Woldring" />
+</a>
+<button type="button" class="u-default-visuallyhidden c-helpdesk-icon-mobile c-tooltip-trigger js-tooltip-trigger" data-tooltip-content=".js-helpdesk-content" title="Helpdesk"><svg width="15" height="15" viewBox="0 0 15 15" xmlns="http://www.w3.org/2000/svg">
+<path d="M14.143 12.027c0 .18-.034.417-.1.708a3.99 3.99 0 0 1-.212.688c-.14.335-.549.69-1.225 1.065-.63.341-1.252.512-1.868.512-.181 0-.357-.012-.528-.035a4.342 4.342 0 0 1-.577-.126 8.188 8.188 0 0 1-.477-.145c-.104-.037-.29-.106-.558-.206-.268-.1-.432-.161-.492-.181a9.097 9.097 0 0 1-1.758-.834c-.857-.529-1.743-1.25-2.657-2.164-.914-.914-1.635-1.8-2.164-2.657a9.097 9.097 0 0 1-.834-1.758c-.02-.06-.08-.224-.18-.492-.101-.268-.17-.454-.207-.558a8.188 8.188 0 0 1-.145-.477 4.342 4.342 0 0 1-.126-.577A3.875 3.875 0 0 1 0 4.262c0-.616.17-1.239.512-1.868.375-.676.73-1.085 1.065-1.225a3.99 3.99 0 0 1 .688-.211c.291-.067.527-.1.708-.1.094 0 .164.01.211.03.12.04.298.294.533.763.073.127.174.308.3.542.128.234.245.447.352.638.108.19.211.37.312.537l.176.251c.097.141.169.26.216.357.046.097.07.193.07.286 0 .134-.096.302-.286.503-.191.2-.399.385-.623.552a6.05 6.05 0 0 0-.623.532c-.19.188-.286.342-.286.462 0 .06.017.136.05.226s.062.16.085.206c.024.047.07.128.141.241l.116.191a10.498 10.498 0 0 0 1.747 2.36c.657.657 1.443 1.24 2.36 1.748.014.007.078.046.192.116.113.07.194.117.24.14.048.024.116.053.207.086.09.033.165.05.226.05.12 0 .274-.095.462-.286a6.05 6.05 0 0 0 .532-.623c.167-.224.352-.432.552-.623.201-.19.369-.286.503-.286.093 0 .189.024.286.07.097.047.216.12.357.216.14.098.224.156.25.176a27.897 27.897 0 0 0 1.176.663c.234.127.415.228.542.301.47.235.724.412.764.533.02.047.03.117.03.21z" fill="#419BF9" class="u-svg-fill" fill-rule="evenodd"></path>
+</svg><span class="u-visuallyhidden">Contact</span></button>
+<a href="https://account.gaslicht.com/login" rel="nofollow" class="u-default-visuallyhidden c-account-button-mobile" title="Mijn Bencompare"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="15" height="15"><path class="u-svg-fill" d="M437.02 330.98c-27.883-27.882-61.071-48.523-97.281-61.018C378.521 243.251 404 198.548 404 148 404 66.393 337.607 0 256 0S108 66.393 108 148c0 50.548 25.479 95.251 64.262 121.962-36.21 12.495-69.398 33.136-97.281 61.018C26.629 379.333 0 443.62 0 512h40c0-119.103 96.897-216 216-216s216 96.897 216 216h40c0-68.38-26.629-132.667-74.98-181.02zM256 256c-59.551 0-108-48.448-108-108S196.449 40 256 40s108 48.448 108 108-48.449 108-108 108z"/></svg><span class="u-visuallyhidden">Inloggen</span></a>
+<button class="hamburger hamburger--squeeze" type="button" aria-label="Menu">
+<span class="hamburger-box">
+<span class="hamburger-inner"></span>
+</span>
+</button>
+</div>
+<nav class="u-visuallyhidden">
+<div class="delta u-weight--bold">Spring snel naar:</div>
+<ul>
+<li><a href="#navigation" title="">Navigatie</a></li>
+<li><a href="#main" title="">Inhoud</a></li>
+</ul>
+</nav>
+</header>
+<main role="main" class="c-site__body c-site__body--nav-offset">
+<div class="c-gl-landing-page">
+<div class="c-gl-landing-page__header default-pt+ palm-pt0 pb--">
+<div class="o-container u-text-color-white pt">
+<div class="u-3/5-lap default-pr">
+</div>
+</div>
+</div>
+<div class="c-gl-landing-page__content c-gl-landing-page__content--error o-container pb++ palm-p0 u-zindex--1">
+<div class="layout layout--rev">
+<div class="layout__item u-3/10-lap c-homepage__compareform-col palm-pb+">
+<div class="c-homepage__compareform u-bg-color-white u-border-radius u-dropshadow u-position--relative">
+<div class="ph+ palm-pt- lap-pt desk-pt+ palm-pt  palm-mb  pb portable-ph">
+<div class="o-toggle__wrapper--inverse">
+<div class="epsilon u-weight--italic-bold mb  u-palm-visuallyhidden u-desk-white-space--nowrap"></div>
+<div data-async-url="/partials/inputbox">
+<form class="js-compare-widget__form c-gl-input-box--vertical" action="/energievergelijker/start" method="POST" novalidate="novalidate" autocomplete="off" data-model-has-saved-input="False" data-default-load="true">
+<input name="__RequestVerificationToken" type="hidden" value="bcaFhl9GDt6OctIo7sWZSrBFJrJrzCAqUS8URQWibaFus8xavuZ5sa0lt1ufw_6G8huRVJf_ANsa733eYS4sIiooUMs1" />
+<div>
+<div class="layout layout--small mb-">
+<div class="layout__item u-1/2">
+<label class="u-weight--bold u-display--inline-block" for="postal">Postcode</label>
+<div class="u-position--relative">
+<input autocapitalize="characters" class="js-postal-mask u-text-transform--uppercase c-gl-input-box__input" data-message-regex="<!--ResId: 188-->U heeft uw postcode niet juist ingevuld" id="postal" maxlength="7" name="postal" type="text" value="" />
+<button type="button" aria-label="Uitleg over de postcode invoer" class="js-tooltip-trigger c-icon-info c-icon-info--input ml0" tabindex="-1" data-tooltip-trigger="click" data-tooltip-side="bottom" data-tooltip-gtm-action="Click on item" data-tooltip-gtm-label="Postcode uitleg"></button>
+<span class="c-tooltip">
+<p class="mb- u-weight--bold">Wij vragen uw adresgegevens om de kosten nauwkeurig te berekenen.
+<p class="mb-">
+Voor statistische doeleinden bewaren we alleen uw postcode, maar zonder huisnummer zodat uw privacy gewaarborgd blijft.
+</p>
+Wij delen uw adresgegevens niet met derden.
+</span>
+</div>
+</div>
+<div class="layout__item u-1/4">
+<label class="u-weight--bold u-display--inline-block" for="housenr">
+Huisnr.
+</label>
+<input class="c-gl-input-box__input" id="housenr" name="houseNr" type="number" min="1" pattern="[0-9]*"/>
+</div>
+<div class="layout__item u-1/4">
+<label class="u-weight--bold u-display--inline-block" for="housenrAdditional">Toev.</label>
+<input class="c-gl-input-box__input" id="housenrAdditional" name="housenrAdditional" type="text" />
+</div>
+</div>
+<div class="o-toggle__wrapper--inverse mt">
+<div class="c-gl-compare-widget__current-supplier mb- js-currentprovider-autocomplete" data-providerlogo-baseurl="https://static2.gaslicht.com/v/2026127-1-1/UserFiles/Image/LogosV3/EnergieLeveranciers/svg/">
+<div class="c-gl-compare-widget__move">
+<input name="huidigeLeverancier" id="verhuizing" type="checkbox" value="verhuizen" class="js-compare-widget__move-checkbox c-inputfields__input--checkbox">
+<label for="verhuizing" class="c-inputfields__label pl c-inputfields__label--small mb-- u-white-space--nowrap ">
+<span class="c-gl-compare-widget__move-label">
+<span class="u-portable-display--none">Ik ga verhuizen</span>
+<span class="u-desk-display--none">Verhuizing</span>
+</span>
+</label>
+</div>
+<div>
+<label class="c-filter-section__sub-heading" for="huidigeLeverancier">
+Huidige leverancier
+</label>
+<span class="c-icon-info c-icon-info--border js-tooltip-trigger" data-tooltip-side="top" data-tooltip-trigger="click"></span>
+<div class="c-tooltip">
+<!--ResId: 146-->Acties gelden soms alleen voor nieuwe klanten. Door uw huidige leverancier in te vullen kunnen we het aanbod op uw situatie aanpassen.
+</div>
+<div>
+<div class="o-select">
+<select id="huidigeLeverancier" name="huidigeLeverancier" onchange="GTM.dlCompareFilter('Huidige leverancier', this)">
+<option value="" data-default="true">Weet ik niet / staat er niet bij / n.v.t.</option>
+<option value="verhuizen" >
+Verhuizing
+</option>
+<option value="nog geen contract" >
+Ik heb nog geen contract
+</option>
+<option value="" disabled="disabled" >
+&lt;hr&gt;
+</option>
+<option value="eneco" >
+Eneco
+</option>
+<option value="essent" >
+Essent
+</option>
+<option value="vattenfall" >
+Vattenfall
+</option>
+<option value="" disabled="disabled" >
+&lt;hr&gt;
+</option>
+<option value="anwb-energie" >
+ANWB Energie
+</option>
+<option value="audax-renewables" >
+Audax Renewables
+</option>
+<option value="basic-powered-by-vattenfall" >
+Basic - Powered by Vattenfall
+</option>
+<option value="budgetthuis" >
+Budget Thuis
+</option>
+<option value="clean-energy" >
+Clean Energy
+</option>
+<option value="coolblue-energie" >
+Coolblue Energie
+</option>
+<option value="delta" >
+DELTA Energie
+</option>
+<option value="de-groene-belangenbehartiger" >
+DGB Energie
+</option>
+<option value="easyenergy" >
+easyEnergy
+</option>
+<option value="elix" >
+Elix
+</option>
+<option value="energie-vanons" >
+Energie VanOns
+</option>
+<option value="energiedirect" >
+Energiedirect
+</option>
+<option value="energiek" >
+Energiek
+</option>
+<option value="energyzero" >
+EnergyZero
+</option>
+<option value="engie" >
+ENGIE
+</option>
+<option value="frank-energie" >
+Frank Energie
+</option>
+<option value="gewoon-energie" >
+Gewoon Energie
+</option>
+<option value="greenchoice" >
+Greenchoice
+</option>
+<option value="hem" >
+HEM
+</option>
+<option value="hvc" >
+HVC
+</option>
+<option value="innova-energie" >
+Innova Energie
+</option>
+<option value="kikker-energie" >
+Kikker Energie
+</option>
+<option value="main-energie" >
+MAIN Energie
+</option>
+<option value="mega" >
+Mega
+</option>
+<option value="nextenergy" >
+NextEnergy
+</option>
+<option value="nieuwestroom" >
+NieuweStroom
+</option>
+<option value="nederlandse-energie-maatschappij" >
+NLE
+</option>
+<option value="om-nieuwe-energie" >
+OM nieuwe Energie
+</option>
+<option value="oxxio" >
+Oxxio
+</option>
+<option value="powerpeers" >
+Powerpeers
+</option>
+<option value="raedthuys-pure-energie" >
+Pure Energie
+</option>
+<option value="shell-energy" >
+Shell Energy
+</option>
+<option value="tibber" >
+Tibber
+</option>
+<option value="total-gas-en-power" >
+TotalEnergies
+</option>
+<option value="unitedconsumers" >
+UnitedConsumers
+</option>
+<option value="vandebron" >
+Vandebron
+</option>
+<option value="vanhelder" >
+VanHelder
+</option>
+<option value="volti" >
+Volti
+</option>
+<option value="zonneplan" >
+Zonneplan
+</option>
+<option value="vrijopnaam" >
+Zonopnaam Energie
+</option>
+</select>
+<div class="o-select__arrow">
+<svg width="8" height="12" viewBox="0 0 8 12" xmlns="https://www.w3.org/2000/svg"><path d="M8 7H0l4 5 4-5zm0-2H0l4-5 4 5z" fill="#3D3D3D" fill-rule="evenodd"></path></svg>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="pb--">
+<div class="u-position--relative ">
+<input class="c-gl-compare-widget__input js-compare-widget__usage-switch u-visuallyhidden" id="inputhelp0" name="inputhelp" tabindex="-1" type="radio" value="custom">
+<div class="c-gl-compare-widget__usage-box estimate p0">
+<div class="layout layout--small pt-">
+<div class="layout__item u-1/1">
+<input name="singlemeter" id="singlemeter" type="checkbox" class="c-inputfields__input--checkbox js-compare-widget__single-meter-switch">
+<label for="singlemeter" class="c-inputfields__label c-inputfields__label--tight mb- u-white-space--nowrap">
+Ik heb een enkele meter
+</label>
+<div class="u-display--none">
+<input class="js-compare-widget__single-meter-hidden-input" type="radio" name="typemeter" id="typemeter1" value="single" tabindex="-1">
+<input class="js-compare-widget__double-meter-hidden-input" type="radio" name="typemeter" id="typemeter2" value="double" tabindex="-1" checked="checked">
+</div>
+</div>
+<div class="layout__item u-1/2">
+<label class="u-weight--bold mb--" for="usageElectricitySingle">Afname</label>
+<div class="js-compare-widget__single-meter u-display--none">
+<div class="u-position--relative mb-">
+<input class="c-gl-compare-widget__electricity-input c-gl-input-box__input js-compare-widget__usage-type-input js-tooltip-trigger js-usage-input-mask" data-tooltip-side="right" data-tooltip-width="200" id="usageElectricitySingle" max="99999" maxlength="5" min="0" name="stroomhoogverbruik" pattern="[0-9]*" type="text">
+<div class="c-tooltip">
+Stroomafname op jaarbasis.<br />
+<br />Dit kunt u vinden op uw jaarafrekening.
+</div>
+<div class="c-gl-compare-widget__usage-unit">kWh</div>
+</div>
+</div>
+<div class="js-compare-widget__double-meter">
+<div class="js-tooltip-trigger" data-tooltip-side="right" data-tooltip-width="200">
+<div class="u-position--relative">
+<input class="c-gl-compare-widget__electricity-input c-gl-input-box__input js-compare-widget__usage-type-input js-usage-input-mask" id="usageElectricityHigh" max="99999" maxlength="5" min="0" name="stroomhoogverbruik" pattern="[0-9]*" type="text">
+<div class="c-gl-compare-widget__usage-unit">kWh</div>
+</div>
+<div class="u-text-color-grey--base zeta mb- u-display--inline-block">Normaal</div>
+</div>
+<div class="c-tooltip">
+<h6>Doordeweeks overdag</h6>
+Stroomafname op jaarbasis.<br />
+<br />Dit kunt u vinden op uw jaarafrekening.
+</div>
+<div class="js-tooltip-trigger" data-tooltip-side="right" data-tooltip-width="250">
+<div class="u-position--relative">
+<input class="c-gl-compare-widget__electricity-input c-gl-input-box__input js-compare-widget__usage-type-input js-usage-input-mask" id="usageElectricityLow" max="99999" maxlength="5" min="0" name="stroomlaagverbruik" pattern="[0-9]*" type="text">
+<div class="c-gl-compare-widget__usage-unit">kWh</div>
+</div>
+<div class="u-text-color-grey--base zeta mb- u-display--inline-block">Dal</div>
+</div>
+<div class="c-tooltip">
+<h6>'s Avonds, 's nachts en in het weekend</h6>
+Stroomafname op jaarbasis. <br />
+<br />Dit kunt u vinden op uw jaarafrekening.
+</div>
+</div>
+</div>
+<div class="layout__item u-1/2">
+<label class="u-weight--bold mb--" for="terugstroomhoog">Teruglevering</label>
+<div class="js-compare-widget__single-meter u-display--none">
+<div class="u-position--relative">
+<input class="c-gl-compare-widget__redelivery-input c-gl-input-box__input js-solar-input-single js-tooltip-trigger js-usage-input-mask" placeholder="0" data-tooltip-side="right" data-tooltip-width="200" id="terugstroomhoog" name="terugstroomhoog" type="text" min="0" max="99999" maxlength="5" pattern="[0-9]*" disabled="disabled">
+<div class="c-tooltip">
+Teruglevering op jaarbasis<br />
+<br />Dit kunt u vinden op uw jaarafrekening.
+</div>
+<div class="c-gl-compare-widget__usage-unit">kWh</div>
+</div>
+</div>
+<div class="js-compare-widget__double-meter">
+<div class="js-tooltip-trigger" data-tooltip-side="right" data-tooltip-width="200">
+<div class="u-position--relative">
+<input class="c-gl-compare-widget__redelivery-input c-gl-input-box__input js-solar-input-high js-usage-input-mask" placeholder="0" id="terugstroomhoogdubbel" max="99999" maxlength="5" min="0" name="terugstroomhoog" pattern="[0-9]*" type="text" />
+<div class="c-gl-compare-widget__usage-unit">kWh</div>
+</div>
+<div class="u-text-color-grey--base zeta mb- u-display--inline-block">Normaal</div>
+</div>
+<div class="c-tooltip">
+<h6>Doordeweeks overdag</h6>
+Teruglevering op jaarbasis.<br />
+<br />Dit kunt u vinden op uw jaarafrekening.
+</div>
+<div class="js-tooltip-trigger" data-tooltip-side="right" data-tooltip-width="250">
+<div class="u-position--relative">
+<input class="c-gl-compare-widget__redelivery-input c-gl-input-box__input js-solar-input-low js-usage-input-mask" placeholder="0" id="terugstroomlaag" max="99999" maxlength="5" min="0" name="terugstroomlaag" pattern="[0-9]*" type="text">
+<div class="c-gl-compare-widget__usage-unit">kWh</div>
+</div>
+<div class="u-text-color-grey--base zeta mb- u-display--inline-block">Dal</div>
+</div>
+<div class="c-tooltip">
+<h6>'s Avonds, 's nachts en in het weekend</h6>
+Teruglevering op jaarbasis.<br />
+<br />Dit kunt u vinden op uw jaarafrekening.
+</div>
+</div>
+</div>
+<div class="layout__item c-gl-compare-widget__gas-input-wrapper">
+<div class="u-position--relative">
+<input class="c-gl-compare-widget__gas-input c-gl-input-box__input js-compare-widget__usage-type-input js-tooltip-trigger js-usage-input-mask" data-tooltip-side="right" data-tooltip-width="200" id="usageGas" max="99999" maxlength="5" min="0" name="gasverbruik" pattern="[0-9]*" type="text">
+<div class="c-tooltip">
+Gasverbruik op jaarbasis<br />
+<br />Dit kunt u vinden op uw jaarafrekening.
+</div>
+<div class="c-gl-compare-widget__usage-unit">m&sup3;</div>
+</div>
+</div>
+<div class="layout__item c-gl-compare-widget__no-gas-wrapper pt- pl--">
+<div class="pt-- u-white-space--nowrap">
+<input name="isNoGas" id="nogasconnection" type="checkbox" class="js-no-gas-connection c-inputfields__input--checkbox" value="true">
+<label for="nogasconnection" data-tooltip-content=".js-no-gas-tooltip" class="js-tooltip-trigger c-inputfields__label pl c-inputfields__label--small mb-- u-white-space--nowrap ">
+<span class="c-gl-compare-widget__no-gas-label">geen gasaansluiting</span>
+</label>
+<span class="c-icon-info c-icon-info--border c-gl-compare-widget__no-gas-info-icon js-tooltip-trigger"></span>
+<div class="c-tooltip js-no-gas-tooltip">
+Heeft u wel een gasaansluiting, maar gebruikt u geen gas? Vul dan 1 m&sup3; in
+</div>
+</div>
+</div>
+<div class="layout__item u-1/1 js-estimate-switch-wrapper">
+<label class="js-compare-widget-trigger estimate c-link c-link--cta mt--" for="inputhelp1">Help mij schatten</label>
+</div>
+<div class="layout__item u-1/1 pt- default-font-size">
+<fieldset class="c-filter-section__filter mb">
+<h4 class="c-filter-section__sub-heading c-inputfields__category mb--">
+Stroomaansluiting
+</h4>
+<span class="c-icon-info c-icon-info--border js-tooltip-trigger" data-tooltip-side="top" data-tooltip-trigger="click"></span>
+<div class="c-tooltip">
+<!--ResId: 288--><p>Mogelijk heeft u een andere stroomaansluiting dan de meeste woningen. <br>
+Dat is vaak het geval als u een hoog stroomverbruik heeft door bijvoorbeeld de aanwezigheid van een warmtepomp, laadpaal, zwembad of een zeer groot aantal zonnepanelen.
+</p>
+De meeste woningen hebben een standaard aansluiting: t/m 1x 35 A of 3x 25 A.
+</div>
+<div class="inputFieldsWrapper">
+<input checked="checked"
+class="c-inputfields__input--radio"
+id="typeStroomAansluiting2"
+name="typeStroomAansluiting"
+type="radio"
+value="2"
+autocomplete="off"
+onclick="GTM.dlCompareFilter('Stroomaansluiting', 'Standaard (1x 35 A of 3x 25 A)')"
+data-default = "true" />
+<label class="c-inputfields__label"
+for="typeStroomAansluiting2">
+<span>Standaard (1x 35 A of 3x 25 A)</span>
+</label>
+</div>
+<div class="inputFieldsWrapper">
+<input
+class="c-inputfields__input--radio"
+id="typeStroomAansluiting3"
+name="typeStroomAansluiting"
+type="radio"
+value="3"
+autocomplete="off"
+onclick="GTM.dlCompareFilter('Stroomaansluiting', 'T/m 3x 35 A of 3x 40 A')"
+/>
+<label class="c-inputfields__label"
+for="typeStroomAansluiting3">
+<span>T/m 3x 35 A of 3x 40 A</span>
+</label>
+</div>
+<div class="inputFieldsWrapper">
+<input
+class="c-inputfields__input--radio"
+id="typeStroomAansluiting4"
+name="typeStroomAansluiting"
+type="radio"
+value="4"
+autocomplete="off"
+onclick="GTM.dlCompareFilter('Stroomaansluiting', 'T/m 3x 50 A')"
+/>
+<label class="c-inputfields__label"
+for="typeStroomAansluiting4">
+<span>T/m 3x 50 A</span>
+</label>
+</div>
+</fieldset>
+</div>
+</div>
+</div>
+</div>
+<div class="u-position--relative">
+<input checked="checked" class="c-gl-compare-widget__input u-visuallyhidden" id="inputhelp1" name="inputhelp" tabindex="-1" type="radio" value="indication" aria-label="help mij schatten">
+<div class="c-gl-compare-widget__usage-box custom mb">
+<div class="layout layout--small">
+<div class="layout__item u-1/2-desk u-13/24-portable u-white-space--nowrap">
+<div class="zeta u-weight--bold mb--">Aantal personen</div>
+<div class="c-gl-compare-widget__person-wrapper">
+<div class="c-gl-compare-widget__person js-compare-widget__person active" data-elec-single="1600" data-elec-low="700" data-elec-high="900" data-gas="800">
+<div class="js-tooltip-trigger" data-tooltip-side="top" data-tooltip-width="100"><svg width="13" height="30" viewBox="0 0 13 30" xmlns="http://www.w3.org/2000/svg"><path d="M12.513 16.105c.19.876-.314 1.592-1.123 1.592H9.926l-.134 1.625-.718 9.054C9.003 29.269 8.332 30 7.58 30H4.852c-.752 0-1.424-.731-1.495-1.624l-.718-9.054-.137-1.625H1.103c-.774 0-1.252-.716-1.061-1.592l1.45-6.683c.19-.876 1.079-1.592 1.975-1.592h5.621c.897 0 1.785.716 1.975 1.592l1.45 6.683L6.84 1.921m2.687 1.33a3.25 3.25 0 1 0-6.5-.001 3.25 3.25 0 0 0 6.5 0"/></svg></div>
+<div class="c-tooltip">
+<h6>
+Eenpersoonshuishouden
+</h6>
+</div>
+</div>
+<div class="c-gl-compare-widget__person js-compare-widget__person active" data-elec-single="2300" data-elec-low="900" data-elec-high="1400" data-gas="1000">
+<div class="js-tooltip-trigger" data-tooltip-side="top" data-tooltip-width="100"><svg width="13" height="30" viewBox="0 0 13 30" xmlns="http://www.w3.org/2000/svg"><path d="M12.513 16.105c.19.876-.314 1.592-1.123 1.592H9.926l-.134 1.625-.718 9.054C9.003 29.269 8.332 30 7.58 30H4.852c-.752 0-1.424-.731-1.495-1.624l-.718-9.054-.137-1.625H1.103c-.774 0-1.252-.716-1.061-1.592l1.45-6.683c.19-.876 1.079-1.592 1.975-1.592h5.621c.897 0 1.785.716 1.975 1.592l1.45 6.683L6.84 1.921m2.687 1.33a3.25 3.25 0 1 0-6.5-.001 3.25 3.25 0 0 0 6.5 0"/></svg></div>
+<div class="c-tooltip">
+<h6>
+Tweepersoonshuishouden
+</h6>
+</div>
+</div>
+<div class="c-gl-compare-widget__person js-compare-widget__person" data-elec-single="3000" data-elec-low="1200" data-elec-high="1800" data-gas="1200">
+<div class="js-tooltip-trigger" data-tooltip-side="top" data-tooltip-width="100"><svg width="13" height="30" viewBox="0 0 13 30" xmlns="http://www.w3.org/2000/svg"><path d="M12.513 16.105c.19.876-.314 1.592-1.123 1.592H9.926l-.134 1.625-.718 9.054C9.003 29.269 8.332 30 7.58 30H4.852c-.752 0-1.424-.731-1.495-1.624l-.718-9.054-.137-1.625H1.103c-.774 0-1.252-.716-1.061-1.592l1.45-6.683c.19-.876 1.079-1.592 1.975-1.592h5.621c.897 0 1.785.716 1.975 1.592l1.45 6.683L6.84 1.921m2.687 1.33a3.25 3.25 0 1 0-6.5-.001 3.25 3.25 0 0 0 6.5 0"/></svg></div>
+<div class="c-tooltip">
+<h6>
+Klein gezin
+</h6>
+<div class="zeta u-weight--normal u-text-color-grey">3 personen (inclusief kinderen)</div>
+</div>
+</div>
+<div class="c-gl-compare-widget__person js-compare-widget__person" data-elec-single="3700" data-elec-low="1500" data-elec-high="2200" data-gas="1400">
+<div class="js-tooltip-trigger" data-tooltip-side="top" data-tooltip-width="100"><svg width="13" height="30" viewBox="0 0 13 30" xmlns="http://www.w3.org/2000/svg"><path d="M12.513 16.105c.19.876-.314 1.592-1.123 1.592H9.926l-.134 1.625-.718 9.054C9.003 29.269 8.332 30 7.58 30H4.852c-.752 0-1.424-.731-1.495-1.624l-.718-9.054-.137-1.625H1.103c-.774 0-1.252-.716-1.061-1.592l1.45-6.683c.19-.876 1.079-1.592 1.975-1.592h5.621c.897 0 1.785.716 1.975 1.592l1.45 6.683L6.84 1.921m2.687 1.33a3.25 3.25 0 1 0-6.5-.001 3.25 3.25 0 0 0 6.5 0"/></svg></div>
+<div class="c-tooltip">
+<h6>
+Gemiddeld gezin
+</h6>
+<div class="zeta u-weight--normal u-text-color-grey">4 personen (inclusief kinderen)</div>
+</div>
+</div>
+<div class="c-gl-compare-widget__person js-compare-widget__person" data-elec-single="4400" data-elec-low="1800" data-elec-high="2600" data-gas="1600">
+<div class="js-tooltip-trigger" data-tooltip-side="top" data-tooltip-width="100"><svg width="13" height="30" viewBox="0 0 13 30" xmlns="http://www.w3.org/2000/svg"><path d="M12.513 16.105c.19.876-.314 1.592-1.123 1.592H9.926l-.134 1.625-.718 9.054C9.003 29.269 8.332 30 7.58 30H4.852c-.752 0-1.424-.731-1.495-1.624l-.718-9.054-.137-1.625H1.103c-.774 0-1.252-.716-1.061-1.592l1.45-6.683c.19-.876 1.079-1.592 1.975-1.592h5.621c.897 0 1.785.716 1.975 1.592l1.45 6.683L6.84 1.921m2.687 1.33a3.25 3.25 0 1 0-6.5-.001 3.25 3.25 0 0 0 6.5 0"/></svg></div>
+<div class="c-tooltip">
+<h6>
+Groot gezin
+</h6>
+<div class="zeta u-weight--normal u-text-color-grey">5 personen (inclusief kinderen)</div>
+</div>
+</div>
+</div>
+</div>
+<div class="layout__item u-1/2-desk u-11/24-portable">
+<input type="checkbox" class="js-solar-switch o-toggle__trigger-instant u-visuallyhidden" id="solarpanels" />
+<label class="c-link c-link--underline o-toggle__wrapper--inverse mt+ u-text-color-grey u-text-align--right u-white-space--nowrap" for="solarpanels">Ik heb zonnepanelen</label>
+<div class="o-toggle__wrapper">
+<div class="zeta u-weight--bold mb-- u-white-space--nowrap">Aantal zonnepanelen</div>
+<div class="layout layout--flush">
+<div class="layout__item u-1/3">
+<button class="js-solarpanel-min c-gl-compare-widget__solarpanel-min u-border-radius u-border-radius--left" type="button">-</button>
+</div>
+<div class="layout__item u-1/3">
+<input tabindex="11" class="js-solar-slider c-gl-compare-widget__solarpanel-input u-border-radius--none" pattern="[0-9]*" type="number" maxlength="3" min="0" max="36" value="0" name="solar-panels" id="solar-panels" onchange="GTM.dlCompareFilter('Ik wek op', this)" placeholder="0">
+</div>
+<div class="layout__item u-1/3">
+<button class="js-solarpanel-plus c-gl-compare-widget__solarpanel-plus u-border-radius u-border-radius--right" type="button">+</button>
+</div>
+</div>
+<div class="u-visuallyhidden">
+<span class="js-solar-slider-output js-calculate-solar-generated" data-solar-panel-wp="300" data-solar-panel-wp-high="210" data-solar-panel-wp-low="90">0</span> zonnepanelen
+</div>
+</div>
+</div>
+</div>
+<div class="zeta mt- u-white-space--nowrap">
+<label for="usageElectricitySingle" class="c-gl-compare-widget__electricity-usage js-compare-widget__switch-menu u-display--inline-block">
+<span class="u-text-color-black js-compare-widget__electricity-usage">2300</span>
+<abbr title="kilowattuur">kWh</abbr>
+</label>
+<label for="usageGas" class="c-gl-compare-widget__gas-usage js-compare-widget__switch-menu u-display--inline-block  ml-">
+<span class="u-text-color-black js-compare-widget__gas-usage">1000</span> <abbr title="kubieke meter">m&sup3;</abbr>
+</label>
+<label for="terugstroomhoog" class="c-gl-compare-widget__electricity-redelivery js-compare-widget__switch-menu u-display--inline-block ml-" style="display: none;">
+<span class="u-text-color-black js-solar-input-single">0</span>
+<abbr title="kilowattuur">kWh</abbr>
+</label>
+</div>
+<div class="zeta mt--">
+<label class="js-compare-widget-trigger custom c-link c-link--cta" for="inputhelp0">Ik wil mijn verbruik zelf invullen</label>
+</div>
+</div>
+</div>
+</div>
+<div class="js-compare-widget__submit-button--hidden">
+<button class="c-button u-1/1 ph0 js-compare-widget__submit-button" onclick="GTM.dlComparison('Naar vergelijker', 'SidebarWidget')" data-disabled="disabled">Bekijk alle energieprijzen</button>
+</div>
+</div>
+</div>
+<input type="hidden" name="targetGroup" id="targetGroup" value="Consumer" />
+<input type="hidden" name="calculateDateTime" id="calculateDateTime" />
+<input type="hidden" name="contractEndDate" id="contractEndDate" />
+<input class="js-use-next-year-taxes--filter" type="hidden" name="useNextYearTaxes" />
+</form>
+<div class="u-text-align--center u-base-line-height js-compare-widget__reset u-visibility--hidden">
+<a href="/energievergelijker/reset" rel="nofollow" title="Wis ingevoerde gegevens" class="js-gl-compare-widget__reset c-gl-compare-widget__reset u-weight--bold">Begin opnieuw met vergelijken</a>
+</div>
+<style>
+.c-connectiontype-readonly-wrapper {
+display: none;
+}
+</style>
+<script>
+if (!window.aspSessionId) {
+window.aspSessionId = 'gpsnkioxdj1zt3ziarhw0epu';
+}
+</script>
+</div>
+</div>
+</div>
+<div class="epsilon u-text-align--center u-border--top u-bg-color-nav--hover u-border-radius u-border-radius--bottom pv- ">
+<span class="js-tooltip-trigger c-tag c-tag--border u-bg-color-nav u-text-color-white palm-small u-border-radius- u-weight--bold">
+Met gratis Bencompare energieinzicht
+</span>
+<div class="c-tooltip">
+<!--ResId: 420--><p class="mb-"><strong>Met gratis energieinzicht via onze app Bencompare</strong></p>
+<ul class="mb-">
+<li>Bekijk uw energieverbruik per kwartier, maand of jaar</li>
+<li>Krijg controle over uw energieverbruik en kosten</li>
+<li>Inzicht in uw verbruik blijft behouden. Ook na een overstap!</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<div class="layout__item c-homepage__top5-col palm-pr- lap-pr palm-pv u-text-color-white palm-pt0">
+<div class="mb">
+<div class="lap-pr+ palm-pb+">
+<h1 class="mb-">
+Oeps!
+</h1>
+<h2 class="gamma palm-epsilon u-font-style--normal desk-mb+ portable-mb-">
+<!-- ContentId: 15559 --> <p>We kunnen deze pagina niet meer vinden</p>
+</h2>
+<div class="layout palm-mb-">
+<div class="layout__item u-1/1-default">
+<h5 class="u-font-style--normal">Kunnen we u hiermee helpen?</h5>
+<div>
+<!-- ContentId: 15559 --> <ul class="mb0">
+<li><a href="/">Homepage</a></li>
+<li><a href="/energievergelijken">Vergelijk alle energiepakketten</a></li>
+<li><a href="/zonnepanelen/kopen">Koop zonnepanelen</a></li>
+<li><a href="/veelgestelde-vragen">Veelgestelde vragen</a></li>
+<li><a href="/contact">Contact</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="o-container pv+ mb palm-pt+">
+<div class="layout">
+<div class="layout__item u-1/3-default palm-mb">
+<h5 class="u-font-style--italic mb-">Top 5 stroom &amp; gas</h5>
+<ol class="o-list-base default-mr+">
+<li>
+<div class="pv-- u-border--top">
+<div class="layout layout--small layout--middle">
+<div class="layout__item u-1/10">1.</div>
+<div class="layout__item u-3/10">
+<a href="/energie-vergelijken/mega/groene-stroom-en-gas-1-jaar-4719?from=top5-1" rel="nofollow" class="c-top5__logo-wrapper--small">
+<img src="https://static2.gaslicht.com/v/2026127-1-1/UserFiles/Image/LogosV3/EnergieLeveranciers/svg/mega.svg" class="c-top5__logo--small" alt="Mega" title="Mega" />
+</a>
+</div>
+<div class="layout__item u-6/10 u-text-align--right">
+<a href="/energie-vergelijken/mega/groene-stroom-en-gas-1-jaar-4719?from=top5-1" rel="nofollow" class="c-link--text">€ 2306,24 <span class="small u-weight--normal">p/j</span></a>
+</div>
+</div>
+</div>
+</li>
+<li>
+<div class="pv-- u-border--top">
+<div class="layout layout--small layout--middle">
+<div class="layout__item u-1/10">2.</div>
+<div class="layout__item u-3/10">
+<a href="/energie-vergelijken/budgetthuis/groene-stroom-en-aardgas-3-jaar-5491?from=top5-2" rel="nofollow" class="c-top5__logo-wrapper--small">
+<img src="https://static2.gaslicht.com/v/2026127-1-1/UserFiles/Image/LogosV3/EnergieLeveranciers/svg/budgetthuis.svg" class="c-top5__logo--small" alt="Budget Thuis" title="Budget Thuis" />
+</a>
+</div>
+<div class="layout__item u-6/10 u-text-align--right">
+<a href="/energie-vergelijken/budgetthuis/groene-stroom-en-aardgas-3-jaar-5491?from=top5-2" rel="nofollow" class="c-link--text">€ 2373,61 <span class="small u-weight--normal">p/j</span></a>
+</div>
+</div>
+</div>
+</li>
+<li>
+<div class="pv-- u-border--top">
+<div class="layout layout--small layout--middle">
+<div class="layout__item u-1/10">3.</div>
+<div class="layout__item u-3/10">
+ <a href="/energie-vergelijken/greenchoice/nl-groene-stroom-en-co2-gecompenseerd-gas-1-jr-vast-actie-5003?from=top5-3" rel="nofollow" class="c-top5__logo-wrapper--small">
+<img src="https://static2.gaslicht.com/v/2026127-1-1/UserFiles/Image/LogosV3/EnergieLeveranciers/svg/greenchoice.svg" class="c-top5__logo--small" alt="Greenchoice" title="Greenchoice" />
+</a>
+</div>
+<div class="layout__item u-6/10 u-text-align--right">
+<a href="/energie-vergelijken/greenchoice/nl-groene-stroom-en-co2-gecompenseerd-gas-1-jr-vast-actie-5003?from=top5-3" rel="nofollow" class="c-link--text">€ 2383,87 <span class="small u-weight--normal">p/j</span></a>
+</div>
+</div>
+</div>
+</li>
+<li>
+<div class="pv-- u-border--top">
+<div class="layout layout--small layout--middle">
+<div class="layout__item u-1/10">4.</div>
+<div class="layout__item u-3/10">
+<a href="/energie-vergelijken/engie/nederlandse-groene-stroom-en-gas-3-jaar-vast-5112?from=top5-4" rel="nofollow" class="c-top5__logo-wrapper--small">
+<img src="https://static2.gaslicht.com/v/2026127-1-1/UserFiles/Image/LogosV3/EnergieLeveranciers/svg/engie.svg" class="c-top5__logo--small" alt="ENGIE" title="ENGIE" />
+</a>
+</div>
+<div class="layout__item u-6/10 u-text-align--right">
+<a href="/energie-vergelijken/engie/nederlandse-groene-stroom-en-gas-3-jaar-vast-5112?from=top5-4" rel="nofollow" class="c-link--text">€ 2386,18 <span class="small u-weight--normal">p/j</span></a>
+</div>
+</div>
+</div>
+</li>
+<li>
+<div class="pv-- u-border--top">
+<div class="layout layout--small layout--middle">
+<div class="layout__item u-1/10">5.</div>
+<div class="layout__item u-3/10">
+<a href="/energie-vergelijken/eneco/hollandse-wind-en-zon-en-aardgas-1-jaar-vast-4850?from=top5-5" rel="nofollow" class="c-top5__logo-wrapper--small">
+<img src="https://static2.gaslicht.com/v/2026127-1-1/UserFiles/Image/LogosV3/EnergieLeveranciers/svg/eneco.svg" class="c-top5__logo--small" alt="Eneco" title="Eneco" />
+</a>
+</div>
+<div class="layout__item u-6/10 u-text-align--right">
+<a href="/energie-vergelijken/eneco/hollandse-wind-en-zon-en-aardgas-1-jaar-vast-4850?from=top5-5" rel="nofollow" class="c-link--text">€ 2390,62 <span class="small u-weight--normal">p/j</span></a>
+</div>
+</div>
+</div>
+</li>
+</ol>
+</div>
+<div class="layout__item u-1/3-default palm-mb">
+<h5 class="u-font-style--italic mb-">Top 5 alleen stroom</h5>
+<ol class="o-list-base default-mr+">
+<li>
+<div class="pv-- u-border--top">
+<div class="layout layout--small layout--middle">
+<div class="layout__item u-1/10">1.</div>
+<div class="layout__item u-3/10">
+<a href="/stroom-vergelijken/mega/groene-stroom-1-jaar-4721?from=top5-1" rel="nofollow" class="c-top5__logo-wrapper--small">
+<img src="https://static2.gaslicht.com/v/2026127-1-1/UserFiles/Image/LogosV3/EnergieLeveranciers/svg/mega.svg" class="c-top5__logo--small" alt="Mega" title="Mega" />
+</a>
+</div>
+<div class="layout__item u-6/10 u-text-align--right">
+<a href="/stroom-vergelijken/mega/groene-stroom-1-jaar-4721?from=top5-1" rel="nofollow" class="c-link--text">€ 458,84 <span class="small u-weight--normal">p/j</span></a>
+</div>
+</div>
+</div>
+</li>
+<li>
+<div class="pv-- u-border--top">
+<div class="layout layout--small layout--middle">
+<div class="layout__item u-1/10">2.</div>
+<div class="layout__item u-3/10">
+<a href="/stroom-vergelijken/greenchoice/nl-groene-stroom-1-jr-vast-actie-5005?from=top5-2" rel="nofollow" class="c-top5__logo-wrapper--small">
+<img src="https://static2.gaslicht.com/v/2026127-1-1/UserFiles/Image/LogosV3/EnergieLeveranciers/svg/greenchoice.svg" class="c-top5__logo--small" alt="Greenchoice" title="Greenchoice" />
+</a>
+</div>
+<div class="layout__item u-6/10 u-text-align--right">
+<a href="/stroom-vergelijken/greenchoice/nl-groene-stroom-1-jr-vast-actie-5005?from=top5-2" rel="nofollow" class="c-link--text">€ 474,33 <span class="small u-weight--normal">p/j</span></a>
+</div>
+</div>
+</div>
+</li>
+<li>
+<div class="pv-- u-border--top">
+<div class="layout layout--small layout--middle">
+<div class="layout__item u-1/10">3.</div>
+<div class="layout__item u-3/10">
+<a href="/stroom-vergelijken/engie/nederlandse-groene-stroom-3-jaar-vast-5113?from=top5-3" rel="nofollow" class="c-top5__logo-wrapper--small">
+<img src="https://static2.gaslicht.com/v/2026127-1-1/UserFiles/Image/LogosV3/EnergieLeveranciers/svg/engie.svg" class="c-top5__logo--small" alt="ENGIE" title="ENGIE" />
+</a>
+</div>
+<div class="layout__item u-6/10 u-text-align--right">
+<a href="/stroom-vergelijken/engie/nederlandse-groene-stroom-3-jaar-vast-5113?from=top5-3" rel="nofollow" class="c-link--text">€ 491,22 <span class="small u-weight--normal">p/j</span></a>
+</div>
+</div>
+</div>
+</li>
+<li>
+<div class="pv-- u-border--top">
+<div class="layout layout--small layout--middle">
+<div class="layout__item u-1/10">4.</div>
+<div class="layout__item u-3/10">
+<a href="/stroom-vergelijken/vandebron/100-procent-groene-stroom-1-jaar-vast-4990?from=top5-4" rel="nofollow" class="c-top5__logo-wrapper--small">
+<img src="https://static2.gaslicht.com/v/2026127-1-1/UserFiles/Image/LogosV3/EnergieLeveranciers/svg/vandebron.svg" class="c-top5__logo--small" alt="Vandebron" title="Vandebron" />
+</a>
+</div>
+<div class="layout__item u-6/10 u-text-align--right">
+<a href="/stroom-vergelijken/vandebron/100-procent-groene-stroom-1-jaar-vast-4990?from=top5-4" rel="nofollow" class="c-link--text">€ 505,69 <span class="small u-weight--normal">p/j</span></a>
+</div>
+</div>
+</div>
+</li>
+<li>
+<div class="pv-- u-border--top">
+<div class="layout layout--small layout--middle">
+<div class="layout__item u-1/10">5.</div>
+<div class="layout__item u-3/10">
+<a href="/stroom-vergelijken/oxxio/europese-windstroom-3-jaar-vast-4889?from=top5-5" rel="nofollow" class="c-top5__logo-wrapper--small">
+<img src="https://static2.gaslicht.com/v/2026127-1-1/UserFiles/Image/LogosV3/EnergieLeveranciers/svg/oxxio.svg" class="c-top5__logo--small" alt="Oxxio" title="Oxxio" />
+</a>
+</div>
+<div class="layout__item u-6/10 u-text-align--right">
+<a href="/stroom-vergelijken/oxxio/europese-windstroom-3-jaar-vast-4889?from=top5-5" rel="nofollow" class="c-link--text">€ 505,73 <span class="small u-weight--normal">p/j</span></a>
+</div>
+</div>
+</div>
+</li>
+</ol>
+</div>
+<div class="layout__item u-1/3-default palm-mb">
+<h5 class="u-font-style--italic mb-">Top 5 dynamisch</h5>
+<ol class="o-list-base default-mr+">
+<li>
+<div class="pv-- u-border--top">
+<div class="layout layout--small layout--middle">
+<div class="layout__item u-1/10">1.</div>
+<div class="layout__item u-3/10">
+<a href="/energie-vergelijken/budgetthuis/europese-groene-stroom-en-aardgas-dynamisch-5120?from=top5-1" rel="nofollow" class="c-top5__logo-wrapper--small">
+<img src="https://static2.gaslicht.com/v/2026127-1-1/UserFiles/Image/LogosV3/EnergieLeveranciers/svg/budgetthuis.svg" class="c-top5__logo--small" alt="Budget Thuis" title="Budget Thuis" />
+</a>
+</div>
+<div class="layout__item u-6/10 u-text-align--right">
+<a href="/energie-vergelijken/budgetthuis/europese-groene-stroom-en-aardgas-dynamisch-5120?from=top5-1" rel="nofollow" class="c-link--text">€ 2222,28 <span class="small u-weight--normal">p/j</span></a>
+</div>
+</div>
+</div>
+</li>
+<li>
+<div class="pv-- u-border--top">
+<div class="layout layout--small layout--middle">
+<div class="layout__item u-1/10">2.</div>
+<div class="layout__item u-3/10">
+<a href="/energie-vergelijken/vandebron/nl-groene-stroom-en-aardgas-met-investering-in-lokale-natuur-dynamisch-5232?from=top5-2" rel="nofollow" class="c-top5__logo-wrapper--small">
+<img src="https://static2.gaslicht.com/v/2026127-1-1/UserFiles/Image/LogosV3/EnergieLeveranciers/svg/vandebron.svg" class="c-top5__logo--small" alt="Vandebron" title="Vandebron" />
+</a>
+</div>
+<div class="layout__item u-6/10 u-text-align--right">
+<a href="/energie-vergelijken/vandebron/nl-groene-stroom-en-aardgas-met-investering-in-lokale-natuur-dynamisch-5232?from=top5-2" rel="nofollow" class="c-link--text">€ 2223,99 <span class="small u-weight--normal">p/j</span></a>
+</div>
+</div>
+</div>
+</li>
+<li>
+<div class="pv-- u-border--top">
+<div class="layout layout--small layout--middle">
+<div class="layout__item u-1/10">3.</div>
+<div class="layout__item u-3/10">
+<a href="/energie-vergelijken/frank-energie/groene-stroom-en-aardgas-dynamisch-5077?from=top5-3" rel="nofollow" class="c-top5__logo-wrapper--small">
+<img src="https://static2.gaslicht.com/v/2026127-1-1/UserFiles/Image/LogosV3/EnergieLeveranciers/svg/frank-energie.svg" class="c-top5__logo--small" alt="Frank Energie" title="Frank Energie" />
+</a>
+</div>
+<div class="layout__item u-6/10 u-text-align--right">
+<a href="/energie-vergelijken/frank-energie/groene-stroom-en-aardgas-dynamisch-5077?from=top5-3" rel="nofollow" class="c-link--text">€ 2274,87 <span class="small u-weight--normal">p/j</span></a>
+</div>
+</div>
+</div>
+</li>
+<li>
+<div class="pv-- u-border--top">
+<div class="layout layout--small layout--middle">
+<div class="layout__item u-1/10">4.</div>
+<div class="layout__item u-3/10">
+<a href="/energie-vergelijken/nextenergy/groene-stroom-en-aardgas-dynamisch-5082?from=top5-4" rel="nofollow" class="c-top5__logo-wrapper--small">
+<img src="https://static2.gaslicht.com/v/2026127-1-1/UserFiles/Image/LogosV3/EnergieLeveranciers/svg/nextenergy.svg" class="c-top5__logo--small" alt="NextEnergy" title="NextEnergy" />
+</a>
+</div>
+<div class="layout__item u-6/10 u-text-align--right">
+<a href="/energie-vergelijken/nextenergy/groene-stroom-en-aardgas-dynamisch-5082?from=top5-4" rel="nofollow" class="c-link--text">€ 2286,29 <span class="small u-weight--normal">p/j</span></a>
+</div>
+</div>
+</div>
+</li>
+<li>
+<div class="pv-- u-border--top">
+<div class="layout layout--small layout--middle">
+<div class="layout__item u-1/10">5.</div>
+<div class="layout__item u-3/10">
+<a href="/energie-vergelijken/powerpeers/stroom-en-gas-dynamisch-5311?from=top5-5" rel="nofollow" class="c-top5__logo-wrapper--small">
+<img src="https://static2.gaslicht.com/v/2026127-1-1/UserFiles/Image/LogosV3/EnergieLeveranciers/svg/powerpeers.svg" class="c-top5__logo--small" alt="Powerpeers" title="Powerpeers" />
+</a>
+</div>
+<div class="layout__item u-6/10 u-text-align--right">
+<a href="/energie-vergelijken/powerpeers/stroom-en-gas-dynamisch-5311?from=top5-5" rel="nofollow" class="c-link--text">€ 2344,50 <span class="small u-weight--normal">p/j</span></a>
+</div>
+</div>
+</div>
+</li>
+</ol>
+</div>
+<div class="layout__item u-1/3-default palm-mb">
+<h5 class="u-font-style--italic mb-">Top 5 best beoordeeld</h5>
+<ol class="o-list-base default-mr+">
+<li>
+<div class="pv-- u-border--top">
+<div class="layout layout--small layout--middle">
+<div class="layout__item u-1/10">1.</div>
+<div class="layout__item u-2/10">
+<a href="/energieleveranciers/greenchoice" class="c-top5__logo-wrapper--small">
+<img src="https://static2.gaslicht.com/v/2026127-1-1/UserFiles/Image/LogosV3/EnergieLeveranciers/svg/greenchoice.svg" class="c-top5__logo--small" alt="Greenchoice" title="Greenchoice" />
+</a>
+</div>
+<div class="layout__item u-7/10 u-text-align--right">
+<a href="/energieleveranciers/greenchoice" class="c-link--text">9,0 </a>
+</div>
+</div>
+</div>
+</li>
+<li>
+<div class="pv-- u-border--top">
+<div class="layout layout--small layout--middle">
+<div class="layout__item u-1/10">2.</div>
+<div class="layout__item u-2/10">
+<a href="/energieleveranciers/vandebron" class="c-top5__logo-wrapper--small">
+<img src="https://static2.gaslicht.com/v/2026127-1-1/UserFiles/Image/LogosV3/EnergieLeveranciers/svg/vandebron.svg" class="c-top5__logo--small" alt="Vandebron" title="Vandebron" />
+</a>
+</div>
+<div class="layout__item u-7/10 u-text-align--right">
+<a href="/energieleveranciers/vandebron" class="c-link--text">8,9 </a>
+</div>
+</div>
+</div>
+</li>
+<li>
+<div class="pv-- u-border--top">
+<div class="layout layout--small layout--middle">
+<div class="layout__item u-1/10">3.</div>
+<div class="layout__item u-2/10">
+<a href="/energieleveranciers/eneco" class="c-top5__logo-wrapper--small">
+<img src="https://static2.gaslicht.com/v/2026127-1-1/UserFiles/Image/LogosV3/EnergieLeveranciers/svg/eneco.svg" class="c-top5__logo--small" alt="Eneco" title="Eneco" />
+</a>
+</div>
+<div class="layout__item u-7/10 u-text-align--right">
+<a href="/energieleveranciers/eneco" class="c-link--text">8,9 </a>
+</div>
+</div>
+</div>
+</li>
+<li>
+<div class="pv-- u-border--top">
+<div class="layout layout--small layout--middle">
+<div class="layout__item u-1/10">4.</div>
+<div class="layout__item u-2/10">
+<a href="/energieleveranciers/vattenfall" class="c-top5__logo-wrapper--small">
+<img src="https://static2.gaslicht.com/v/2026127-1-1/UserFiles/Image/LogosV3/EnergieLeveranciers/svg/vattenfall.svg" class="c-top5__logo--small" alt="Vattenfall" title="Vattenfall" />
+</a>
+</div>
+<div class="layout__item u-7/10 u-text-align--right">
+<a href="/energieleveranciers/vattenfall" class="c-link--text">8,8 </a>
+</div>
+</div>
+</div>
+</li>
+<li>
+<div class="pv-- u-border--top">
+<div class="layout layout--small layout--middle">
+<div class="layout__item u-1/10">5.</div>
+<div class="layout__item u-2/10">
+<a href="/energieleveranciers/powerpeers" class="c-top5__logo-wrapper--small">
+<img src="https://static2.gaslicht.com/v/2026127-1-1/UserFiles/Image/LogosV3/EnergieLeveranciers/svg/powerpeers.svg" class="c-top5__logo--small" alt="Powerpeers" title="Powerpeers" />
+</a>
+</div>
+<div class="layout__item u-7/10 u-text-align--right">
+<a href="/energieleveranciers/powerpeers" class="c-link--text">8,7 </a>
+</div>
+</div>
+</div>
+</li>
+</ol>
+</div>
+</div>
+</div>
+</main>
+<nav role="navigation" class="c-site__navigation">
+<div class="o-container u-position--static default-ph0">
+<div class="layout layout--flush layout--flex">
+<div class="layout__item">
+<header class="u-visuallyhidden">
+Navigatie
+</header>
+<nav class="c-main-navigation palm-pt-">
+<ul class="c-main-navigation__list">
+<li class="c-main-navigation__list-item">
+<a href="/energievergelijken" data-subnavigation="#nav-energievergelijker" class="js-tooltip-navigation c-main-navigation__current lap-pr">
+<span class="c-main-navigation__hamburger"></span>
+<span class="u-palm-display--none">Energie <span class="u-lap-display--none">vergelijken</span></span>
+<span class="u-default-display--none">Alles over energie</span>
+</a>
+</li>
+<li id="nav-energievergelijker" class="c-subnavigation">
+<div class="o-container default-pv+ u-palm-text-align--center">
+<div class="layout">
+<div class="layout__item u-1/4-desk u-1/2-lap u-1/1-palm portable-mb">
+<div class="epsilon mb- u-weight--bold">Vergelijken</div>
+<ul class="o-list-links zeta u-weight--bold mb">
+<li>
+<a href="/energievergelijken" title="Energie vergelijken">Energie vergelijken</a>
+</li>
+<li>
+<a href="/zakelijk" title="Overzicht van zakelijke pakketten">Zakelijk energie vergelijken</a>
+</li>
+<li>
+<a href="/stroom-vergelijken" title="Overzicht van alle stroom pakketten">Stroomtarieven vergelijken</a>
+</li>
+<li>
+<a href="/gas-vergelijken" title="Overzicht van alle gas pakketten">Gasprijzen vergelijken</a>
+</li>
+</ul>
+<ul class="o-list-links zeta u-weight--bold mb">
+<li>
+<li>
+<a href="/energievergelijken/goedkoopste-energieleverancier" title="Goedkoopste energieleverancier">Goedkoopste energieleverancier</a>
+</li>
+<li>
+<a href="/energievergelijken/overstappen-energie" title="Overstappen van energieleverancier">Overstappen van energieleverancier</a>
+</li>
+<li>
+<a href="/energievergelijken/energiecontract-afsluiten" title="Energiecontract afsluiten">Energiecontract afsluiten</a>
+</li>
+<li>
+<a href="/energieleveranciers" title="Overzicht van alle energieleveranciers">Energieleveranciers in Nederland</a>
+</li>
+<li>
+<a href="/energievergelijken/dynamisch-energiecontract-vergelijken" title="Dynamisch energiecontract vergelijken">Dynamisch energiecontract vergelijken</a>
+</li>
+</ul>
+</div>
+<div class="layout__item u-1/4-desk u-1/2-lap u-1/1-palm portable-mb">
+<div class="epsilon mb- u-weight--bold">Informatie</div>
+<ul class="o-list-links zeta u-weight--bold mb">
+<li>
+<a href="/energie-informatie/vast-of-variabel" title="Vast energiecontract">Vast energiecontract</a>
+</li>
+<li>
+<a href="/energievergelijken/energiecontract-3-jaar-vast" title="Meerjarige contracten">Meerjarige contracten</a>
+</li>
+<li>
+<a href="/energievergelijken/energie-aanbiedingen" title="Energie aanbiedingen">Energie aanbiedingen</a>
+</li>
+<li>
+<a href="/energie-informatie/energiecontract-verlengen" title="Energiecontract verlengen">Energiecontract verlengen</a>
+</li>
+<li>
+<a href="/energiebesparing/energieverbruiksmanager" title="Energieverbruiksmanagers">Energieverbruiksmanagers</a>
+</li>
+<li>
+<a href="/energienota/jaarafrekening-energieleverancier" title="Jaarafrekening">Jaarafrekening</a>
+</li>
+<li>
+<a href="/overstappen/het-juiste-overstapmoment" title="Wanneer kan ik overstappen?">Wanneer kan ik overstappen?</a>
+</li>
+</ul>
+<ul class="o-list-links zeta u-weight--bold mb">
+<li>
+<a href="/energievergelijken/kennisbank" title="Meer informatie over energie">Meer informatie over energie</a>
+</li>
+</ul>
+</div>
+<div class="layout__item u-1/4-desk u-1/2-lap u-1/1-palm portable-mb">
+<div class="epsilon mb- u-weight--bold">Actueel</div>
+<ul class="o-list-links zeta u-weight--bold mb">
+<li>
+<a href="/uitleg/18427" title="Situatie Midden-Oosten">Situatie Midden-Oosten</a>
+</li>
+<li>
+<a href="/overstappen/hoogte-opzegvergoeding" title="Opzegvergoeding">Opzegvergoeding</a>
+</li>
+<li>
+<a href="/energienota/verwachting-energieprijzen" title="Verwachting energieprijzen">Verwachting energieprijzen</a>
+</li>
+<li>
+<a href="/energienota/gasprijs" title="Gasprijs">Gasprijs</a>
+</li>
+<li>
+<a href="/energienota/stroomprijs" title="Stroomprijs">Stroomprijs</a>
+</li>
+<li>
+<a href="/tarieven/dayahead" title="Dynamische energieprijzen">Dynamische energieprijzen</a>
+</li>
+<li>
+<a href="/energie-informatie/energiebelasting" title="Energiebelasting">Energiebelasting</a>
+</li>
+<li>
+<a href="/zonnepanelen/afschaffen-salderingsregeling" title="Afschaffen salderingsregeling, dit moet u weten">Afschaffen salderingsregeling</a>
+</li>
+</ul>
+<ul class="o-list-links zeta u-weight--bold mb">
+<li><a href="/veelgestelde-vragen">Veelgestelde vragen over energie</a></li>
+</ul>
+</div>
+<div class="layout__item u-1/4-desk u-1/2-lap u-1/1-palm portable-mb">
+<h4 class="epsilon mb-">Vergelijk en stap over</h4>
+<div class="u-text-color-grey zeta mb">
+<ul class="">
+<li class="mb- u-palm-display--block">14 dagen bedenktijd</li>
+<li class="mb- u-palm-display--block">Wij regelen de overstap</li>
+<li class="mb0 u-palm-display--block">Nog vragen? <a href="/contact">Neem contact op</a></li>
+</ul>
+</div>
+<a href="/energievergelijken" class="c-button c-button--fullwidth mb0">Stap nu over</a>
+</div>
+</div>
+</div>
+</li>
+<li class="c-main-navigation__list-item"><a href="/zakelijk" title="Zakelijk">Zakelijk</a></li>
+<li class="c-main-navigation__list-item"><a href="/thuisbatterij/kopen" data-subnavigation="#nav-thuisbatterij" class="js-tooltip-navigation">Thuisbatterij</a></li>
+<li id="nav-thuisbatterij" class="c-subnavigation">
+<div class="o-container default-pv+ u-palm-text-align--center">
+<div class="layout">
+<div class="layout__item u-1/4-desk u-1/2-lap u-1/1-palm portable-mb">
+<div class="epsilon mb- u-weight--bold">Thuisbatterij Zonder Gedoe</div>
+<ul class="o-list-links zeta u-weight--bold mb">
+<li><a href="/thuisbatterij/kopen">Thuisbatterij kopen</a></li>
+</ul>
+<ul class="o-list-links zeta u-weight--bold mb">
+<li><a href="/thuisbatterij/leveranciers">Thuisbatterijleveranciers</a></li>
+<li><a href="/thuisbatterij/leveranciers/alphaess">AlphaEss thuisbatterij</a></li>
+<li><a href="/thuisbatterij/leveranciers/zinvolt">ZinVolt thuisbatterij</a></li>
+<li><a href="/thuisbatterij/leveranciers/solarwatt">Solarwatt thuisbatterij</a></li>
+</ul>
+</div>
+<div class="layout__item u-1/4-desk u-1/2-lap u-1/1-palm portable-mb">
+<div class="epsilon mb- u-weight--bold">Informatie</div>
+<ul class="o-list-links zeta u-weight--bold mb">
+<li><a href="/energie-informatie/alles-wat-u-moet-weten-over-de-thuisbatterij">Alles over de thuisbatterij</a></li>
+<li><a href="/duurzaamheid/btw-terugvragen-thuisbatterij">BTW terugvragen thuisbatterij</a></li>
+<li><a href="/duurzaamheid/hoeveel-energie-kan-een-thuisbatterij-opslaan-en-gebruiken">Verschil brutocapaciteit en bruikbare capaciteit</a></li>
+<li><a href="/duurzaamheid/thuisbatterij-installeren-let-op-de-gevolgen-voor-uw-verzekering">Hoe kijken verzekeraars naar een thuisbatterij?</a></li>
+<li><a href="/thuisbatterij/stekkerbatterij">Stekkerbatterij</a></li>
+</ul>
+<ul class="o-list-links zeta u-weight--bold mb">
+<li><a href="/veelgestelde-vragen/thuisbatterij">Veelgestelde vragen over thuisbatterijen</a></li>
+</ul>
+</div>
+<div class="layout__item u-1/4-desk u-1/2-lap u-1/1-palm portable-mb">
+<h4 class="epsilon mb-">Advies op maat</h4>
+<div class="u-text-color-grey zeta mb">
+<ul class="">
+<li class="mb- u-palm-display--block">Installatie binnen 6 weken</li>
+<li class="mb- u-palm-display--block">Tot <!--ResId: 526-->10 jaar garantie</li>
+<li class="mb- u-palm-display--block">
+<span class="js-tooltip-trigger u-text-decoration--dashed-underline">Veilige thuisbatterij</span>
+<div class="c-tooltip"><!--ResId: 591-->Alle thuisbatterijen die Gaslicht.com vergelijkt zijn gemaakt van de veiligste lithium-batterijchemie LiFePO₄ (lithium-ijzerfosfaat).</div>
+</li>
+</ul>
+</div>
+<a href="/thuisbatterij/kopen" title="Vraag een op maat gemaakte thuisbatterij offerte aan" class="c-button c-button--fullwidth mb0">Vraag offerte aan</a>
+</div>
+</div>
+</div>
+</li>
+<li class="c-main-navigation__list-item u-default-display--none"><a href="/over-deze-site" data-subnavigation="#nav-over-ons" class="js-tooltip-navigation">Over Gaslicht.com</a></li>
+<li id="nav-over-ons" class="c-subnavigation">
+<div class="o-container default-pv+ u-palm-text-align--center">
+<div class="layout">
+<div class="layout__item u-1/4-desk u-1/2-lap u-1/1-palm portable-mb">
+<div class="epsilon mb- u-weight--bold">Over ons</div>
+<ul class="o-list-links zeta u-weight--bold">
+<li>
+<a href="/over-deze-site" title="Over Gaslicht.com">Over Gaslicht.com</a>
+</li>
+<li>
+<a href="/over-deze-site/wat-doen-wij-voor-u" title="Wat doen wij voor u?">Wat doen wij voor u?</a>
+</li>
+<li>
+<a href="/over-deze-site/hoe-volledig-zijn-wij" title="Hoe volledig is onze vergelijking?">Hoe volledig zijn wij?</a>
+</li>
+<li>
+<a href="/over-deze-site/hoe-verdienen-wij" title="Hoe verdienen wij aan het vergelijken?">Wat is ons verdienmodel?</a>
+</li>
+<li>
+<a href="/privacybeleid" title="privacybeleid">Privacybeleid</a>
+</li>
+</ul>
+</div>
+<div class="layout__item u-1/4-desk u-1/2-lap u-1/1-palm portable-mb">
+<div class="epsilon u-weight--bold">Vacatures</div>
+<div class="zeta u-text-color-grey u-font-style--i1talic mb-">Amersfoort en Groningen</div>
+<a href="https://jobs.bencom.nl?utm_source=navigation&amp;utm_medium=gaslicht-website&amp;utm_campaign=vacatures&amp;utm_content=body#vacancies" class="c-link--hover-no-underline" target="_blank">
+<ul class="o-list-links zeta u-weight--bold">
+<li class="c-link--cta">Bijbaan administratief medewerker</li>
+<li class="c-link--cta"> Bijbaan klantenservice</li>
+<li class="c-link--cta"> UX developer</li>
+<li class="c-link--cta"> Data engineer</li>
+<li class="c-link--cta"> Content specialist verzekeringen &amp; telecom</li>
+<li class="mt c-link--cta">Bekijk alle vacatures</li>
+</ul>
+</a>
+</div>
+<div class="layout__item u-1/4-desk u-1/2-lap u-1/1-palm portable-mb">
+<div class="epsilon mb- u-weight--bold">Actueel</div>
+<ul class="o-list-links zeta u-weight--bold">
+<li>
+<a href="/nieuws" title="Nieuws">Nieuws</a>
+</li>
+<li>
+<a href="/blog/" title="Blog">Blog</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</li>
+<li class="c-main-navigation__list-item u-default-display--none"><a href="/contact" data-subnavigation="#nav-contact" class="js-tooltip-navigation">Klantenservice</a></li>
+<li class="c-main-navigation__list-item u-default-display--none"><a href="/zoeken"><span>Zoeken</span><span class="ml u-display--inline-block u-vertical-align--middle"><svg width="18" height="18" viewBox="0 0 18 18" xmlns="http://www.w3.org/2000/svg"><path d="M12.462 7.615a4.852 4.852 0 0 1-4.847 4.847A4.852 4.852 0 0 1 2.77 7.615 4.852 4.852 0 0 1 7.615 2.77a4.852 4.852 0 0 1 4.847 4.846zm5.538 9c0-.367-.151-.724-.4-.973l-3.71-3.71a7.598 7.598 0 0 0 1.34-4.317A7.613 7.613 0 0 0 7.616 0 7.613 7.613 0 0 0 0 7.615a7.613 7.613 0 0 0 7.615 7.616c1.536 0 3.05-.465 4.316-1.342l3.71 3.7c.25.26.607.411.974.411.758 0 1.385-.627 1.385-1.385z" fill="#004A6B" class="u-svg-fill" opacity=".9" fill-rule="evenodd"/></svg></span></a></li>
+<li class="c-main-navigation__list-item u-palm-display--none"><a href="https://www.internetten.nl" rel="noopener" onclick="GTM.dlClickOut('Internetten.nl','Navigation')" target="_blank">Internet &amp; TV</a></li>
+<li class="c-main-navigation__list-item u-palm-display--none"><a href="https://www.poliswijzer.nl/zorgverzekering" rel="noopener" onclick="GTM.dlClickOut('Poliswijzer.nl','Navigation')" target="_blank">Zorgverzekering vergelijken</a></li>
+</ul>
+</nav>
+</div>
+<div class="layout__item layout__item--flex-fill c-main-navigation__list u-text-align--right">
+<div class="c-main-navigation__list-item u-palm-display--none">
+<a href="/contact" class="js-helpdesk-popup">Klantenservice</a>
+</div>
+<div id="nav-contact" class="c-subnavigation js-tooltip-contact palm-mt--">
+<div class="u-bg-color-white u-text-align--left">
+<div class="o-container default-pv+ u-palm-text-align--center">
+<div class="layout">
+<div class="layout__item u-1/4-desk u-1/1-palm portable-mb">
+<div class="epsilon mb- u-weight--bold">We helpen u op weg</div>
+<ul class="o-list-links zeta u-weight--bold">
+<li><a href="/overstappen/contractwekker">Gratis herinneringservice</a></li>
+<li><a href="https://www.bencompare.com/" target="_blank">Bencompare app</a></li>
+<li><a href="/experts">Onze experts</a></li>
+<li><a href="/contact">Contact</a></li>
+</ul>
+</div>
+<div class="layout__item u-1/5-default u-1/2-palm portable-mb">
+<div class="epsilon mb- u-weight--bold">Social media</div>
+<ul class="o-list-links zeta u-weight--bold">
+<li><a title="Facebook" rel="noopener" href="https://www.facebook.com/Gaslicht" target="_blank">Facebook</a></li>
+<li><a title="Youtube" rel="noopener" href="https://www.youtube.com/user/Gaslichtcom" target="_blank">Youtube</a></li>
+</ul>
+</div>
+<div class="layout__item u-1/4-desk u-1/5-lap u-1/2-palm portable-mb">
+<div class="epsilon mb- u-weight--bold">Actueel</div>
+<ul class="o-list-links zeta u-weight--bold">
+<li>
+<a href="/nieuws" title="Nieuws">Nieuws</a>
+</li>
+<li>
+<a href="/blog/" title="Blog">Blog</a>
+</li>
+</ul>
+</div>
+<div class="layout__item u-1/4-desk u-1/3-lap u-1/1-palm portable-mb">
+<div class="u-border u-bg-color-grey--x-light u-border-radius pv- ph">
+<div class="js-helpdesk-content">
+<div class="epsilon mb- u-weight--bold">Heeft u een vraag?</div>
+<a href="/contact" class="js-helpdesk-popup js-close-tooltip c-button c-button--small c-button--cta">Neem contact op</a>
+<ul class="o-list-links zeta u-weight--bold">
+<li><a href="/veelgestelde-vragen">Veelgestelde vragen</a></li>
+<li><a href="/zoeken">Zoeken op de site</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="layout__item u-1/4-desk u-1/2-lap u-1/1-palm portable-mb">
+<div class="epsilon mb-">&nbsp;</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="c-main-navigation__list-item u-palm-display--none u-display--inline-block">
+<a href="https://account.gaslicht.com/login" rel="nofollow" data-subnavigation="#nav-account" class="js-tooltip-account c-main-navigation__list-item--wide " data-tooltip-trigger="click">
+Inloggen
+</a>
+<nav id="nav-account" class="c-tooltip c-subnavigation">
+<div class="default-p palm-p- mh-">
+<strong class="epsilon u-font-style--italic u-flex--vertical-center">
+<img src="https://static2.gaslicht.com/sc/2026127-1-1/img/graphics/account/house.svg" class="u-palm-display--none mb-- mr" height="50" />
+Log in op Mijn Bencompare
+</strong>
+<div class="zeta">
+<p>U stapt nog sneller over, omdat wij uw gegevens automatisch invullen.</p>
+</div>
+<div class="u-bg-color-grey--x-light u-border-radius- p- mb- u-position--relative">
+<div class="pl">
+<div class="u-weight--bold mb-">
+<span class="mr- u-base-line-height c-tag c-tag--small u-bg-color-brand--cta u-text-color-white">Nieuw</span>
+Inzicht in uw verbruik
+</div>
+<ul class="c-list c-list-checkmark c-list-checkmark--small c-list-checkmark--grey default-font-size">
+<li>Online of in de Bencompare app</li>
+<li>Overstappen zonder verlies van data</li>
+<li>Bespaar door direct en uitgebreid inzicht
+<li>
+</ul>
+</div>
+</div>
+<form method="POST" class="js-account-form-login" action="https://account.gaslicht.com/login" novalidate data-parsley-validate>
+<input type="hidden" name="app" value="https://www.gaslicht.com" />
+<input type="hidden" name="returnUrl" value="/" />
+<input type="checkbox" class="o-toggle__trigger-instant u-visuallyhidden" id="showpasswordfield" />
+<div class="u-position--relative mb">
+<label for="loginEmail" class="u-weight--bold u-display--inline-block mb-- js-tooltip-title">E-mailadres</label>
+<input type="email" required="required" name="email" id="loginEmail" />
+</div>
+<div class="o-toggle__wrapper--inverse">
+<div class="u-text-align--center">
+<button class="c-button c-button--fullwidth mb--" onclick="validateRecaptcha(this, event)">Log in via mail</button>
+<div class="u-text-color-grey zeta mb">
+Wij sturen u een link waarmee u direct bent ingelogd.<br />
+U heeft geen wachtwoord nodig.
+</div>
+<div class="mb-">
+<label for="showpasswordfield" class="c-link c-link--underline">Of log in met uw wachtwoord</label>
+</div>
+</div>
+</div>
+<div class="o-toggle__wrapper">
+<div class="u-position--relative mb">
+<label for="loginPassword" class="u-weight--bold u-display--inline-block mb--">Wachtwoord</label>
+<input type="password" name="password" id="loginPassword" autocomplete="current-password" />
+</div>
+<button class="c-button c-button--fullwidth" type="submit" name="method" value="password">Inloggen</button>
+<div class="u-text-align--center">
+<div class="mb-">
+<a href="https://account.gaslicht.com/wachtwoord-vergeten" rel="nofollow" target="_blank" class="c-link c-link--cta">Wachtwoord vergeten?</a>
+</div>
+<div class="mb-">
+<label for="showpasswordfield" class="c-link c-link--cta">Of stuur mij een login e-mail</label>
+</div>
+</div>
+</div>
+<input type="hidden" name="method" value="auto" />
+<div class="u-text-align--center pt-">
+<img data-lazyload-src="https://www.gstatic.com/recaptcha/api2/logo_48.png" width="1" height="1" alt="Google ReCaptcha" data-lazyload-onload="loadRecaptcha()" class="u-display--block" />
+</div>
+</form>
+</div>
+<div class="u-bg-color-nav--hover u-border-radius u-border-radius--bottom u-text-color-white default-ph pt-">
+<div class="palm-pb-">
+<strong class="zeta u-display--block mb-">Bencompare: één app voor al uw vaste lasten</strong>
+<div class="layout layout--small layout--auto">
+<div class="layout__item">
+<img src="https://static2.gaslicht.com/sc/2026127-1-1/img/graphics/bencompare/app-graphic.png" height="70" class="u-palm-display--none" />
+</div>
+<div class="layout__item">
+<a href="https://apps.apple.com/nl/app/bencompare-d%C3%A9-vergelijk-app/id1237689750" rel="nofollow noopener" class="u-display--block" onclick="GTM.dlClickOut('Bencompare','iOS')" target="_blank">
+<img src="https://static2.gaslicht.com/sc/2026127-1-1/img/icons/ios-app-store.svg" class="u-display--block" />
+</a>
+</div>
+<div class="layout__item">
+<a href="https://play.google.com/store/apps/details?id=com.bencompare.app&amp;listing=gaslicht&amp;hl=nl" rel="nofollow noopener" class="u-display--block" target="_blank" onclick="GTM.dlClickOut('Bencompare','Android')">
+<img src="https://static2.gaslicht.com/sc/2026127-1-1/img/icons/google-play-store.svg" class="u-display--block" />
+</a>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</div>
+</div>
+</div>
+</div>
+</nav>
+<footer role="contentinfo" class="c-site__footer">
+<footer class="c-footer">
+<nav class="c-footer__sitemap palm-pb palm-pt0">
+<div class="o-container u-clearfix">
+<div class="layout">
+<div class="layout__item u-1/5 u-1/2-palm u-1/3-lap mb- c-footer__sitemap-col">
+<div class="default-font-size u-weight--bold">Gaslicht.com</div>
+<ul class="o-list-links c-footer__sitemap-list">
+<li><a title="Over Gaslicht.com" href="/over-deze-site">Over ons</a></li>
+<li><a title="Privacybeleid" href="/privacybeleid">Privacyverklaring</a></li>
+<li><a title="Toegankelijkheidsverklaring" href="/toegankelijkheidsverklaring">Toegankelijkheidsverklaring</a></li>
+<li><a title="Disclaimer" href="/disclaimer">Disclaimer</a></li>
+<li><a title="Sitemap" href="/sitemap">Sitemap</a></li>
+</ul>
+</div>
+<div class="layout__item u-1/5 u-1/2-palm u-1/3-lap c-footer__sitemap-col">
+<div class="default-font-size u-weight--bold">Contact</div>
+<ul class="o-list-base c-footer__sitemap-list">
+<li class="mb-">
+Stationsplein 13A<br />
+3818 LE Amersfoort
+</li>
+<li class="mb"><a href="/contact" class="c-link c-link--underline" title="Contactformulier">Contactmogelijkheden</a></li>
+<li><button class="js-support-code-button c-button-supportcode" type="button"
+data-url="/support-code">
+<img src="https://static2.gaslicht.com/sc/2026127-1-1/img/icons/contactoptions/chat.svg" class="c-button-supportcode__icon" alt="" aria-hidden="true" />
+Toon supportcode
+</button>
+</li>
+</ul>
+</div>
+<div class="layout__item u-1/5 u-1/2-palm u-1/3-lap mb- c-footer__sitemap-col">
+<div class="default-font-size u-weight--bold">&nbsp;</div>
+<ul class="o-list-links c-footer__sitemap-list">
+<li>
+KvK: 02078914<br />
+BTW: NL811617178B01<br />
+AFM: 12042865
+</li>
+</ul>
+</div>
+<div class="layout__item u-2/5 u-1/1-palm u-1/1-lap ">
+<div class="u-border--top u-default-visuallyhidden palm-mv"></div>
+<div class="default-font-size u-weight--bold">Nieuwsbrief</div>
+<div class="zeta">
+<p>Schrijf u in en ontvang nieuws en marktontwikkelingen.</p>
+</div>
+<div>
+<form method="POST" action="/nieuwsbrief/aanmelden" id="newsletterForm">
+<input name="__RequestVerificationToken" type="hidden" value="HLZCPEsJjgcEFaMZpx0hVSeNM80LZlWWwn0o4y538F5Xi-KCDnWmzsdoz94nmYaEsF1S8HNS2C1R-dTLHBLm5cDxqAM1" />
+<div class="layout">
+<div class="layout__item u-2/3 u-1/1-palm palm-mb-">
+<label for="newsletterEmail" class="u-visuallyhidden">E-mailadres</label>
+<input type="email" required="required" name="email" id="newsletterEmail" placeholder="E-mailadres">
+<input type="hidden" value="gl_news_and_updates_general" name="label" />
+</div>
+<div class="layout__item u-1/3 u-1/1-palm">
+<button type="submit" class="c-button c-button--support c-button--fullwidth mb0 ph--" onclick="validateRecaptcha(this,event)">Inschrijven</button>
+</div>
+</div>
+</form>
+</div>
+<small>Wij spammen niet en u kunt zich op elk moment weer uitschrijven</small>
+<style>
+.grecaptcha-badge {
+visibility: hidden;
+}
+</style>
+<script>
+var recaptchaLoaded;
+var recaptchaResponse;
+var validRecaptchaForm;
+var recaptchaSubmit;
+// recaptcha validation for html5 form validation
+function validateRecaptcha(button, e) {
+e.preventDefault();
+var $form = jQuery(button).closest('form').first();
+var form = $form[0];
+if ($form.is('[data-parsley-validate]') && $form.parsley().validate() === false) {
+return;
+}
+if (form.reportValidity()) {
+if (!recaptchaResponse) {
+grecaptcha.ready(function () {
+grecaptcha.execute("6Lcfn7MZAAAAAKJi-aCQ9kbw6m47NPRPb48c_6h3").then(function (token) {
+$form.prepend('<input type="hidden" name="g-recaptcha-response" value="' + token + '"/>');
+validRecaptchaForm = form;
+recaptchaFinished(token)
+});
+});
+}
+}
+}
+function recaptchaFinished(r) {
+recaptchaResponse = r;
+if (validRecaptchaForm && !recaptchaSubmit) {
+jQuery(validRecaptchaForm).trigger('submit');
+// reset form to prevent submitting twice!
+validRecaptchaForm = null;
+recaptchaSubmit = true;
+}
+}
+function loadRecaptcha() {
+if (!recaptchaLoaded) {
+jQuery.get('https://www.google.com/recaptcha/api.js',
+{ render: '6Lcfn7MZAAAAAKJi-aCQ9kbw6m47NPRPb48c_6h3' },
+function () { recaptchaLoaded = true; },
+"script");
+}
+}
+function resetRecaptcha() {
+recaptchaResponse = null;
+recaptchaSubmit = false;
+}
+</script>
+<img data-lazyload-src="https://www.gstatic.com/recaptcha/api2/logo_48.png" width="1" height="1" alt="Google ReCaptcha" data-lazyload-onload="loadRecaptcha()" class="u-display--block" />
+</div>
+</div>
+</div>
+</nav>
+<section class="c-footer__external o-container">
+<div class="layout layout--flush">
+<div class="layout__item u-2/10-default u-1/2-palm palm-pt-">
+<a href="https://www.bencom.nl" title="Bencom Group" target="_blank" rel="noopener"><img data-lazyload-src="https://static2.gaslicht.com/sc/2026127-1-1/img/logos/logo-internal/logo-bencom-grey.svg" alt="Bencom Group" title="Bencom Group" width="142" height="34" /></a>
+</div>
+<div class="layout__item u-2/10-default u-1/2-palm palm-pt- pl u-palm-text-align--center u-text-color-grey">
+&copy; 1998 - 2026
+</div>
+<div class="layout__item u-3/10-default palm-pt+ u-palm-text-align--center">
+<div class="default-font-size u-text-color-grey u-display--inline-block u-weight--normal">Volg ons op:</div>
+<ul class="o-list-inline u-display--inline-block">
+<li class="ph-"><a title="Facebook" href="https://www.facebook.com/Gaslicht" target="_blank" class="" rel="noopener"><img data-lazyload-src="https://static2.gaslicht.com/sc/2026127-1-1/img/icons/social-facebook.svg" alt="Facebook" width="7" height="15" /></a></li>
+<li class="ph-"><a title="Youtube" href="https://www.youtube.com/user/Gaslichtcom" target="_blank" class="" rel="noopener"><img data-lazyload-src="https://static2.gaslicht.com/sc/2026127-1-1/img/icons/social-youtube.svg" alt="Youtube" width="16" height="11" /></a></li>
+</ul>
+</div>
+<div class="layout__item u-3/10-default palm-pt+">
+<div class="layout layout--auto layout--middle layout--center">
+<div class="layout__item">
+<img data-lazyload-src="https://static2.gaslicht.com/sc/2026127-1-1/img/logos/logo-external/logo-secureglobalsign-grey.svg" alt="GlobalSign SSL" title="GlobalSign SSL veilige verbinding" width="85" height="34" />
+</div>
+</div>
+</div>
+</div>
+</section>
+</footer>
+</footer>
+</section>
+<script id="templateComparisonModal" type="text/template">
+<div class="c-comparison-modal js-gl-comparison-modal hidden">
+<a class="c-comparison-modal__open-close js-gl-comparison-modal__open-close" href="#">
+<div class="o-container u-text-align--center">
+Vergelijking
+<span class="c-comparison-modal__number-of-packages c-spec js-gl-comparison-modal__number-of-packages mr- zeta">3</span>
+<span class="js-gl-comparison-modal__minimize-link-text" data-close="Sluiten" data-open="Openen">
+Openen
+</span>
+<span class="c-comparison-modal__arrow"></span>
+</div>
+</a>
+<div class="c-comparison-modal__wrapper js-gl-comparison-modal__wrapper u-display--none">
+<div class="o-container p palm-p-">
+<div class="layout layout--flex">
+<div class="layout__item u-1/4-default c-comparison-modal__button-wrapper">
+<div class="c-comparison-modal__button">
+<a href="/vergelijker?producten="
+class="c-button c-button--support mb- palm-m0 js-gl-comparison-modal__link"
+data-placeholder-single="Toon vergelijking"
+data-placeholder-multiple="pakketten vergelijken"
+onclick="GTM.dlCompareBar('Toon vergelijking')">
+<span class="js-gl-comparison-modal__number-of-selected-packages"></span>
+</a>
+<button onclick="GTM.dlCompareBar('Alle pakketten verwijderen')" 
+class="c-link c-link--cta u-display--block u-palm-display--none pl js-gl-comparison-modal__remove-all-packages">
+Alle pakketten verwijderen
+</button>
+</div>
+</div>
+<div class="layout__item u-3/4-default">
+<div class="c-comparison-modal__packages js-gl-comparison-modal__results-wrapper">
+<script id="js-gl-comparison-modal__packages-placeholder" type="text/template">
+<div class="c-comparison-modal__package p- js-comparison-modal__package" data-id="{{ ProductId }}">
+<a href="#" class="c-comparison-modal__close js-gl-comparison-modal__close" onclick="GTM.dlCompareBar('Verwijderen','{{PackageUrlName}}')">
+<img src="https://static2.gaslicht.com/sc/2026127-1-1/img/icons/cross-white.svg" />
+</a>
+<div class="layout">
+<div class="layout__item u-8/24-default mb-">
+<div class="c-comparison-modal__logo"><img src="{{ ProviderLogoUrl }}" /></div>
+</div>
+<div class="layout__item u-16/24-default">
+<div class="c-spec u-white-space--nowrap u-text-align--right u-palm-text-align--center">{{ PackageCosts }}</div>
+</div>
+<div class="layout__item u-1/1-default zeta u-palm-display--none"><a href="{{ PackageUrl }}">{{ PackageName }}</a></div>
+</div>
+</div>
+</script>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</script>
+<script src="https://static2.gaslicht.com/sc/2026127-1-1/gaslicht/js/basic.min.js" async></script>
+</body>
+</html>

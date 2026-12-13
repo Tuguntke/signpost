@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="csrf-token" content="">
+    
+    <meta name="dt-literal-search" content="0">
+
+    <title class="set-page-title">Academy Attendance</title>
+
+    <link rel="stylesheet" type="text/css" href="//fonts.googleapis.com/icon?family=Material+Icons">
+    <link rel="stylesheet" type="text/css" href="//fonts.googleapis.com/css?family=Roboto:300, 400, 500, 700">
+    <link rel="stylesheet" type="text/css" href="//maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <link rel="preload" as="style" href="https://hva.aattendance.nl/build/assets/DPdXNZIk.css" /><link rel="preload" as="style" href="https://hva.aattendance.nl/build/assets/C_ZvNuBt.css" /><link rel="preload" as="style" href="https://hva.aattendance.nl/build/assets/BaMykUjW.css" /><link rel="stylesheet" href="https://hva.aattendance.nl/build/assets/DPdXNZIk.css" /><link rel="stylesheet" href="https://hva.aattendance.nl/build/assets/C_ZvNuBt.css" /><link rel="stylesheet" href="https://hva.aattendance.nl/build/assets/BaMykUjW.css" />
+
+    <meta name="apple-mobile-web-app-capable" content="yes">
+
+<link rel="apple-touch-icon" sizes="57x57" href="https://hva.aattendance.nl/img/icons/apple-touch-icon-57x57.png">
+<link rel="apple-touch-icon" sizes="60x60" href="https://hva.aattendance.nl/img/icons/apple-touch-icon-60x60.png">
+<link rel="apple-touch-icon" sizes="72x72" href="https://hva.aattendance.nl/img/icons/apple-touch-icon-72x72.png">
+<link rel="apple-touch-icon" sizes="76x76" href="https://hva.aattendance.nl/img/icons/apple-touch-icon-76x76.png">
+<link rel="apple-touch-icon" sizes="114x114" href="https://hva.aattendance.nl/img/icons/apple-touch-icon-114x114.png">
+<link rel="apple-touch-icon" sizes="120x120" href="https://hva.aattendance.nl/img/icons/apple-touch-icon-120x120.png">
+<link rel="apple-touch-icon" sizes="144x144" href="https://hva.aattendance.nl/img/icons/apple-touch-icon-144x144.png">
+<link rel="apple-touch-icon" sizes="152x152" href="https://hva.aattendance.nl/img/icons/apple-touch-icon-152x152.png">
+<link rel="apple-touch-icon" sizes="180x180" href="https://hva.aattendance.nl/img/icons/apple-touch-icon-180x180.png">
+<link rel="icon" type="image/png" href="https://hva.aattendance.nl/img/icons/favicon-32x32.png" sizes="32x32">
+<link rel="icon" type="image/png" href="https://hva.aattendance.nl/img/icons/favicon-16x16.png" sizes="16x16">
+
+    
+    <link rel="mask-icon" href="https://hva.aattendance.nl/img/icons/safari-pinned-tab.svg" color="#25167A">
+    <link rel="manifest" href="https://hva.aattendance.nl/manifest.json" crossOrigin="use-credentials">
+    <meta name="msapplication-TileColor" content="#25167A">
+    <meta name="msapplication-TileImage" content="https://hva.aattendance.nl/img/icons/mstile-144x144.png">
+    <meta name="theme-color" content="#25167A">
+    <meta name="apple-mobile-web-app-status-bar-style" content="#25167A">
+    <meta name="apple-mobile-web-app-title" content="#25167A">
+
+
+<meta name="pusher-key" content="uTH2KxRpxtVdlLUB8Gnx">
+<meta name="pusher-host" content="ws.aattendance.nl">
+<meta name="pusher-port" content="6001">
+<meta name="pusher-subscribables-enabled" content="1">
+
+
+<meta name="version" content="8.60.1">
+<meta name="sentry-dsn" content="https://0f7621792caf468abf0d445a8590cc9a@o227677.ingest.sentry.io/5256126">
+<meta name="environment" content="hva.aattendance.nl">
+<meta name="calendar_impersonation" content="">
+
+
+
+
+</head>
+<body id="app-layout" class="" style="">
+
+    <div class="navbar navbar-fixed-top navbar-inverse top-bar" >
+    <div class="container-fluid">
+        <div class="navbar-header">
+            <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar" aria-expanded="false" aria-controls="navbar">
+                <span class="sr-only">Navigatie in/uitklappen</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+            </button>
+            <a class="navbar-brand" href="/"><img src="https://hva.aattendance.nl/img/hva-logo-white.svg"/></a>
+
+        </div>
+        <div id="navbar" class="navbar-collapse collapse">
+            <ul class="nav navbar-nav navbar-right">
+                                    <li><a href="https://hva.aattendance.nl/login">Login</a></li>
+                            </ul>
+        </div>
+    </div>
+</div>
+
+    <div class="container-fluid">
+                <div class="main ">
+            
+            
+
+
+
+
+    
+            
+    <div class="row">
+        <div class="col-xs-12 col-md-6 col-md-offset-3">
+            <div style="text-align:center">
+                <img class="img-responsive" src="/img/404_image_transparent.png" alt="404 image" style="margin:0 auto;">
+                <h2>404: Oeps! Pagina niet gevonden</h2>
+                <p style="text-align:justify; margin-top:5px; text-justify: inter-word;">De opgevraagde pagina kan niet worden gevonden. Als je denkt dat dit een fout is, neem dan contact op met de  opleidingcoördinatorKlik <a href="https://hva.aattendance.nl">hier</a> om terug te gaan naar de beginpagina.</p>
+            </div>
+        </div>
+    </div>
+        </div>
+    </div>
+
+
+<script type="text/javascript">
+  Function.prototype.bind = Function.prototype.bind || function (thisp) {
+    var fn = this;
+    return function () {
+      return fn.apply(thisp, arguments);
+    };
+  }
+</script>
+
+<script src="https://hva.aattendance.nl/js/localization.js?version=8.60.1" type="text/javascript"></script>
+<script src="https://hva.aattendance.nl/build/assets/Cv8_1A4v.js" type="text/javascript"></script>
+<script type="text/javascript">
+  // Colors — defined in its own block so a jQuery error below can't prevent it from being set
+  var colorsAATT = {"attended":"#117733","otherClass":"#44AA99","attended_not_schedule":"#44AA99","absent":"#882255","notAttended":"#882255","absent_not_registered":"#CC6677","notRegistered":"#CC6677","excused":"#808080","not_mandatory":"#808080","upcoming":"#88CCEE","defaultGrey":"#808080","live_schedule_attended":"#117733","live_schedule_absent":"#882255","live_schedule_future":"#88CCEE","live_schedule_not_same":"#DDCC77","subscribable":"#332288","exam":"#6a0dad"};
+</script>
+<script type="text/javascript">
+  // Set locale
+  Lang.setLocale('nl');
+  Lang.setFallback('en');
+
+  $.material.init({
+    'validate': false,
+    'input': false,
+    'ripples': true,
+    'checkbox': true,
+    'togglebutton': true,
+    'radio': true,
+    'arrive': false,
+    'autofill': false
+  });
+
+  // Datepicker defaults
+  $.fn.datepicker.defaults.autoclose = true;
+  $.fn.datepicker.defaults.language = Lang.getLocale();
+
+  var title = ($(".active.tab-title").text() + ' | ' + $(".get-page-title").text() + ' | Academy Attendance').replace(/\s\s+/g, " ").replace(/^(\s*\|)*/g, "");
+  $(".set-page-title").text(title);
+
+  $('[data-toggle="tooltip"]').tooltip();
+  $('[data-toggle="popover"]').popover();
+</script>
+<script src="https://hva.aattendance.nl/build/assets/Z8QrDocr.js" type="text/javascript"></script>
+<link rel="preload" as="style" href="https://hva.aattendance.nl/build/assets/BfMlxmOj.css" /><link rel="preload" as="style" href="https://hva.aattendance.nl/build/assets/plQn7Bzc.css" /><link rel="preload" as="style" href="https://hva.aattendance.nl/build/assets/BhnQGElR.css" /><link rel="preload" as="style" href="https://hva.aattendance.nl/build/assets/DreSnCaY.css" /><link rel="preload" as="style" href="https://hva.aattendance.nl/build/assets/dcU6Wdym.css" /><link rel="preload" as="style" href="https://hva.aattendance.nl/build/assets/C7bjKdvC.css" /><link rel="preload" as="style" href="https://hva.aattendance.nl/build/assets/CnMvWr7_.css" /><link rel="preload" as="style" href="https://hva.aattendance.nl/build/assets/BbJzvsdQ.css" /><link rel="preload" as="style" href="https://hva.aattendance.nl/build/assets/CUSXGour.css" /><link rel="preload" as="style" href="https://hva.aattendance.nl/build/assets/CCP2Wpq4.css" /><link rel="preload" as="style" href="https://hva.aattendance.nl/build/assets/C3IjpMLX.css" /><link rel="preload" as="style" href="https://hva.aattendance.nl/build/assets/BtC_Tt5s.css" /><link rel="preload" as="style" href="https://hva.aattendance.nl/build/assets/CcULZSPB.css" /><link rel="modulepreload" as="script" href="https://hva.aattendance.nl/build/assets/BQxEwzvd.js" /><link rel="modulepreload" as="script" href="https://hva.aattendance.nl/build/assets/CpQ7QlBu.js" /><link rel="modulepreload" as="script" href="https://hva.aattendance.nl/build/assets/kBo2O40Y.js" /><link rel="modulepreload" as="script" href="https://hva.aattendance.nl/build/assets/D_iJbqRT.js" /><link rel="modulepreload" as="script" href="https://hva.aattendance.nl/build/assets/BAB_ffYk.js" /><link rel="modulepreload" as="script" href="https://hva.aattendance.nl/build/assets/D_JhS1EV.js" /><link rel="modulepreload" as="script" href="https://hva.aattendance.nl/build/assets/DW9-Q3rm.js" /><link rel="modulepreload" as="script" href="https://hva.aattendance.nl/build/assets/H-XDNsGJ.js" /><link rel="modulepreload" as="script" href="https://hva.aattendance.nl/build/assets/C7aNkyHm.js" /><link rel="modulepreload" as="script" href="https://hva.aattendance.nl/build/assets/BC9QkF7b.js" /><link rel="modulepreload" as="script" href="https://hva.aattendance.nl/build/assets/CpzdVH28.js" /><link rel="modulepreload" as="script" href="https://hva.aattendance.nl/build/assets/Bk4vqCoM.js" /><link rel="modulepreload" as="script" href="https://hva.aattendance.nl/build/assets/DBtpxd7O.js" /><link rel="modulepreload" as="script" href="https://hva.aattendance.nl/build/assets/BiQf--qf.js" /><link rel="modulepreload" as="script" href="https://hva.aattendance.nl/build/assets/BsgJDnxd.js" /><link rel="modulepreload" as="script" href="https://hva.aattendance.nl/build/assets/BKvj69Tr.js" /><link rel="modulepreload" as="script" href="https://hva.aattendance.nl/build/assets/BA86q2cB.js" /><link rel="modulepreload" as="script" href="https://hva.aattendance.nl/build/assets/CsNSIzXz.js" /><link rel="modulepreload" as="script" href="https://hva.aattendance.nl/build/assets/C49sMHyL.js" /><link rel="modulepreload" as="script" href="https://hva.aattendance.nl/build/assets/Bf8mn4sG.js" /><link rel="modulepreload" as="script" href="https://hva.aattendance.nl/build/assets/DER20_jQ.js" /><link rel="modulepreload" as="script" href="https://hva.aattendance.nl/build/assets/BSz0LRa_.js" /><link rel="modulepreload" as="script" href="https://hva.aattendance.nl/build/assets/e8B_zbf9.js" /><link rel="modulepreload" as="script" href="https://hva.aattendance.nl/build/assets/DMrlyR9z.js" /><link rel="modulepreload" as="script" href="https://hva.aattendance.nl/build/assets/C7vRD65_.js" /><link rel="modulepreload" as="script" href="https://hva.aattendance.nl/build/assets/Cg5RWkAQ.js" /><link rel="modulepreload" as="script" href="https://hva.aattendance.nl/build/assets/CIVwuK9o.js" /><link rel="modulepreload" as="script" href="https://hva.aattendance.nl/build/assets/DENyDae6.js" /><link rel="modulepreload" as="script" href="https://hva.aattendance.nl/build/assets/CSN6BzY5.js" /><link rel="modulepreload" as="script" href="https://hva.aattendance.nl/build/assets/BHNxFOLO.js" /><link rel="modulepreload" as="script" href="https://hva.aattendance.nl/build/assets/eEFHVgkr.js" /><link rel="modulepreload" as="script" href="https://hva.aattendance.nl/build/assets/C9bN3eDy.js" /><link rel="modulepreload" as="script" href="https://hva.aattendance.nl/build/assets/CO_-54C_.js" /><link rel="modulepreload" as="script" href="https://hva.aattendance.nl/build/assets/Cb3DX-qI.js" /><link rel="modulepreload" as="script" href="https://hva.aattendance.nl/build/assets/prvHy2EO.js" /><link rel="stylesheet" href="https://hva.aattendance.nl/build/assets/BfMlxmOj.css" /><link rel="stylesheet" href="https://hva.aattendance.nl/build/assets/plQn7Bzc.css" /><link rel="stylesheet" href="https://hva.aattendance.nl/build/assets/BhnQGElR.css" /><link rel="stylesheet" href="https://hva.aattendance.nl/build/assets/DreSnCaY.css" /><link rel="stylesheet" href="https://hva.aattendance.nl/build/assets/dcU6Wdym.css" /><link rel="stylesheet" href="https://hva.aattendance.nl/build/assets/C7bjKdvC.css" /><link rel="stylesheet" href="https://hva.aattendance.nl/build/assets/CnMvWr7_.css" /><link rel="stylesheet" href="https://hva.aattendance.nl/build/assets/BbJzvsdQ.css" /><link rel="stylesheet" href="https://hva.aattendance.nl/build/assets/CUSXGour.css" /><link rel="stylesheet" href="https://hva.aattendance.nl/build/assets/CCP2Wpq4.css" /><link rel="stylesheet" href="https://hva.aattendance.nl/build/assets/C3IjpMLX.css" /><link rel="stylesheet" href="https://hva.aattendance.nl/build/assets/BtC_Tt5s.css" /><link rel="stylesheet" href="https://hva.aattendance.nl/build/assets/CcULZSPB.css" /><script type="module" src="https://hva.aattendance.nl/build/assets/BQxEwzvd.js"></script>
+
+
+ 
+    <script type="text/javascript">
+    try {
+      if ('serviceWorker' in navigator) {
+        navigator.serviceWorker.register('https://hva.aattendance.nl/service-worker.js')
+          .then(function (reg) {
+            // success
+          }).catch(function(error) {
+            console.error(error);
+          });
+      }
+    } catch(error) {
+      console.error(error);
+    }
+
+    </script>
+    
+</body>
+</html>

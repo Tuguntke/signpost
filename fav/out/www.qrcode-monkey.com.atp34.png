@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="en" ng-app="app">
+<head>
+    <!-- OneTrust Cookies Consent Notice start for qrcode-monkey.com -->
+    <script type="text/javascript">
+        window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} 
+        gtag('set', 'developer_id.dNzMyY2', true); 
+        gtag('consent', 'default', {'analytics_storage': 'denied'}); 
+        gtag('consent', 'default', {'ad_storage': 'denied'});
+        gtag('consent', 'default', {'ad_user_data': 'denied'}); 
+        gtag('consent', 'default', {'ad_personalization': 'denied'});
+
+        window.uetq = window.uetq || [];
+        window.uetq.push('consent', 'default', {'ad_storage': 'denied'});
+        var optanonSrc = "https://cdn.cookielaw.org/scripttemplates/otSDKStub.js";
+        var optanonDomainId = "c349a98a-1d57-4b20-880b-b5ea78a88c6a";
+
+        if(!window.location.hostname.includes('qrcode-monkey.com')) {
+            optanonDomainId += "-test";
+        }
+
+        var optanonScript = document.createElement('script');
+        optanonScript.type = "text/javascript";
+        optanonScript.src = optanonSrc;
+        optanonScript.setAttribute('data-domain-script', optanonDomainId);
+
+        document.head.prepend(optanonScript);
+
+        function OptanonWrapper() { 
+            var consentedGroups = 'none';
+
+            if(typeof OptanonWrapperCount == "undefined"){
+                otGetInitialGrps();
+            }
+
+            // Get initial OnetrustActiveGroups ids
+            if (OnetrustActiveGroups.indexOf('C0002') != -1) { 
+                gtag('consent', 'update', {'analytics_storage': 'granted'});
+                gtag('consent', 'update', {'ad_user_data': 'granted'});
+
+                //console.log('analytics_storage:granted');
+
+                consentedGroups = 'C0002';
+            } else {
+                gtag('consent', 'update', {'analytics_storage': 'denied'});
+                gtag('consent', 'update', {'ad_user_data': 'denied'});
+                consentedGroups = 'none';
+            }
+
+            if (OnetrustActiveGroups.indexOf('C0004') != -1) { 
+                gtag('consent', 'update', {'ad_storage': 'granted'});
+                gtag('consent', 'update', {'ad_personalization': 'granted'});
+
+                //console.log('ad_storage:granted');
+                window.uetq.push('consent', 'update', { 'ad_storage': 'granted' });
+
+                if (consentedGroups === 'none'){
+                    consentedGroups = 'C0004';
+                } else {
+                    consentedGroups = 'C0002,C0004';
+                }
+            } else {
+                gtag('consent', 'update', {'ad_storage': 'denied'});
+                gtag('consent', 'update', {'ad_personalization': 'denied'});
+                consentedGroups = 'none';
+            }
+
+            window.dataLayer.push({event: 'consent_tracking', consented_groups: consentedGroups})
+        
+            //Delete cookies
+            otDeleteCookie(otIniGrps);
+        
+            // Assign OnetrustActiveGroups to custom variable
+            function otGetInitialGrps(){
+                OptanonWrapperCount = '';
+                otIniGrps =  OnetrustActiveGroups;
+                console.log("otGetInitialGrps", otIniGrps)
+            }
+        
+            function otDeleteCookie(iniOptGrpId)
+            {
+                var otDomainGrps = JSON.parse(JSON.stringify(Optanon.GetDomainData().Groups));
+                var otDeletedGrpIds = otGetInactiveId(iniOptGrpId, OnetrustActiveGroups);
+                if(otDeletedGrpIds.length != 0 && otDomainGrps.length !=0){
+                    for(var i=0; i < otDomainGrps.length; i++){
+                        //Check if CustomGroupId matches
+                    if(otDomainGrps[i]['CustomGroupId'] != '' && otDeletedGrpIds.includes(otDomainGrps[i]['CustomGroupId'])){
+                            for(var j=0; j < otDomainGrps[i]['Cookies'].length; j++){
+                                console.log("otDeleteCookie",otDomainGrps[i]['Cookies'][j]['Name'])
+                                //Delete cookie
+                                eraseCookie(otDomainGrps[i]['Cookies'][j]['Name']);
+                            }
+                        }
+        
+                        //Check if Hostid matches
+                        if(otDomainGrps[i]['Hosts'].length != 0){
+                            for(var j=0; j < otDomainGrps[i]['Hosts'].length; j++){
+                                //Check if HostId presents in the deleted list and cookie array is not blank
+                                if(otDeletedGrpIds.includes(otDomainGrps[i]['Hosts'][j]['HostId']) && otDomainGrps[i]['Hosts'][j]['Cookies'].length !=0){
+                                    for(var k=0; k < otDomainGrps[i]['Hosts'][j]['Cookies'].length; k++){
+                                        //Delete cookie
+                                        eraseCookie(otDomainGrps[i]['Hosts'][j]['Cookies'][k]['Name']);
+                                    }
+                                }
+                            }
+                        }
+        
+                    }
+                }
+                otGetInitialGrps(); //Reassign new group ids
+            }
+        
+            //Get inactive ids
+            function otGetInactiveId(customIniId, otActiveGrp){
+                //Initial OnetrustActiveGroups
+                // console.log("otGetInactiveId",customIniId)
+                customIniId = customIniId.split(",");
+                customIniId = customIniId.filter(Boolean);
+        
+                //After action OnetrustActiveGroups
+                otActiveGrp = otActiveGrp.split(",");
+                otActiveGrp = otActiveGrp.filter(Boolean);
+        
+                var result=[];
+                for (var i=0; i < customIniId.length; i++){
+                    if ( otActiveGrp.indexOf(customIniId[i]) <= -1 ){
+                        result.push(customIniId[i]);
+                    }
+                }
+                return result;
+            }
+        
+            //Delete cookie
+            function eraseCookie(name) {
+                //Delete root path cookies
+                domainName = window.location.hostname;
+            
+                document.cookie = name+'=; Max-Age=-99999999; Path=/;Domain='+ domainName;
+                document.cookie = name+'=; Max-Age=-99999999; Path=/;';
+                
+                //Delete LSO incase LSO being used, cna be commented out.
+                localStorage.removeItem(name);
+        
+                //Check for the current path of the page
+                pathArray = window.location.pathname.split('/');
+                //Loop through path hierarchy and delete potential cookies at each path.
+                for (var i=0; i < pathArray.length; i++){
+                    if (pathArray[i]){
+                        //Build the path string from the Path Array e.g /site/login
+                        var currentPath = pathArray.slice(0,i+1).join('/');
+                        document.cookie = name+'=; Max-Age=-99999999; Path=' + currentPath + ';Domain='+ domainName;
+                        document.cookie = name+'=; Max-Age=-99999999; Path=' + currentPath + ';';
+                        //Maybe path has a trailing slash!
+                        document.cookie = name+'=; Max-Age=-99999999; Path=' + currentPath + '/;Domain='+ domainName;
+                        document.cookie = name+'=; Max-Age=-99999999; Path=' + currentPath + '/;';
+
+                        
+                    }
+                }
+
+                // looks for cookie names with wildcard or placeceholder characters
+                if(name.includes('*') || name.includes('xxxx')){
+                    //console.log('wildcard cookie ' + name); 
+                    
+                    wildname = name.replace('*','');
+
+                    if(name.includes('xxxx')){
+                        wildname = wildname.replaceAll('x','');
+                    }
+
+                    var keyValuePairs = document.cookie.split(/; */);
+                    for(var i = 0; i < keyValuePairs.length; i++) {
+                        var cookiename = keyValuePairs[i].substring(0, keyValuePairs[i].indexOf('='));
+                        var value = keyValuePairs[i].substring(keyValuePairs[i].indexOf('=')+1);
+                    
+                        if(cookiename.includes(wildname)) {
+
+                            document.cookie = cookiename+'=; Max-Age=-99999999; Path=/;Domain='+ domainName;
+                            document.cookie = cookiename+'=; Max-Age=-99999999; Path=/;';
+
+                        }
+
+                    }
+
+
+                }
+        
+            }
+        }
+    </script>
+    <!-- OneTrust Cookies Consent Notice end for qrcode-monkey.com -->
+    
+    <!--install Optimizely-->
+    <!-- We need the type and the class to have onetrust properly block cookies for optimizely based on accepted cookies -->
+    <script type="text/plain" class="optanon-category-C0002" src="https://cdn.optimizely.com/js/6171401714401280.js"></script>
+    
+    <meta charset="UTF-8">
+    <title>404 Error</title>
+    <meta name="description" content="'">
+    <meta name="keywords" content="">
+    <meta name="viewport" content="initial-scale=1, maximum-scale=1, user-scalable=no, width=device-width">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+        
+    <meta name="twitter:site" content="@qrcodemonkey">
+    <meta name="twitter:creator" content="@qrcodemonkey">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="404 Error">
+    <meta name="twitter:description" content="">
+    <meta name="twitter:image" content="https://www.qrcode-monkey.com/img/qrcode-logo.png">
+    
+    <meta property="og:title" content="404 Error">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.qrcode-monkey.com/error/40x.html">
+    <meta property="og:image" content="https://www.qrcode-monkey.com/img/qrcode-logo.png">
+    <meta property="og:site_name" content="QRCode Monkey">
+    <meta property="og:description"
+          content="">
+
+    <link rel="apple-touch-icon" href="/img/thumbs/196-code.png">
+    <link rel="shortcut icon" href="/img/favicon.ico">
+    <meta name="msapplication-TileImage" content="/img/thumbs/196.png">
+    <!--<meta name="msapplication-TileColor" content="#0277bd">
+    <meta name="theme-color" content="#0277bd">
+    <meta name="msapplication-navbutton-color" content="#0277bd">
+    <meta name="apple-mobile-web-app-status-bar-style" content="#0277bd">-->
+
+    <!--<base href="/">-->
+
+    <link rel="alternate" hreflang="en" href="https://www.qrcode-monkey.com/" />
+    <link rel="alternate" hreflang="es" href="https://www.qrcode-monkey.com/es" />
+    <link rel="alternate" hreflang="de" href="https://www.qrcode-monkey.com/de" />
+    <link rel="alternate" hreflang="fr" href="https://www.qrcode-monkey.com/fr" />
+    <link rel="alternate" hreflang="it" href="https://www.qrcode-monkey.com/it" />
+    <link rel="alternate" hreflang="pt" href="https://www.qrcode-monkey.com/pt" />
+
+    <link href="//fonts.googleapis.com/css?family=Open+Sans:400,700" rel="stylesheet" type="text/css">
+            <link rel="stylesheet" href="/dist/website.dist.css">
+    
+    
+
+    <script type="text/javascript">var GLOBAL_API_ENDPOINT = 'https://api.qrcode-monkey.com/';</script>
+
+   
+    <script>
+        window.dataLayer = window.dataLayer || [];
+            </script>
+    <script>
+        (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});
+        var f=d.getElementsByTagName(s)[0], j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';
+        j.async=true;j.src= 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+        })(window,document,'script','dataLayer','GTM-K3LQBBR');
+    </script>
+</head>
+<body >
+<script>
+        function gtmPush() {
+                    }
+        addEventListener("load", gtmPush);
+    </script>
+    <noscript>
+        <iframe
+            src="https://www.googletagmanager.com/ns.html?id=GTM-K3LQBBR"
+            height="0"
+            width="0"
+            style="display:none;visibility:hidden"
+        ></iframe>
+    </noscript>
+<div class="background"></div>
+<div class="wrapper" ng-controller="MainCtrl">
+
+    <div class="header">
+    <div class="navigation-bar">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="logo-flex logo-show logo-new">
+                    <span style="position: relative;">
+                        <a href="https://www.qrcode-monkey.com"
+                           title="QRCode Monkey - The 100% Free QR Code Generator">
+                        <img src="/img/qr-code-monkey-logo-new-white.svg" class="logo"/>
+                        </a>
+                                                    <h1 class="d-none d-md-block">The 100% Free QR Code Generator</h1>
+                                            </span>
+                </div>
+
+                <div class="menu-flex">
+                    <ul class="menu d-lg-none menu-icon">
+                        <li ng-click="setMobileMenu()">
+                            <i class="fa fa-bars"></i>
+                        </li>
+                    </ul>
+                    <ul class="menu d-none d-lg-block" ng-class="{'mobile-menu': mobileMenu}">
+                        <li class="d-lg-none close">
+                            <a ng-click="setMobileMenu()"><i class="fa fa-times"></i></a>
+                        </li>
+                                                   <li>
+                                <a href="/#about" ng-click="setMobileMenu()">About</a>
+                            </li>
+                            <li>
+                                <a href="https://chrome.google.com/webstore/detail/gidoepdbdhacpopcmepkflghaalfapmk" target="_blank" rel="nofollow noopener" ng-click="setMobileMenu()">
+                                    Chrome App
+                                </a>
+                            </li>
+                        
+                                                    <li>
+                                <a href="https://www.qrcode-monkey.com/qr-code-api-with-logo" ng-click="setMobileMenu()">QR Code API</a>
+                            </li>
+                        
+                        <li>
+                                                            <a href="#" class="last-item" ng-click="setMobileMenu()">
+                                    English <i class="fa fa-angle-down d-none d-lg-inline"></i>
+                                </a>
+                                                                                                                                                                                                                                                                                        
+                            <ul>
+                                                                                                    <li>
+                                        <a title="Der kostenlose QR Code Generator" href="https://www.qrcode-monkey.com/de" hreflang="de" ng-click="setMobileMenu()">
+                                            Deutsch
+                                        </a>
+                                    </li>
+                                                                                                    <li>
+                                        <a title="El generador de código QR gratuito" href="https://www.qrcode-monkey.com/es" hreflang="es" ng-click="setMobileMenu()">
+                                            Español
+                                        </a>
+                                    </li>
+                                                                                                    <li>
+                                        <a title="Le générateur de code QR 100% gratuit" href="https://www.qrcode-monkey.com/fr" hreflang="fr" ng-click="setMobileMenu()">
+                                            Français
+                                        </a>
+                                    </li>
+                                                                                                    <li>
+                                        <a title="Il generatore di codici QR gratuito al 100%" href="https://www.qrcode-monkey.com/it" hreflang="it" ng-click="setMobileMenu()">
+                                            Italiano
+                                        </a>
+                                    </li>
+                                                                                                    <li>
+                                        <a title="O gerador de código QR 100% gratuito" href="https://www.qrcode-monkey.com/pt" hreflang="pt" ng-click="setMobileMenu()">
+                                            Português
+                                        </a>
+                                    </li>
+                                                                                                    <li>
+                                        <a title="Generator Kode QR 100% Gratis" href="https://www.qrcode-monkey.com/id" hreflang="pt" ng-click="setMobileMenu()">
+                                            Indonesian
+                                        </a>
+                                    </li>
+                                                                                                    <li>
+                                        <a title="100% бесплатный генератор QR-кода" href="https://www.qrcode-monkey.com/ru" hreflang="pt" ng-click="setMobileMenu()">
+                                            Русский
+                                        </a>
+                                    </li>
+                                                                                                    <li>
+                                        <a title="เครื่องสร้างรหัส QR ฟรี 100%" href="https://www.qrcode-monkey.com/th" hreflang="pt" ng-click="setMobileMenu()">
+                                            ไทย
+                                        </a>
+                                    </li>
+                                                                                                    <li>
+                                        <a title="منشئ رمز الاستجابة السريعة المجاني 100٪" href="https://www.qrcode-monkey.com/ar" hreflang="pt" ng-click="setMobileMenu()">
+                                            عربى
+                                        </a>
+                                    </li>
+                                                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+    
+    <div class="section">
+        <div class="container-fluid">
+
+            <div class="row">
+                <div class="col-lg-8 bottom-spacing">
+                    <h1>404 Error</h1>
+                    <strong>Sorry, the page you are looking for could not be found.</strong>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="footer">
+    <div class="menu-wrapper">
+        <div class="container-fluid">
+            <div class="row">
+
+                <div class="col-lg-12 flex-wrapper">
+                    <ul class="menu">
+                        <li>
+                            <a href="https://www.qrcode-monkey.com/qr-code-api-with-logo">QR Code API</a>
+                        </li>
+                        <li>
+                            <a title="The 100% Free QR Code Generator" href="https://www.qrcode-monkey.com">English</a>
+                        </li>
+                        <li>
+                            <a title="Der kostenlose QR Code Generator" href="https://www.qrcode-monkey.com/de">Deutsch</a>
+                        </li>
+                        <li>
+                            <a title="El generador de código QR gratuito" href="https://www.qrcode-monkey.com/es">Español</a>
+                        </li>
+                        <li>
+                            <a title="Le générateur de code QR 100% gratuit" href="https://www.qrcode-monkey.com/fr">Français</a>
+                        </li>
+                        <li>
+                            <a title="Il generatore di codici QR gratuito al 100%" href="https://www.qrcode-monkey.com/it">Italiano</a>
+                        </li>
+                        <li>
+                            <a title="O gerador de código QR 100% gratuito" href="https://www.qrcode-monkey.com/pt">Português</a>
+                        </li>
+
+                        <li>
+                            <a title="Generator Kode QR 100% Gratis" href="https://www.qrcode-monkey.com/id">Indonesian</a>
+                        </li>
+                        <li>
+                            <a title="100% бесплатный генератор QR-кода" href="https://www.qrcode-monkey.com/ru">Русский</a>
+                        </li>
+                        <li>
+                            <a title="เครื่องสร้างรหัส QR ฟรี 100%" href="https://www.qrcode-monkey.com/th">ไทย</a>
+                        </li>
+                        <li>
+                            <a title="منشئ رمز الاستجابة السريعة المجاني 100٪" href="https://www.qrcode-monkey.com/ar">عربى</a>
+                        </li>
+
+                                                <li>
+                            <a href="https://www.qrcode-monkey.com/imprint" rel="nofollow">Imprint</a>
+                        </li>
+                                            </ul>
+
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-lg-12 text-center">
+                <a href="https://www.qrcode-monkey.com" title="The 100% Free QR Code Generator">
+                    <img src="/img/qr-code-monkey-logo-new-white.svg" class="logo logo-show-inline" />
+                </a>
+                <div>
+                    <a href="https://facebook.com/qrcodemonkey" target="_blank" rel="nofollow noopener">
+                        <img class="share-icon" lazy-img="/img/qr/logos/facebook-circle.svg"/>
+                    </a>
+                    <a href="https://twitter.com/qrcodemonkey" target="_blank" rel="nofollow noopener">
+                        <img class="share-icon" lazy-img="/img/qr/logos/twitter-circle.svg"/>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-lg-12 text-center" style="padding-top:45px;">
+                <small>QR Code is a registered trademark of DENSO WAVE INCORPORATED in the United States and other countries.</small>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+</div>
+<img src="https://vg08.met.vgwort.de/na/9e040b76725445888c6c81f1e1380f91" width="1" height="1" alt="">
+
+
+<div class="afs_ads" style="line-height:0;">&nbsp</div>
+<script>
+    function testAdBlock() {
+
+        setTimeout(function() {
+            if( !document.getElementsByClassName ) return;
+            var ads = document.getElementsByClassName('afs_ads'),
+                ad  = ads[ads.length - 1];
+            if(!ad || ad.innerHTML.length == 0 || ad.clientHeight === 0) {
+                if ( typeof ga !== 'undefined' ) {
+                    ga('send', 'event', 'Ads', 'Ad Blocker', 'activated', { nonInteraction: true });
+                } else if ( typeof _gat !== 'undefined' && typeof pageTracker !== 'undefined' ) {
+                    pageTracker._trackEvent('Ads', 'Ad Blocker', 'activated', undefined, true);
+                } else if ( typeof _gaq !== 'undefined' ) {
+                    _gaq.push(['_trackEvent', 'Ads', 'Ad Blocker', 'activated']);
+                }
+
+            } else {
+                if ( typeof ga !== 'undefined' ) {
+                    ga('send', 'event', 'Ads', 'Ad Blocker', 'disabled', { nonInteraction: true });
+                } else if ( typeof _gat !== 'undefined' && typeof pageTracker !== 'undefined' ) {
+                    pageTracker._trackEvent('Ads', 'Ad Blocker', 'disabled', undefined, true);
+                } else if ( typeof _gaq !== 'undefined' ) {
+                    _gaq.push(['_trackEvent', 'Ads', 'Ad Blocker', 'disabled']);
+                }
+            }
+        }, 2000);
+    }
+    if ( document.cookie.indexOf('session') <= 0 ) {
+        if(window.addEventListener) {
+            window.addEventListener('load', testAdBlock, false);
+        } else {
+            window.attachEvent('onload', testAdBlock);
+        }
+    }
+    var d = new Date();
+    d.setTime(d.getTime()+1800000);
+    var expires = 'expires='+d.toGMTString();
+    document.cookie = 'session=1; '+expires+'; path=/';
+</script>
+<script>
+/*
+  var optimizelyClientInstance = optimizelySdk.createInstance({
+    datafile: window.optimizelyDatafile,
+  });
+*/
+</script>
+
+
+<script src="/dist/website.dist.js"></script>
+<script src="//maps.google.com/maps/api/js?key=AIzaSyAMwnb7L-M09YXS6Af54JS0F-BJkDx5GrQ&libraries=places"></script>
+<script src="//code.jquery.com/jquery-1.9.1.min.js" integrity="sha256-wS9gmOZBqsqWxgIVgA8Y9WcQOa7PgSIX+rPA0VL2rbQ=" crossorigin="anonymous"></script>
+<!--
+<script
+    src="https://browser.sentry-cdn.com/6.3.6/bundle.min.js"
+    integrity="sha384-Wh1kaX6+TxjSQdRRE+XUoIsEh5Cj8LgB6Wjbg/1/kTB3aG7q6ORaKSe5VfThKhcj"
+    crossorigin="anonymous"
+></script>
+<script>
+Sentry.init({
+    dsn: "https://98eef9fe634f46ab9afb51a56092db95@o538481.ingest.sentry.io/5692270",
+    logErrors: true,
+    ignoreErrors: [
+        "TypeError: Cannot read property '_fire' of undefined"
+    ]
+});
+</script>
+-->
+<script type="text/javascript">
+    /**
+     * #### UTM-CHAINING ####
+     *
+     * Pass in existing URLSearchParams and match with URLSearchParams fetched from the given link.
+     * Returns a cleaned up string of get params ready to be concat to an existing url without params.
+     *
+     * @param href
+     * @param params
+     * @returns {string}
+     */
+    var getSyncedUrlParameters = function (href, params) {
+        // Create a copy of params to prevent pile up of get params
+        var tmpParams = new URLSearchParams();
+        params.forEach(function (value, key) {
+            tmpParams.append(key, value);
+        });
+
+        if (href || href !== "") {
+            new URLSearchParams(
+                new URL(href).search
+            ).forEach(function (value, key) {
+                if (!tmpParams.has(key)) {
+                    tmpParams.append(key, value);
+                } else {
+                    tmpParams.delete(key);
+                    tmpParams.append(key, value);
+                }
+            });
+        }
+
+        var keyValueList = [];
+        tmpParams.forEach(function (value, key) {
+            keyValueList.push(key + '=' + value);
+        });
+
+        return keyValueList.join('&');
+    };
+
+    /**
+     * #### UTM-CHAINING ####
+     *
+     * Does take care of session storage init and fetching
+     * for utm params and more.
+     *
+     * @returns {URLSearchParams}
+     */
+    var getStoredTrackingParamKeys = function () {
+        var chainedParams = localStorage.getItem('utm_chaining_params');
+
+        if (!chainedParams || chainedParams === "") {
+            localStorage.setItem('utm_chaining_params', window.location.search.toString());
+            return new URLSearchParams(window.location.search.toString());
+        }
+
+        return new URLSearchParams(chainedParams);
+    };
+
+    /**
+     * #### UTM-CHAINING ####
+     *
+     * Does iterate through every href it can find and replaces everyone
+     * that contains 'site/signup'.
+     *
+     * @param params
+     */
+    var replaceSignupUrlParams = function (params) {
+        $('a').each(function () {
+            $(this).attr('href', function (i, h) {
+                if (typeof h === 'string' && h && h !== "" && !h.includes('#')) {
+                    var syncedUrlParameters = getSyncedUrlParameters(h, params);
+                    var tmp = new URL(h);
+                    var url = tmp.origin + tmp.pathname;
+
+                    return syncedUrlParameters != null && syncedUrlParameters.length > 0 ? url + '?' + syncedUrlParameters : url;
+                }
+                return h;
+            });
+        });
+    };
+
+    $(function () {
+        console.warn('getStoredTrackingParamKeys()', getStoredTrackingParamKeys());
+        replaceSignupUrlParams(
+            getStoredTrackingParamKeys()
+        );
+    });
+</script>
+</body>
+</html>
