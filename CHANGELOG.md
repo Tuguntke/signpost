@@ -1,5 +1,15 @@
 # Wijzigingen
 
+## 1.4.0 – 2026-12-13
+
+### Gewijzigd
+- Rustiger tegels: een lichte tint van de gekozen kleur met donkere tekst (in donkere modus een donkere tint), in plaats van een volle kleur.
+- Tegels maximaal 96 pixels (was 120), logo groter (60% van de tegel), tekst kleiner en dunner.
+- De beschrijving verdwijnt pas onder 80 pixels (was 88).
+
+### Toegevoegd
+- Rechtsklik op een tegel (op een telefoon lang indrukken) opent het bewerkvenster: naam, link, beschrijving en logo wijzigen. Dit werkt ook in zoekresultaten en buiten Bewerken.
+
 ## 1.3.0 – 2026-12-13
 
 ### Opgelost
