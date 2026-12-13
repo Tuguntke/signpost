@@ -1,5 +1,10 @@
 # Wijzigingen
 
+## 1.6.1 – 2026-12-13
+
+### Opgelost
+- Een adres met `#tabblad` opende het eerste tabblad als `links.json` met de tabbladen nog niet geladen was (eerste bezoek na de update).
+
 ## 1.6.0 – 2026-12-13
 
 ### Toegevoegd

@@ -330,7 +330,7 @@ function render(){
 }
 
 /* ---------- opslaan en synchroniseren via links.json ---------- */
-const APP_VERSION='1.6.0';
+const APP_VERSION='1.6.1';
 const LSB='startpagina-base',LSD='startpagina-dirty';
 const REPO=location.hostname.endsWith('.github.io')&&location.pathname.split('/')[1]?location.hostname.split('.')[0]+'/'+location.pathname.split('/')[1]:'Tuguntke/signpost';
 let dirty=lsGet(LSD)==='1',remoteJson; /* undefined = laden, false = niet bereikbaar, tekst = inhoud */
@@ -453,9 +453,10 @@ $('#bCopy').onclick=async()=>{try{await navigator.clipboard.writeText($('#bTxt')
 $('#bLoad').onclick=()=>{try{const p=JSON.parse($('#bTxt').value);if(!valid(p))throw 0;change(()=>{state=clean(p)},'Back-up teruggezet');$('#dBack').close()}catch(e){$('#bErr').textContent='Dit is geen geldige back-up.'}};
 
 /* ---------- navigatie en events ---------- */
-function toHash(){if(isSample)return;hashDone=true;const h=decodeURIComponent(location.hash.slice(1));if(!h)return;const v=view();
- if(v.tabs.some(t=>t.id===h)){setTab(h);render();return}
- const th=v.themes.find(t=>t.id===h);if(th&&th.tab&&th.tab!==activeTab(v)){setTab(th.tab);render()}
+/* hashDone pas als het doel bestaat: bij een eerste bezoek komt links.json (met de tabbladen) later binnen */
+function toHash(){if(isSample)return;const h=decodeURIComponent(location.hash.slice(1));if(!h){hashDone=true;return}const v=view();
+ if(v.tabs.some(t=>t.id===h)){hashDone=true;setTab(h);render();return}
+ const th=v.themes.find(t=>t.id===h);if(th)hashDone=true;if(th&&th.tab&&th.tab!==activeTab(v)){setTab(th.tab);render()}
  const el=document.querySelector(`section[data-theme="${CSS.escape(h)}"]`);if(el)el.scrollIntoView()}
 addEventListener('hashchange',toHash);
 document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>b.closest('dialog').close());
