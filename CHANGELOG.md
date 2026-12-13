@@ -4,6 +4,7 @@
 
 ### Gewijzigd
 - `links.json`: voorbeeldtegels vervangen door 34 eigen AI-links (uit de Symbaloo-webmix "AI", zonder account-ID's), verdeeld over 7 thema's.
+- Nieuwe openbare repo `Tuguntke/signpost` voor GitHub Pages; README en de standaard-repo in de pagina verwijzen daarnaar.
 
 ### Opgelost
 - Bij het eerste bezoek (of als het open thema niet meer bestaat) werkte een thema-adres als `#bouwen-en-code` niet, omdat het thema werd gekozen vóór `links.json` was geladen.

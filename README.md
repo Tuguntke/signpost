@@ -2,8 +2,8 @@
 
 Een persoonlijke startpagina met tegels per thema, vergelijkbaar met Symbaloo, maar zonder reclame, zonder account en zonder trackers. Het is één HTML-bestand en draait op GitHub Pages.
 
-- **Live pagina**: `https://tuguntke.github.io/startpagina/` (werkt pas als GitHub Pages aanstaat, zie hieronder)
-- **Repo (broncode)**: `https://github.com/Tuguntke/startpagina`. Dit is níet de pagina zelf.
+- **Live pagina**: `https://tuguntke.github.io/signpost/` (werkt pas als GitHub Pages aanstaat, zie hieronder)
+- **Repo (broncode)**: `https://github.com/Tuguntke/signpost`. Dit is níet de pagina zelf.
 
 ## Wat het doet
 
@@ -21,20 +21,20 @@ Een persoonlijke startpagina met tegels per thema, vergelijkbaar met Symbaloo, m
 - Heeft een apparaat eigen wijzigingen terwijl `links.json` intussen is veranderd, dan meldt de pagina dat. Je kiest dan zelf: jouw versie op GitHub zetten, of **Gebruik versie van GitHub**.
 - **Back-up** (onder Bewerken) geeft al je tegels als tekst om te kopiëren of terug te zetten. Daarmee neem je ook tegels over uit de eerdere versie op claude.ai.
 
-**Privacy**: de pagina zelf stuurt niets naar een server en laadt geen lettertypen of scripts van andere sites. Wel is `links.json` via GitHub Pages openbaar te lezen voor wie het adres kent, ook als de repo privé is. Zet er dus geen geheime links in (bijvoorbeeld links met een toegangscode).
+**Privacy**: de pagina zelf stuurt niets naar een server en laadt geen lettertypen of scripts van andere sites. Wel zijn de repo en `links.json` openbaar: iedereen kan je tegels lezen. Zet er dus geen geheime links in (bijvoorbeeld links met een toegangscode).
 
 ## GitHub Pages aanzetten (eenmalig)
 
-1. Ga naar `https://github.com/Tuguntke/startpagina` → **Settings** → **Pages**.
+1. Ga naar `https://github.com/Tuguntke/signpost` → **Settings** → **Pages**.
 2. Kies bij *Build and deployment* → *Source*: **Deploy from a branch**, branch **main**, map **/ (root)** en klik op **Save**.
-3. Na een à twee minuten staat de pagina op `https://tuguntke.github.io/startpagina/`.
+3. Na een à twee minuten staat de pagina op `https://tuguntke.github.io/signpost/`.
 
-GitHub Pages werkt bij een gratis GitHub-account alleen voor **openbare** repo's. De repo is privé aangemaakt. Heb je geen betaald abonnement (GitHub Pro), zet de repo dan eerst openbaar: **Settings** → **General** → helemaal onderaan **Change visibility** → **Make public**. Er staan geen geheimen in, alleen de code en `links.json`.
+De repo is openbaar, want GitHub Pages werkt bij een gratis GitHub-account alleen voor openbare repo's.
 
 ## Instellen als startpagina in Chrome
 
-**Instellingen** → **Bij opstarten** → **Specifieke pagina of reeks pagina's openen** → **Een nieuwe pagina toevoegen** → `https://tuguntke.github.io/startpagina/`.
-Een thema direct openen kan met het thema achter een `#`, bijvoorbeeld `…/startpagina/#ai-assistenten`.
+**Instellingen** → **Bij opstarten** → **Specifieke pagina of reeks pagina's openen** → **Een nieuwe pagina toevoegen** → `https://tuguntke.github.io/signpost/`.
+Een thema direct openen kan met het thema achter een `#`, bijvoorbeeld `…/signpost/#ai-assistenten`.
 
 ## Op je telefoon installeren
 
