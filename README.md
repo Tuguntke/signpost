@@ -1,6 +1,6 @@
-# Mijn startpagina
+# Signpost
 
-Een persoonlijke startpagina met tegels in groepen, vergelijkbaar met Symbaloo, maar zonder reclame, zonder account en zonder trackers. Het is één HTML-bestand en draait op GitHub Pages.
+Signpost is een persoonlijke startpagina met tegels in groepen, vergelijkbaar met Symbaloo, maar zonder reclame, zonder account en zonder trackers. Het is één HTML-bestand en draait op GitHub Pages.
 
 - **Live pagina**: `https://tuguntke.github.io/signpost/` (werkt pas als GitHub Pages aanstaat, zie hieronder)
 - **Repo (broncode)**: `https://github.com/Tuguntke/signpost`. Dit is níet de pagina zelf.
@@ -67,3 +67,10 @@ Naar een tabblad of groep springen kan met de naam achter een `#`, bijvoorbeeld 
 ## Techniek
 
 Eén `index.html` met inline CSS en JavaScript, zonder bouwstap of externe bibliotheken. Verder `manifest.json` en `sw.js` (PWA; netwerk eerst, offline de laatst bewaarde versie), `links.json` (de tegels) en iconen. Wijzigingen per versie staan in [CHANGELOG.md](CHANGELOG.md).
+
+## Huisstijl
+
+Signpost volgt de huisstijl *Hockney*: een zandkleurige achtergrond die naar licht badwater verloopt, een diepblauwe kopbalk, witte tegels met een dunne rand, hoeken van 6 px en geen schaduw. Oranje (`#E8613C`) is het enige accent: het actieve tabblad, de focusrand en de knop **Klaar**. Het logo is een eigen ontwerp: een wegwijzer boven golvend water (`icon.svg`, met PNG's in 180, 192 en 512 px).
+
+Lettertypen: Jost (koppen, labels) en Open Sans (tekst). Ze staan zelf in de map `fonts/` (latin, variabel), onder de SIL Open Font License 1.1 (zie `fonts/LICENSE-*.txt`). Er wordt niets van Google Fonts geladen.
+

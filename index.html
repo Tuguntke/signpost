@@ -3,21 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mijn startpagina</title>
-<meta name="description" content="Persoonlijke startpagina met tegels in groepen, zonder reclame.">
-<meta name="theme-color" content="#4fb3e8">
+<title>Signpost</title>
+<meta name="description" content="Signpost: persoonlijke startpagina met tegels in groepen, zonder reclame.">
+<meta name="theme-color" content="#13456B">
+<link rel="preload" href="fonts/open-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/jost.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon-180.png">
 <style>
-:root{color-scheme:light dark;
---sky:light-dark(#4fb3e8,#13304d);--bg:light-dark(#ffffff,#0b1726);--ink:light-dark(#10223a,#e8f1fa);
---soft:light-dark(#5a6b80,#9fb3c8);--line:light-dark(#dbe4ee,#22364f);--card:light-dark(#f3f7fb,#12233a);--page:light-dark(#eef2f7,#0b1726);
---acc:#ff7a1a;--onsky:light-dark(#10223a,#e8f1fa)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+@font-face{font-family:Jost;src:url(fonts/jost.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Open Sans";src:url(fonts/open-sans.woff2) format("woff2");font-weight:300 800;font-display:swap}
+/* Huisstijl Hockney: zand, badwater, zwembadblauw, één oranje accent; vlak, dunne randen, 6px hoeken, geen schaduw */
+:root{color-scheme:light;
+--zand:#F4EFE4;--badwater:#E3F1F4;--vlak:#FFFFFF;--tekst:#1D2B3A;--gedempt:#4E5C6A;--primair:#0F6E9E;--accent:#E8613C;--kop:#13456B;--rand:#D6DEE3;--radius:6px;
+--font-kop:Jost,"Segoe UI",system-ui,sans-serif;--font-tekst:"Open Sans",system-ui,sans-serif;
+--sky:var(--kop);--bg:var(--vlak);--ink:var(--tekst);--soft:var(--gedempt);--line:var(--rand);--card:#F8FAFB;--page:var(--zand);--acc:var(--accent);--onsky:#fff}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
-body{margin:0;background:var(--page);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip;min-height:100vh}
+body{margin:0;background:linear-gradient(180deg,var(--zand) 0,var(--zand) 35%,var(--badwater) 100%) fixed;color:var(--ink);font:16px/1.5 var(--font-tekst);overflow-x:clip;min-height:100vh}
 button,input,select,textarea{font:inherit;color:inherit}
 button{cursor:pointer}
 :focus-visible{outline:3px solid var(--acc);outline-offset:2px}
@@ -86,13 +90,44 @@ dialog textarea{height:160px;padding:10px;font:13px/1.4 ui-monospace,monospace}
 #toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 12px 10px 18px;border-radius:24px;display:none;align-items:center;gap:12px;font-size:14px;box-shadow:0 8px 30px #0005}
 #toast.show{display:flex}
 #toast button{background:var(--acc);color:#10223a;border:0;border-radius:18px;height:36px;padding:0 14px;font-weight:600}
+/* ---------- Huisstijl Hockney: specifieke onderdelen ---------- */
+header{background:var(--kop);color:#fff}
+h1{display:flex;align-items:center;gap:10px;font:600 clamp(22px,3.2vw,28px)/1 var(--font-kop);letter-spacing:.01em}
+h1 .logo{width:1.35em;height:1.35em;flex:none}
+#q{border-radius:var(--radius);background:#fff;color:var(--tekst);border:1px solid transparent}
+.btn{border-radius:var(--radius);border-width:1px;font-family:var(--font-kop);font-weight:500;letter-spacing:.02em}
+.btn.solid{background:var(--primair);border-color:var(--primair);color:#fff}
+.btn.on{background:var(--accent);border-color:var(--accent);color:#fff}
+#tabs{gap:2px;margin-top:12px}
+#tabs button{height:34px;border-radius:0;background:transparent;color:#ffffffb3;font:500 13px/1 var(--font-kop);letter-spacing:.12em;text-transform:uppercase;padding:0 12px;border-bottom:3px solid transparent}
+#tabs button:hover{color:#fff}
+#tabs button[aria-selected=true]{background:transparent;color:#fff;box-shadow:none;border-bottom-color:var(--accent)}
+section h2{font:500 12px/1.2 var(--font-kop);letter-spacing:.14em;color:var(--gedempt)}
+.tile{border-radius:var(--radius);background:var(--vlak);box-shadow:none;border:1px solid var(--rand);color:var(--tekst)}
+.tile:hover{transform:none;box-shadow:none;border-color:var(--primair)}
+.tile b{border-radius:4px;color:color-mix(in srgb,var(--c) 75%,#000);background:color-mix(in srgb,var(--c) 16%,#fff);font-family:var(--font-kop);font-weight:500}
+.tile b.lg{background:transparent}
+.tile span{font-weight:300;font-size:max(10px,calc(var(--ts)*.115))}
+.tile.add{border-radius:var(--radius);background:transparent;border:1px dashed var(--gedempt)}
+.edit .tile{outline:1px dashed var(--gedempt);outline-offset:-4px}
+.tile.over{box-shadow:-4px 0 0 var(--accent)}
+section.drop .grid{outline:2px dashed var(--accent);border-radius:var(--radius)}
+dialog{border-radius:var(--radius);border:1px solid var(--rand);box-shadow:none}
+dialog::backdrop{background:#13456B66}
+dialog h2{font:600 22px/1.1 var(--font-kop);color:var(--kop)}
+label{font:500 12px/1.2 var(--font-kop);letter-spacing:.1em;text-transform:uppercase;color:var(--gedempt)}
+dialog input,dialog select,dialog textarea{border-radius:var(--radius);background:#fff;border-color:var(--rand)}
+.sw button{border-radius:var(--radius)}
+#toast{border-radius:var(--radius);background:var(--kop);color:#fff;box-shadow:none}
+#toast button{border-radius:var(--radius);background:#fff;color:var(--kop)}
+#status.ok i{background:var(--primair)}
 @media(prefers-reduced-motion:reduce){.tile{transition:none}.tile:hover{transform:none}}
 </style>
 </head>
 <body>
 <header><div class="wrap">
   <div class="top">
-    <h1>Mijn startpagina</h1>
+    <h1><svg class="logo" viewBox="0 0 512 512" aria-hidden="true"><rect width="512" height="512" rx="104" fill="#F4EFE4"/><path d="M0 340h512v68q0 104-104 104H104Q0 512 0 408z" fill="#0F6E9E"/><path d="M24 396c24-12 48-12 72 0s64 16 96 0 64-16 96 0 64 16 96 0 48-12 72 0" fill="none" stroke="#E3F1F4" stroke-width="14" stroke-linecap="round"/><rect x="236" y="92" width="40" height="252" fill="#13456B"/><path d="M140 120h232l48 40-48 40H140z" fill="#fff" stroke="#13456B" stroke-width="12" stroke-linejoin="round"/><path d="M372 220H140l-48 40 48 40h232z" fill="#E8613C"/></svg>Signpost</h1>
     <div class="tools">
       <input id="q" type="search" placeholder="Zoek in alle tegels  ( / )" aria-label="Zoek in alle tegels" autocomplete="off">
       <button id="editBtn" class="btn" aria-pressed="false">Bewerken</button>
@@ -330,7 +365,7 @@ function render(){
 }
 
 /* ---------- opslaan en synchroniseren via links.json ---------- */
-const APP_VERSION='1.6.1';
+const APP_VERSION='1.7.0';
 const LSB='startpagina-base',LSD='startpagina-dirty';
 const REPO=location.hostname.endsWith('.github.io')&&location.pathname.split('/')[1]?location.hostname.split('.')[0]+'/'+location.pathname.split('/')[1]:'Tuguntke/signpost';
 let dirty=lsGet(LSD)==='1',remoteJson; /* undefined = laden, false = niet bereikbaar, tekst = inhoud */
