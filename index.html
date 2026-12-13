@@ -43,22 +43,22 @@ section.drop .grid{outline:3px dashed var(--acc);outline-offset:4px;border-radiu
 :root{--ts:96px}
 .grid{display:flex;flex-wrap:wrap;gap:calc(var(--ts)*.11 + 2px)}
 .tile{flex:none}
-.tile{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:calc(var(--ts)*.06);width:var(--ts);height:var(--ts);border-radius:calc(var(--ts)*.18);color:#fff;text-decoration:none;padding:calc(var(--ts)*.08);text-align:center;border:0;transition:transform .12s;overflow:hidden}
-.tile:hover{transform:translateY(-3px)}
-.tile b{display:grid;place-items:center;width:calc(var(--ts)*.46);height:calc(var(--ts)*.46);font:600 calc(var(--ts)*.3)/1 "Segoe UI Variable Display","SF Pro Display",system-ui,sans-serif}
-.tile b.lg{background:#fff;border-radius:calc(var(--ts)*.1);padding:calc(var(--ts)*.05)}
+.tile{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:calc(var(--ts)*.06);width:var(--ts);height:var(--ts);border-radius:calc(var(--ts)*.18);color:var(--ink);background:light-dark(color-mix(in srgb,var(--c) 14%,#fff),color-mix(in srgb,var(--c) 22%,#0b1726));box-shadow:inset 0 0 0 1px light-dark(color-mix(in srgb,var(--c) 22%,#fff),color-mix(in srgb,var(--c) 30%,#0b1726));text-decoration:none;padding:calc(var(--ts)*.08);text-align:center;border:0;transition:transform .12s;overflow:hidden}
+.tile:hover{transform:translateY(-2px);background:light-dark(color-mix(in srgb,var(--c) 22%,#fff),color-mix(in srgb,var(--c) 30%,#0b1726))}
+.tile b{display:grid;place-items:center;flex:none;width:calc(var(--ts)*.6);height:calc(var(--ts)*.6);color:light-dark(color-mix(in srgb,var(--c) 85%,#000),color-mix(in srgb,var(--c) 60%,#fff));font:500 calc(var(--ts)*.34)/1 "Segoe UI Variable Display","SF Pro Display",system-ui,sans-serif}
+.tile b.lg{background:#fff;border-radius:calc(var(--ts)*.12);padding:calc(var(--ts)*.04)}
 .tile b img{width:100%;height:100%;object-fit:contain;display:block}
 .tile b:not(.lg) img,.tile b.lg i{display:none}
 .tile b i{font-style:normal}
-.tile span{font-size:max(9px,calc(var(--ts)*.135));font-weight:500;line-height:1.15;max-width:100%;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.tile{height:calc(var(--ts)*1.3)}
+.tile span{font-size:max(9px,calc(var(--ts)*.12));font-weight:300;line-height:1.15;max-width:100%;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.tile{height:calc(var(--ts)*1.32)}
 .nodesc .tile{height:var(--ts)}
-.tile em{font-style:normal;font-size:max(9px,calc(var(--ts)*.095));line-height:1.2;opacity:.9;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;max-width:100%}
+.tile em{font-style:normal;font-weight:300;font-size:max(8px,calc(var(--ts)*.085));line-height:1.2;color:var(--soft);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;max-width:100%}
 .nodesc .tile em{display:none}
 .tile span:has(+em){-webkit-line-clamp:1}
 .nodesc .tile span:has(+em){-webkit-line-clamp:2}
 .tile small{font-size:max(9px,calc(var(--ts)*.11));opacity:.85;margin-top:-2px}
-.edit .tile{outline:2px dashed #ffffff99;outline-offset:-6px;cursor:grab}
+.edit .tile{outline:2px dashed var(--soft);outline-offset:-5px;cursor:grab}
 .tile.dragging{opacity:.35}
 .tile.over{box-shadow:-6px 0 0 var(--acc)}
 .add{background:var(--card);color:var(--soft);border:2px dashed var(--line)}
@@ -241,19 +241,19 @@ document.addEventListener('error',e=>{const im=e.target;if(im.tagName!=='IMG'||!
  im.remove();if(navigator.onLine){icoMem[icoKey(x)]={none:Date.now()};icoSave()}},true);
 
 /* ---------- tegels zo groot mogelijk, zolang alles op het scherm past ---------- */
-const TS_MIN=48,TS_MAX=120;
+const TS_MIN=48,TS_MAX=96;
 function fit(){const r=document.documentElement;
- const fits=n=>{r.style.setProperty('--ts',n+'px');r.classList.toggle('nodesc',n<88);return r.scrollHeight<=innerHeight+1};
+ const fits=n=>{r.style.setProperty('--ts',n+'px');r.classList.toggle('nodesc',n<80);return r.scrollHeight<=innerHeight+1};
  if(fits(TS_MAX))return;let lo=TS_MIN,hi=TS_MAX;
  while(hi-lo>2){const m=(lo+hi)>>1;if(fits(m))lo=m;else hi=m}
- r.style.setProperty('--ts',lo+'px');r.classList.toggle('nodesc',lo<88)}
+ r.style.setProperty('--ts',lo+'px');r.classList.toggle('nodesc',lo<80)}
 let fitT;addEventListener('resize',()=>{clearTimeout(fitT);fitT=setTimeout(fit,100)});
 
 /* ---------- render ---------- */
 function tileHtml(x,inEdit){const inner=`<b>${icoHtml(x)}<i>${esc(initials(x))}</i></b><span>${esc(x.name)}</span>${x.desc?`<em>${esc(x.desc)}</em>`:''}`;
- return inEdit?`<button class="tile" draggable="true" data-tile="${esc(x.id)}" data-id="${esc(x.id)}" style="background:${x.color}">${inner}</button>`
+ return inEdit?`<button class="tile" draggable="true" data-tile="${esc(x.id)}" data-id="${esc(x.id)}" style="--c:${x.color}">${inner}</button>`
   :`<a class="tile" data-id="${esc(x.id)}" href="${esc(x.url)}" target="_blank" rel="noopener" title="${esc(x.name)}${x.desc?' – '+esc(x.desc):''}
-${esc(x.url)}" style="background:${x.color}">${inner}${x._t?`<small>${esc(x._t)}</small>`:''}</a>`}
+${esc(x.url)}" style="--c:${x.color}">${inner}${x._t?`<small>${esc(x._t)}</small>`:''}</a>`}
 function render(){
  const q=$('#q').value.trim().toLowerCase();
  document.body.classList.toggle('edit',edit);
@@ -274,7 +274,7 @@ function render(){
 }
 
 /* ---------- opslaan en synchroniseren via links.json ---------- */
-const APP_VERSION='1.3.0';
+const APP_VERSION='1.4.0';
 const LSB='startpagina-base',LSD='startpagina-dirty';
 const REPO=location.hostname.endsWith('.github.io')&&location.pathname.split('/')[1]?location.hostname.split('.')[0]+'/'+location.pathname.split('/')[1]:'Tuguntke/signpost';
 let dirty=lsGet(LSD)==='1',remoteJson; /* undefined = laden, false = niet bereikbaar, tekst = inhoud */
@@ -379,6 +379,8 @@ $('#grid').onclick=e=>{if(!edit||$('#q').value.trim())return;const b=e.target.cl
  else if(b.dataset.tile)openTile(b.dataset.tile);
  else if(b.dataset.rename!==undefined)openTheme(false);
  else if(b.dataset.tmove){const i=state.themes.findIndex(t=>t.id===cur),j=i+ +b.dataset.tmove;if(j>=0&&j<state.themes.length)change(()=>{const [t]=state.themes.splice(i,1);state.themes.splice(j,0,t)})}};
+$('#grid').addEventListener('contextmenu',e=>{const t=e.target.closest('.tile[data-id]');if(!t)return;
+ const th=state.themes.find(x=>x.tiles.some(y=>y.id===t.dataset.id));if(!th)return;e.preventDefault();cur=th.id;openTile(t.dataset.id)});
 $('#q').addEventListener('input',render);
 $('#q').addEventListener('keydown',e=>{if(e.key==='Enter'){const a=$('#grid a.tile');if(a)a.click()}else if(e.key==='Escape'){$('#q').value='';render()}});
 addEventListener('keydown',e=>{if(e.key==='/'&&!/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)&&!document.querySelector('dialog[open]')){e.preventDefault();$('#q').focus()}});

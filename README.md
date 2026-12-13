@@ -8,10 +8,11 @@ Een persoonlijke startpagina met tegels in groepen, vergelijkbaar met Symbaloo, 
 ## Wat het doet
 
 1. Alle tegels staan op één pagina, in groepen met een kopje (bijvoorbeeld *AI-assistenten*, *Bouwen & code*). Kleine groepen staan naast elkaar.
-2. De tegels zijn zo groot mogelijk zolang alles op het scherm past. Bij veel tegels worden ze kleiner, tot 48 pixels. Past het dan nog niet, dan scrol je.
-3. Elke tegel toont een logo en een korte beschrijving. Bij kleine tegels (onder 88 pixels) verdwijnt de beschrijving; die staat dan nog in de tooltip en telt mee bij het zoeken. Een klik opent de site in een nieuw tabblad.
-4. Het zoekveld zoekt in alle tegels. Met `/` spring je naar het zoekveld, Enter opent het eerste resultaat.
-5. Onder **Bewerken** voeg je tegels en groepen toe, wijzig je ze of verwijder je ze. Je kiest een kleur, een korte beschrijving, eventueel een eigen logo-adres, sleept tegels in een andere volgorde of naar een andere groep, en kunt een verwijdering ongedaan maken.
+2. De tegels zijn zo groot mogelijk zolang alles op het scherm past, maximaal 96 pixels breed. Bij veel tegels worden ze kleiner, tot 48 pixels. Past het dan nog niet, dan scrol je.
+3. Elke tegel toont een logo en een korte beschrijving. Bij kleine tegels (onder 80 pixels) verdwijnt de beschrijving; die staat dan nog in de tooltip en telt mee bij het zoeken. Een klik opent de site in een nieuw tabblad.
+4. **Rechtsklik** op een tegel (op een telefoon: lang indrukken) opent direct het venster om de naam, de link, de beschrijving of het logo te wijzigen, ook buiten Bewerken.
+5. Het zoekveld zoekt in alle tegels. Met `/` spring je naar het zoekveld, Enter opent het eerste resultaat.
+6. Onder **Bewerken** voeg je tegels en groepen toe, wijzig je ze of verwijder je ze. Je kiest een kleur (de tegel krijgt daar een lichte tint van), een korte beschrijving, eventueel een eigen logo-adres, sleept tegels in een andere volgorde of naar een andere groep, en kunt een verwijdering ongedaan maken.
 
 In `links.json` heten groepen nog `themes`, zodat bestaande bestanden blijven werken.
 
