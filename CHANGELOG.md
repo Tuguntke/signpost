@@ -1,5 +1,13 @@
 # Wijzigingen
 
+## 1.6.2 – 2026-12-13
+
+### Gewijzigd
+- 68 tegels die een lettertegel hadden, tonen nu het echte logo van de site (47 bestanden `icons/f-<site>.webp`, 128 pixels). Eenmalig opgehaald via de logodienst van Google en lokaal opgeslagen; de pagina zelf vraagt niets bij Google op.
+- Brightspace-tegels tonen het D2L-logo, HvA-systemen het HvA-logo, ICTS Topdesk het TOPdesk-logo, CE Toolkit het Gamma-logo, 21st c. skills het logo van Battelle for Kids (waar P21 in opging).
+- Van Dale, Surfspot, Beleidsimpuls, Natuurkunde en Typeset hebben alleen een logo van 32–36 pixels; dat is wat zachter.
+- Lettertegel gebleven (site heeft geen bruikbaar logo): OV-chipkaart, Creatief, Womima, TFC, WisFaq, MemoMax.
+
 ## 1.6.1 – 2026-12-13
 
 ### Opgelost
