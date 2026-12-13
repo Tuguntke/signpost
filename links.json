@@ -9,43 +9,57 @@
      "id": "t1",
      "name": "Claude",
      "url": "https://claude.ai/",
-     "color": "#1f6fb2"
+     "color": "#1f6fb2",
+     "icon": "icons/t1.webp",
+     "desc": "AI-assistent van Anthropic voor schrijven, analyse, code en documenten."
     },
     {
      "id": "t2",
      "name": "Gemini",
      "url": "https://gemini.google.com/",
-     "color": "#0e7490"
+     "color": "#0e7490",
+     "icon": "icons/t2.webp",
+     "desc": "AI-assistent van Google, gekoppeld aan Google-diensten."
     },
     {
      "id": "t3",
      "name": "ChatGPT",
      "url": "https://chatgpt.com/",
-     "color": "#0f8a7e"
+     "color": "#0f8a7e",
+     "icon": "icons/t3.webp",
+     "desc": "AI-assistent van OpenAI."
     },
     {
      "id": "t4",
      "name": "Perplexity",
      "url": "https://www.perplexity.ai/",
-     "color": "#2f8a3a"
+     "color": "#2f8a3a",
+     "icon": "icons/t4.webp",
+     "desc": "AI-zoekmachine die antwoorden geeft met bronvermelding."
     },
     {
      "id": "t5",
      "name": "AI Chat HvA",
      "url": "https://aichat.hva.nl/",
-     "color": "#a16207"
+     "color": "#a16207",
+     "icon": "icons/t5.webp",
+     "desc": "AI-chatomgeving van de HvA voor medewerkers en studenten."
     },
     {
      "id": "t6",
      "name": "Mistral",
      "url": "https://console.mistral.ai/home",
-     "color": "#c2410c"
+     "color": "#c2410c",
+     "icon": "icons/t6.webp",
+     "desc": "Console van Mistral AI: API-sleutels en modellen beheren."
     },
     {
      "id": "t7",
      "name": "Glean",
      "url": "https://www.glean.com/",
-     "color": "#b91c1c"
+     "color": "#b91c1c",
+     "icon": "icons/t7.webp",
+     "desc": "AI-zoek- en assistentplatform voor bedrijfskennis."
     }
    ]
   },
@@ -57,31 +71,41 @@
      "id": "t8",
      "name": "NotebookLM",
      "url": "https://notebooklm.google.com/",
-     "color": "#1f6fb2"
+     "color": "#1f6fb2",
+     "icon": "icons/t8.webp",
+     "desc": "Google-tool die vragen beantwoordt en samenvat op basis van je eigen bronnen."
     },
     {
      "id": "t9",
      "name": "CE AI-Toolkit",
      "url": "https://hva-ai-toolkit-tp29zyg.gamma.site/",
-     "color": "#0e7490"
+     "color": "#0e7490",
+     "icon": "icons/t9.webp",
+     "desc": "AI-toolkit voor Commerciële Economie (HvA), gemaakt in Gamma."
     },
     {
      "id": "t10",
      "name": "AI voor Docenten",
      "url": "https://aivoordocenten.nl/",
-     "color": "#0f8a7e"
+     "color": "#0f8a7e",
+     "icon": "icons/t10.webp",
+     "desc": "Nederlandse site met uitleg en voorbeelden over AI in het onderwijs."
     },
     {
      "id": "t11",
      "name": "AI Report",
      "url": "https://www.aireport.nl/",
-     "color": "#2f8a3a"
+     "color": "#2f8a3a",
+     "icon": "icons/t11.webp",
+     "desc": "Nederlands platform met nieuws en achtergronden over AI."
     },
     {
      "id": "t12",
      "name": "RankmyAI",
      "url": "https://www.rankmyai.com/",
-     "color": "#a16207"
+     "color": "#a16207",
+     "icon": "icons/t12.webp",
+     "desc": "Overzicht en ranglijsten van AI-tools."
     }
    ]
   },
@@ -93,19 +117,25 @@
      "id": "t13",
      "name": "ElevenLabs",
      "url": "https://elevenlabs.io/app/home",
-     "color": "#1f6fb2"
+     "color": "#1f6fb2",
+     "icon": "icons/t13.webp",
+     "desc": "AI-stemmen: tekst-naar-spraak en stemklonen."
     },
     {
      "id": "t14",
      "name": "Good Tape",
      "url": "https://app.goodtape.io/tapes/new",
-     "color": "#0e7490"
+     "color": "#0e7490",
+     "icon": "icons/t14.webp",
+     "desc": "Audio en video automatisch laten transcriberen."
     },
     {
      "id": "t15",
      "name": "AssemblyAI",
      "url": "https://www.assemblyai.com/dashboard/home",
-     "color": "#0f8a7e"
+     "color": "#0f8a7e",
+     "icon": "icons/t15.webp",
+     "desc": "Dashboard van AssemblyAI: spraak-naar-tekst via API."
     }
    ]
   },
@@ -117,43 +147,57 @@
      "id": "t16",
      "name": "Cursor",
      "url": "https://cursor.com/",
-     "color": "#1f6fb2"
+     "color": "#1f6fb2",
+     "icon": "icons/t16.webp",
+     "desc": "Code-editor met ingebouwde AI."
     },
     {
      "id": "t17",
      "name": "Google Antigravity",
      "url": "https://antigravity.google/",
-     "color": "#0e7490"
+     "color": "#0e7490",
+     "icon": "icons/t17.webp",
+     "desc": "Ontwikkelomgeving van Google waarin AI-agents code schrijven."
     },
     {
      "id": "t18",
      "name": "Lovable",
      "url": "https://lovable.dev/",
-     "color": "#0f8a7e"
+     "color": "#0f8a7e",
+     "icon": "icons/t18.webp",
+     "desc": "Webapps bouwen door in gewone taal te beschrijven wat je wilt."
     },
     {
      "id": "t19",
      "name": "Framer",
      "url": "https://framer.com/",
-     "color": "#2f8a3a"
+     "color": "#2f8a3a",
+     "icon": "icons/t19.webp",
+     "desc": "Websites ontwerpen en publiceren zonder code."
     },
     {
      "id": "t20",
      "name": "Glide · Create Apps",
      "url": "https://go.glideapps.com/o/0",
-     "color": "#a16207"
+     "color": "#a16207",
+     "icon": "icons/t20.webp",
+     "desc": "No-code apps maken op basis van spreadsheets of tabellen."
     },
     {
      "id": "t22",
      "name": "GitHub",
      "url": "https://github.com/",
-     "color": "#b91c1c"
+     "color": "#b91c1c",
+     "icon": "icons/t22.webp",
+     "desc": "Code opslaan, versiebeheer en publiceren (o.a. GitHub Pages)."
     },
     {
      "id": "t23",
      "name": "Replicate",
      "url": "https://replicate.com/",
-     "color": "#a21caf"
+     "color": "#a21caf",
+     "icon": "icons/t23.webp",
+     "desc": "AI-modellen draaien via een API."
     }
    ]
   },
@@ -165,19 +209,25 @@
      "id": "t24",
      "name": "Canva",
      "url": "https://www.canva.com/",
-     "color": "#1f6fb2"
+     "color": "#1f6fb2",
+     "icon": "icons/t24.webp",
+     "desc": "Ontwerpen maken: presentaties, posters, social posts."
     },
     {
      "id": "t25",
      "name": "Venngage",
      "url": "https://venngage.com/",
-     "color": "#0e7490"
+     "color": "#0e7490",
+     "icon": "icons/t25.webp",
+     "desc": "Infographics en visuele rapporten maken."
     },
     {
      "id": "t26",
      "name": "Pika",
      "url": "https://pika.art/",
-     "color": "#0f8a7e"
+     "color": "#0f8a7e",
+     "icon": "icons/t26.webp",
+     "desc": "Korte video's genereren met AI."
     }
    ]
   },
@@ -189,31 +239,41 @@
      "id": "t27",
      "name": "n8n",
      "url": "https://n8n.io/",
-     "color": "#1f6fb2"
+     "color": "#1f6fb2",
+     "icon": "icons/t27.webp",
+     "desc": "Workflows en koppelingen tussen apps automatiseren."
     },
     {
      "id": "t28",
      "name": "Cloudflare",
      "url": "https://dash.cloudflare.com/",
-     "color": "#0e7490"
+     "color": "#0e7490",
+     "icon": "icons/t28.webp",
+     "desc": "Cloudflare-dashboard van het eigen account (o.a. Pages-hosting)."
     },
     {
      "id": "t29",
      "name": "Bitwarden",
      "url": "https://vault.bitwarden.eu/",
-     "color": "#0f8a7e"
+     "color": "#0f8a7e",
+     "icon": "icons/t29.webp",
+     "desc": "Wachtwoordkluis (EU-server), webversie."
     },
     {
      "id": "t30",
      "name": "Shortwave",
      "url": "https://www.shortwave.com/",
-     "color": "#2f8a3a"
+     "color": "#2f8a3a",
+     "icon": "icons/t30.webp",
+     "desc": "E-mailclient met AI voor Gmail."
     },
     {
      "id": "t31",
      "name": "Link",
      "url": "https://link.com/nl",
-     "color": "#a16207"
+     "color": "#a16207",
+     "icon": "icons/t31.webp",
+     "desc": "Link (van Stripe): opgeslagen betaalgegevens voor snel online afrekenen."
     }
    ]
   },
@@ -225,25 +285,33 @@
      "id": "t32",
      "name": "Vergader-App (MemoMax)",
      "url": "https://vergader-app.pages.dev/",
-     "color": "#1f6fb2"
+     "color": "#1f6fb2",
+     "icon": "icons/t32.webp",
+     "desc": "Eigen app: opnames per project, verslagen en actielijst."
     },
     {
      "id": "t33",
      "name": "eGym → Garmin",
      "url": "https://tuguntke.github.io/egym2garmin/",
-     "color": "#0e7490"
+     "color": "#0e7490",
+     "icon": "icons/t33.webp",
+     "desc": "Eigen app: eGym-trainingen omzetten naar Garmin Connect."
     },
     {
      "id": "t34",
      "name": "Garmin Connect: Import Data",
      "url": "https://connect.garmin.com/app/import-data",
-     "color": "#0f8a7e"
+     "color": "#0f8a7e",
+     "icon": "icons/t34.webp",
+     "desc": "Activiteitsbestanden importeren in Garmin Connect."
     },
     {
      "id": "t35",
      "name": "Afspraak plannen met Michael Tuguntke",
      "url": "https://script.google.com/macros/s/AKfycbzEN1j3WmosyKCxlzf_hTj8omfIp6TxlTdTN1EdK98KGaZZm1YIU0KBxL7BcZKNXNSV/exec",
-     "color": "#2f8a3a"
+     "color": "#2f8a3a",
+     "icon": "icons/t35.webp",
+     "desc": "Boekingspagina om een afspraak met Michael in te plannen."
     }
    ]
   }

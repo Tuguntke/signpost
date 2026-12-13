@@ -1,5 +1,15 @@
 # Wijzigingen
 
+## 1.3.0 – 2026-12-13
+
+### Opgelost
+- Logo's: de meeste tegels toonden letters, omdat veel sites geen logo op de standaardplek hebben of het ophalen blokkeren. De logo's van alle 34 tegels staan nu als bestanden in `icons/` (uit de Symbaloo-webmix), en de pagina laadt ze zonder verzoeken naar andere sites.
+- Automatisch ophalen (voor nieuwe tegels): bij sites op `*.github.io/<project>` wordt eerst in de projectmap gezocht. Een mislukte poging wordt na een dag opnieuw geprobeerd in plaats van na 7 dagen. Eerder onthouden resultaten worden eenmalig vergeten.
+
+### Toegevoegd
+- Korte beschrijving per tegel (`desc` in `links.json`), zichtbaar op de tegel als die groot genoeg is, anders in de tooltip. Zoeken doorzoekt ook de beschrijving. Alle 34 tegels hebben de beschrijving uit het handover-bestand.
+- `icon` mag ook verwijzen naar een bestand in `icons/`.
+
 ## 1.2.0 – 2026-12-13
 
 ### Gewijzigd

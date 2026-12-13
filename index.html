@@ -51,6 +51,12 @@ section.drop .grid{outline:3px dashed var(--acc);outline-offset:4px;border-radiu
 .tile b:not(.lg) img,.tile b.lg i{display:none}
 .tile b i{font-style:normal}
 .tile span{font-size:max(9px,calc(var(--ts)*.135));font-weight:500;line-height:1.15;max-width:100%;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.tile{height:calc(var(--ts)*1.3)}
+.nodesc .tile{height:var(--ts)}
+.tile em{font-style:normal;font-size:max(9px,calc(var(--ts)*.095));line-height:1.2;opacity:.9;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;max-width:100%}
+.nodesc .tile em{display:none}
+.tile span:has(+em){-webkit-line-clamp:1}
+.nodesc .tile span:has(+em){-webkit-line-clamp:2}
 .tile small{font-size:max(9px,calc(var(--ts)*.11));opacity:.85;margin-top:-2px}
 .edit .tile{outline:2px dashed #ffffff99;outline-offset:-6px;cursor:grab}
 .tile.dragging{opacity:.35}
@@ -106,6 +112,7 @@ dialog textarea{height:160px;padding:10px;font:13px/1.4 ui-monospace,monospace}
     <label for="tName">Naam</label><input id="tName" required maxlength="40">
     <label for="tUrl">Adres</label><input id="tUrl" required inputmode="url" placeholder="bijv. nos.nl">
     <label for="tLbl">Letters op de tegel (leeg = automatisch)</label><input id="tLbl" maxlength="3">
+    <label for="tDesc">Korte beschrijving</label><input id="tDesc" maxlength="120">
     <label for="tIco">Logo-adres (leeg = automatisch van de site)</label><input id="tIco" inputmode="url" placeholder="https://…/logo.png">
     <label>Kleur</label><div id="tCol" class="sw"></div>
     <label for="tTheme">Groep</label><select id="tTheme"></select>
@@ -192,7 +199,8 @@ const lsGet=k=>{try{return localStorage.getItem(k)}catch(e){return null}};
 const lsSet=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
 
 function valid(s){return s&&Array.isArray(s.themes)&&s.themes.length&&s.themes.every(t=>t&&typeof t.id==='string'&&typeof t.name==='string'&&Array.isArray(t.tiles))}
-function clean(s){return{v:1,themes:s.themes.map(t=>({id:String(t.id),name:String(t.name).slice(0,30),tiles:t.tiles.filter(x=>x&&/^https:\/\//.test(x.url)).map(x=>({id:String(x.id||uid()),name:String(x.name||'').slice(0,40),url:String(x.url),color:COLORS.includes(x.color)?x.color:COLORS[0],...(x.label?{label:String(x.label).slice(0,3)}:{}),...(x.icon&&/^https:\/\//.test(x.icon)?{icon:String(x.icon)}:{})}))}))}}
+function clean(s){return{v:1,themes:s.themes.map(t=>({id:String(t.id),name:String(t.name).slice(0,30),tiles:t.tiles.filter(x=>x&&/^https:\/\//.test(x.url)).map(x=>({id:String(x.id||uid()),name:String(x.name||'').slice(0,40),url:String(x.url),color:COLORS.includes(x.color)?x.color:COLORS[0],...(x.label?{label:String(x.label).slice(0,3)}:{}),...(okIcon(x.icon)?{icon:String(x.icon)}:{}),...(x.desc?{desc:String(x.desc).slice(0,120)}:{})}))}))}}
+function okIcon(v){return typeof v==='string'&&(/^https:\/\//.test(v)||/^icons\/[\w.-]+$/.test(v))}
 
 let hashDone=false,state,isSample=false,edit=false,cur,undoState=null,toastT;
 const cached=lsGet(LS);
@@ -208,11 +216,14 @@ function theme(){return state.themes.find(t=>t.id===cur)||state.themes[0]}
 /* ---------- logo's: rechtstreeks van de site zelf, geen externe dienst ---------- */
 /* Volgorde: eigen logo-adres, /apple-touch-icon.png, /favicon.ico, anders letters.
    Per site wordt onthouden wat werkte (of dat niets werkte, 7 dagen), zodat er geen onnodige verzoeken zijn. */
-const ICO_TRY=['/apple-touch-icon.png','/favicon.ico'],ICO_RETRY=7*864e5;
+const ICO_TRY=['/apple-touch-icon.png','/favicon.ico'],ICO_RETRY=864e5;
 let icoMem={};try{icoMem=JSON.parse(lsGet(LSI))||{}}catch(e){}
+if(icoMem.v!==2)icoMem={v:2}; /* oudere, mogelijk foute onthouden resultaten vergeten */
 function origin(u){try{return new URL(u).origin}catch(e){return''}}
-function icoSrcs(x){const o=origin(x.url);return[...(x.icon?[x.icon]:[]),...(o?ICO_TRY.map(p=>o+p):[])]}
-function icoStart(x){const srcs=icoSrcs(x),m=icoMem[origin(x.url)];
+function icoSrcs(x){const o=origin(x.url);let dir='';try{const u=new URL(x.url);const seg=u.pathname.split('/')[1];if(seg&&/\.github\.io$/.test(u.hostname))dir='/'+seg}catch(e){}
+ return[...(x.icon?[x.icon]:[]),...(o?[...(dir?ICO_TRY.map(p=>o+dir+p):[]),...ICO_TRY.map(p=>o+p)]:[])]}
+function icoKey(x){const s=icoSrcs(x);return s[x.icon?1:0]?s[x.icon?1:0].replace(/\/[^/]*$/,''):''}
+function icoStart(x){const srcs=icoSrcs(x),m=icoMem[icoKey(x)];
  if(x.icon)return 0;
  if(m&&typeof m.i==='number'&&srcs[m.i])return m.i;
  if(m&&m.none&&Date.now()-m.none<ICO_RETRY)return -1;
@@ -223,31 +234,32 @@ function tileById(id){for(const t of state.themes){const x=t.tiles.find(y=>y.id=
 document.addEventListener('load',e=>{const im=e.target;if(im.tagName!=='IMG'||!im.closest('.tile'))return;
  if(im.naturalWidth<16){im.dispatchEvent(new Event('error'));return}
  im.parentNode.classList.add('lg');const x=tileById(im.closest('.tile').dataset.id);
- if(x&&!x.icon){icoMem[origin(x.url)]={i:+im.dataset.i};icoSave()}},true);
+ if(x&&!x.icon){icoMem[icoKey(x)]={i:+im.dataset.i};icoSave()}},true);
 document.addEventListener('error',e=>{const im=e.target;if(im.tagName!=='IMG'||!im.closest('.tile'))return;
  const x=tileById(im.closest('.tile').dataset.id);if(!x)return;const srcs=icoSrcs(x),i=+im.dataset.i+1;
  if(i<srcs.length){im.dataset.i=i;im.src=srcs[i];return}
- im.remove();if(!x.icon&&navigator.onLine){icoMem[origin(x.url)]={none:Date.now()};icoSave()}},true);
+ im.remove();if(navigator.onLine){icoMem[icoKey(x)]={none:Date.now()};icoSave()}},true);
 
 /* ---------- tegels zo groot mogelijk, zolang alles op het scherm past ---------- */
 const TS_MIN=48,TS_MAX=120;
 function fit(){const r=document.documentElement;
- const fits=n=>{r.style.setProperty('--ts',n+'px');return r.scrollHeight<=innerHeight+1};
+ const fits=n=>{r.style.setProperty('--ts',n+'px');r.classList.toggle('nodesc',n<88);return r.scrollHeight<=innerHeight+1};
  if(fits(TS_MAX))return;let lo=TS_MIN,hi=TS_MAX;
  while(hi-lo>2){const m=(lo+hi)>>1;if(fits(m))lo=m;else hi=m}
- r.style.setProperty('--ts',lo+'px')}
+ r.style.setProperty('--ts',lo+'px');r.classList.toggle('nodesc',lo<88)}
 let fitT;addEventListener('resize',()=>{clearTimeout(fitT);fitT=setTimeout(fit,100)});
 
 /* ---------- render ---------- */
-function tileHtml(x,inEdit){const inner=`<b>${icoHtml(x)}<i>${esc(initials(x))}</i></b><span>${esc(x.name)}</span>`;
+function tileHtml(x,inEdit){const inner=`<b>${icoHtml(x)}<i>${esc(initials(x))}</i></b><span>${esc(x.name)}</span>${x.desc?`<em>${esc(x.desc)}</em>`:''}`;
  return inEdit?`<button class="tile" draggable="true" data-tile="${esc(x.id)}" data-id="${esc(x.id)}" style="background:${x.color}">${inner}</button>`
-  :`<a class="tile" data-id="${esc(x.id)}" href="${esc(x.url)}" target="_blank" rel="noopener" title="${esc(x.name)} – ${esc(x.url)}" style="background:${x.color}">${inner}${x._t?`<small>${esc(x._t)}</small>`:''}</a>`}
+  :`<a class="tile" data-id="${esc(x.id)}" href="${esc(x.url)}" target="_blank" rel="noopener" title="${esc(x.name)}${x.desc?' – '+esc(x.desc):''}
+${esc(x.url)}" style="background:${x.color}">${inner}${x._t?`<small>${esc(x._t)}</small>`:''}</a>`}
 function render(){
  const q=$('#q').value.trim().toLowerCase();
  document.body.classList.toggle('edit',edit);
  const bar=$('#bar');
  if(q){
-  const tiles=state.themes.flatMap(t=>t.tiles.filter(x=>(x.name+' '+x.url).toLowerCase().includes(q)).map(x=>({...x,_t:t.name})));
+  const tiles=state.themes.flatMap(t=>t.tiles.filter(x=>(x.name+' '+x.url+' '+(x.desc||'')).toLowerCase().includes(q)).map(x=>({...x,_t:t.name})));
   bar.hidden=false;bar.innerHTML=`${tiles.length} ${tiles.length===1?'resultaat':'resultaten'} voor “${esc(q)}” · Enter opent de eerste`;
   $('#grid').innerHTML=`<div class="grid">${tiles.map(x=>tileHtml(x,false)).join('')}</div>`+(tiles.length?'':'<p class="empty">Niets gevonden.</p>');
  }else{
@@ -262,7 +274,7 @@ function render(){
 }
 
 /* ---------- opslaan en synchroniseren via links.json ---------- */
-const APP_VERSION='1.2.0';
+const APP_VERSION='1.3.0';
 const LSB='startpagina-base',LSD='startpagina-dirty';
 const REPO=location.hostname.endsWith('.github.io')&&location.pathname.split('/')[1]?location.hostname.split('.')[0]+'/'+location.pathname.split('/')[1]:'Tuguntke/signpost';
 let dirty=lsGet(LSD)==='1',remoteJson; /* undefined = laden, false = niet bereikbaar, tekst = inhoud */
@@ -308,7 +320,7 @@ let editId=null,editColor=COLORS[0];
 function openTile(id){
  editId=id;const t=theme();const x=id?t.tiles.find(y=>y.id===id):null;
  $('#dTileT').textContent=x?'Tegel wijzigen':'Nieuwe tegel';
- $('#tName').value=x?x.name:'';nameAuto=!x;$('#tUrl').value=x?x.url:'';$('#tLbl').value=x&&x.label?x.label:'';$('#tIco').value=x&&x.icon?x.icon:'';
+ $('#tName').value=x?x.name:'';nameAuto=!x;$('#tUrl').value=x?x.url:'';$('#tLbl').value=x&&x.label?x.label:'';$('#tIco').value=x&&x.icon?x.icon:'';$('#tDesc').value=x&&x.desc?x.desc:'';
  editColor=x?x.color:COLORS[t.tiles.length%COLORS.length];drawSw();
  $('#tTheme').innerHTML=state.themes.map(th=>`<option value="${esc(th.id)}"${th.id===t.id?' selected':''}>${esc(th.name)}</option>`).join('');
  $('#tDel').hidden=$('#tUp').hidden=$('#tDown').hidden=!x;
@@ -325,14 +337,14 @@ $('#fTile').onsubmit=e=>{
  if(!url){$('#tErr').textContent='Dit adres klopt niet. Gebruik een webadres zoals nos.nl of https://nos.nl.';return}
  if(!name){$('#tErr').textContent='Geef de tegel een naam.';return}
  const lbl=$('#tLbl').value.trim();const to=$('#tTheme').value;
- const icoIn=$('#tIco').value.trim(),ico=icoIn?normUrl(icoIn):'';
+ const icoIn=$('#tIco').value.trim(),ico=icoIn?(okIcon(icoIn)&&!/^https/.test(icoIn)?icoIn:normUrl(icoIn)):'';const desc=$('#tDesc').value.trim().slice(0,120);
  if(icoIn&&!ico){$('#tErr').textContent='Het logo-adres klopt niet. Gebruik een https-adres van een afbeelding.';return}
  change(()=>{
   const src=theme();let x=editId?src.tiles.find(y=>y.id===editId):null;
   const data={name,url,color:editColor};
-  if(x){Object.assign(x,data);if(lbl)x.label=lbl;else delete x.label;if(ico)x.icon=ico;else delete x.icon;
+  if(x){Object.assign(x,data);if(lbl)x.label=lbl;else delete x.label;if(ico)x.icon=ico;else delete x.icon;if(desc)x.desc=desc;else delete x.desc;
    if(to!==src.id){src.tiles=src.tiles.filter(y=>y!==x);state.themes.find(t=>t.id===to).tiles.push(x)}}
-  else{x={id:uid(),...data};if(lbl)x.label=lbl;if(ico)x.icon=ico;state.themes.find(t=>t.id===to).tiles.push(x)}
+  else{x={id:uid(),...data};if(lbl)x.label=lbl;if(ico)x.icon=ico;if(desc)x.desc=desc;state.themes.find(t=>t.id===to).tiles.push(x)}
  });
  $('#dTile').close();
 };
