@@ -1,0 +1,107 @@
+{
+ "v": 1,
+ "themes": [
+  {
+   "id": "dagelijks",
+   "name": "Dagelijks",
+   "tiles": [
+    {
+     "id": "a1",
+     "name": "NOS",
+     "url": "https://nos.nl",
+     "color": "#b91c1c"
+    },
+    {
+     "id": "a2",
+     "name": "Buienradar",
+     "url": "https://www.buienradar.nl",
+     "color": "#1f6fb2"
+    },
+    {
+     "id": "a3",
+     "name": "Gmail",
+     "url": "https://mail.google.com",
+     "color": "#c2410c"
+    },
+    {
+     "id": "a4",
+     "name": "Google Agenda",
+     "url": "https://calendar.google.com",
+     "color": "#0e7490"
+    },
+    {
+     "id": "a5",
+     "name": "Google Drive",
+     "url": "https://drive.google.com",
+     "color": "#2f8a3a"
+    },
+    {
+     "id": "a6",
+     "name": "YouTube",
+     "url": "https://www.youtube.com",
+     "color": "#b91c1c"
+    }
+   ]
+  },
+  {
+   "id": "werk",
+   "name": "Werk",
+   "tiles": [
+    {
+     "id": "b1",
+     "name": "Claude",
+     "url": "https://claude.ai",
+     "color": "#c2410c"
+    },
+    {
+     "id": "b2",
+     "name": "GitHub",
+     "url": "https://github.com",
+     "color": "#374151"
+    },
+    {
+     "id": "b3",
+     "name": "Google Docs",
+     "url": "https://docs.google.com",
+     "color": "#1f6fb2"
+    },
+    {
+     "id": "b4",
+     "name": "LinkedIn",
+     "url": "https://www.linkedin.com",
+     "color": "#0e7490"
+    }
+   ]
+  },
+  {
+   "id": "vrije-tijd",
+   "name": "Vrije tijd",
+   "tiles": [
+    {
+     "id": "c1",
+     "name": "Strava",
+     "url": "https://www.strava.com",
+     "color": "#c2410c"
+    },
+    {
+     "id": "c2",
+     "name": "Spotify",
+     "url": "https://open.spotify.com",
+     "color": "#2f8a3a"
+    },
+    {
+     "id": "c3",
+     "name": "NS",
+     "url": "https://www.ns.nl",
+     "color": "#a16207"
+    },
+    {
+     "id": "c4",
+     "name": "Funda",
+     "url": "https://www.funda.nl",
+     "color": "#6d28d9"
+    }
+   ]
+  }
+ ]
+}

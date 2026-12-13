@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mijn startpagina</title>
+<meta name="description" content="Persoonlijke startpagina met tegels per thema, zonder reclame.">
+<meta name="theme-color" content="#4fb3e8">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<style>
+:root{color-scheme:light dark;
+--sky:light-dark(#4fb3e8,#13304d);--bg:light-dark(#ffffff,#0b1726);--ink:light-dark(#10223a,#e8f1fa);
+--soft:light-dark(#5a6b80,#9fb3c8);--line:light-dark(#dbe4ee,#22364f);--card:light-dark(#f3f7fb,#12233a);
+--acc:#ff7a1a;--onsky:light-dark(#10223a,#e8f1fa)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip;min-height:100vh}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+header{background:var(--sky);color:var(--onsky);padding:20px 16px 0}
+.wrap{max-width:1240px;margin:0 auto}
+.top{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+h1{font:600 clamp(28px,5vw,40px)/1.05 "Segoe UI Variable Display","SF Pro Display",system-ui,sans-serif;margin:0}
+.tools{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+#q{width:min(320px,70vw);height:44px;border-radius:22px;border:0;padding:0 18px;background:light-dark(#ffffffd9,#0b1726cc);font-size:16px}
+.btn{height:44px;padding:0 16px;border-radius:22px;border:2px solid currentColor;background:transparent;font-weight:600}
+.btn.on{background:var(--acc);border-color:var(--acc);color:#10223a}
+.btn.solid{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.btn.warn{border-color:#c0392b;color:#c0392b}
+nav{display:flex;gap:4px;overflow-x:auto;margin-top:18px;scrollbar-width:none}
+nav button{flex:none;height:46px;padding:0 18px;border:0;border-radius:12px 12px 0 0;background:transparent;font-weight:600;color:var(--onsky);opacity:.8}
+nav button[aria-selected=true]{background:var(--bg);color:var(--ink);opacity:1}
+nav button.drop{outline:3px dashed var(--acc);outline-offset:-3px}
+main{padding:24px 16px 48px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:18px;color:var(--soft);font-size:14px}
+.bar .btn{height:40px;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:12px}
+.tile{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;aspect-ratio:1;border-radius:18px;color:#fff;text-decoration:none;padding:10px;text-align:center;border:0;transition:transform .12s}
+.tile:hover{transform:translateY(-3px)}
+.tile b{font:600 clamp(26px,6vw,34px)/1 "Segoe UI Variable Display","SF Pro Display",system-ui,sans-serif}
+.tile span{font-size:14px;font-weight:500;line-height:1.2;overflow-wrap:anywhere}
+.tile small{font-size:12px;opacity:.85;margin-top:-4px}
+.edit .tile{outline:2px dashed #ffffff99;outline-offset:-6px;cursor:grab}
+.tile.dragging{opacity:.35}
+.tile.over{box-shadow:-6px 0 0 var(--acc)}
+.add{background:var(--card);color:var(--soft);border:2px dashed var(--line)}
+.add b{font-size:40px}
+.empty{color:var(--soft);padding:24px 0}
+#status{font-size:13px;color:var(--soft);margin-top:28px}
+#status i{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--soft);margin-right:6px}
+#status.ok i{background:#2f9e44}#status.warn i{background:var(--acc)}
+#sBtns{display:inline-flex;flex-wrap:wrap;gap:8px;margin-left:10px;vertical-align:middle}#sBtns .btn{height:36px;font-size:13px;padding:0 12px}
+#ver{font-size:12px;color:var(--soft);margin:6px 0 0}
+dialog ol{padding-left:20px;margin:0}dialog li{margin:0 0 12px}dialog a{color:inherit;font-weight:600}
+dialog{border:0;border-radius:18px;padding:22px;width:min(440px,calc(100vw - 24px));background:var(--bg);color:var(--ink);box-shadow:0 20px 60px #0006}
+dialog::backdrop{background:#0b172699}
+dialog h2{font:600 24px/1.1 "Segoe UI Variable Display","SF Pro Display",system-ui,sans-serif;margin:0 0 14px}
+label{display:block;font-size:14px;font-weight:600;margin:12px 0 4px}
+dialog input,dialog select,dialog textarea{width:100%;height:44px;border:1px solid var(--line);border-radius:10px;padding:0 12px;background:var(--card);font-size:16px}
+dialog textarea{height:160px;padding:10px;font:13px/1.4 ui-monospace,monospace}
+.sw{display:flex;flex-wrap:wrap;gap:8px}
+.sw button{width:36px;height:36px;border-radius:50%;border:3px solid transparent}
+.sw button[aria-pressed=true]{border-color:var(--ink)}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;justify-content:flex-end}
+.row .grow{margin-right:auto}
+.err{color:#c0392b;font-size:14px;min-height:1.2em;margin:6px 0 0}
+.hint{font-size:13px;color:var(--soft);margin:6px 0 0}
+#toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 12px 10px 18px;border-radius:24px;display:none;align-items:center;gap:12px;font-size:14px;box-shadow:0 8px 30px #0005}
+#toast.show{display:flex}
+#toast button{background:var(--acc);color:#10223a;border:0;border-radius:18px;height:36px;padding:0 14px;font-weight:600}
+@media(prefers-reduced-motion:reduce){.tile{transition:none}.tile:hover{transform:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="top">
+    <h1>Mijn startpagina</h1>
+    <div class="tools">
+      <input id="q" type="search" placeholder="Zoek in alle tegels  ( / )" aria-label="Zoek in alle tegels" autocomplete="off">
+      <button id="editBtn" class="btn" aria-pressed="false">Bewerken</button>
+    </div>
+  </div>
+  <nav id="tabs" role="tablist" aria-label="Thema's"></nav>
+</div></header>
+<main><div class="wrap">
+  <div id="bar" class="bar" hidden></div>
+  <div id="grid" class="grid"></div>
+  <p id="status"><i></i><span>Laden…</span><span id="sBtns"></span></p>
+  <p id="ver"></p>
+</div></main>
+
+<dialog id="dTile">
+  <form id="fTile">
+    <h2 id="dTileT">Tegel</h2>
+    <label for="tName">Naam</label><input id="tName" required maxlength="40">
+    <label for="tUrl">Adres</label><input id="tUrl" required inputmode="url" placeholder="bijv. nos.nl">
+    <label for="tLbl">Letters op de tegel (leeg = automatisch)</label><input id="tLbl" maxlength="3">
+    <label>Kleur</label><div id="tCol" class="sw"></div>
+    <label for="tTheme">Thema</label><select id="tTheme"></select>
+    <p id="tErr" class="err"></p>
+    <div class="row">
+      <button type="button" id="tDel" class="btn warn grow">Verwijderen</button>
+      <button type="button" id="tUp" class="btn" title="Naar voren">◀</button>
+      <button type="button" id="tDown" class="btn" title="Naar achteren">▶</button>
+    </div>
+    <div class="row">
+      <button type="button" class="btn" data-close>Annuleren</button>
+      <button type="submit" class="btn solid">Opslaan</button>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="dTheme">
+  <form id="fTheme">
+    <h2 id="dThemeT">Thema</h2>
+    <label for="thName">Naam</label><input id="thName" required maxlength="30">
+    <p id="thErr" class="err"></p>
+    <div class="row">
+      <button type="button" id="thDel" class="btn warn grow">Verwijderen</button>
+      <button type="button" class="btn" data-close>Annuleren</button>
+      <button type="submit" class="btn solid">Opslaan</button>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="dBack">
+  <h2>Back-up</h2>
+  <p class="hint">Kopieer de tekst hieronder en bewaar die ergens. Wil je een back-up terugzetten, plak hem dan hier en kies Terugzetten.</p>
+  <label for="bTxt">Gegevens (JSON)</label><textarea id="bTxt" spellcheck="false"></textarea>
+  <p id="bErr" class="err"></p>
+  <div class="row">
+    <button type="button" id="bCopy" class="btn grow">Kopiëren</button>
+    <button type="button" class="btn" data-close>Sluiten</button>
+    <button type="button" id="bLoad" class="btn solid">Terugzetten</button>
+  </div>
+</dialog>
+
+<dialog id="dPub">
+  <h2>Op al je apparaten zetten</h2>
+  <ol>
+    <li>Kopieer je tegels: <button type="button" id="pCopy" class="btn">Kopiëren</button><p id="pErr" class="hint"></p></li>
+    <li>Open <a id="pLink" href="#" target="_blank" rel="noopener">links.json op GitHub</a> (je moet daar ingelogd zijn). Selecteer alle tekst en plak de gekopieerde tekst eroverheen.</li>
+    <li>Kies <b>Commit changes</b>. Na een paar minuten tonen al je apparaten de nieuwe tegels.</li>
+  </ol>
+  <textarea id="pTxt" hidden spellcheck="false" aria-label="Tegels als tekst"></textarea>
+  <p class="hint">Let op: links.json staat op een openbaar adres. Iedereen die het adres kent, kan je links zien.</p>
+  <div class="row"><button type="button" class="btn solid" data-close>Sluiten</button></div>
+</dialog>
+
+<div id="toast" role="status"><span></span><button id="undo">Ongedaan maken</button></div>
+
+<script>
+{
+const COLORS=['#1f6fb2','#0e7490','#0f8a7e','#2f8a3a','#a16207','#c2410c','#b91c1c','#a21caf','#6d28d9','#374151'];
+const SAMPLE={v:1,themes:[
+ {id:'dagelijks',name:'Dagelijks',tiles:[
+  {id:'a1',name:'NOS',url:'https://nos.nl',color:'#b91c1c'},
+  {id:'a2',name:'Buienradar',url:'https://www.buienradar.nl',color:'#1f6fb2'},
+  {id:'a3',name:'Gmail',url:'https://mail.google.com',color:'#c2410c'},
+  {id:'a4',name:'Google Agenda',url:'https://calendar.google.com',color:'#0e7490'},
+  {id:'a5',name:'Google Drive',url:'https://drive.google.com',color:'#2f8a3a'},
+  {id:'a6',name:'YouTube',url:'https://www.youtube.com',color:'#b91c1c'}]},
+ {id:'werk',name:'Werk',tiles:[
+  {id:'b1',name:'Claude',url:'https://claude.ai',color:'#c2410c'},
+  {id:'b2',name:'GitHub',url:'https://github.com',color:'#374151'},
+  {id:'b3',name:'Google Docs',url:'https://docs.google.com',color:'#1f6fb2'},
+  {id:'b4',name:'LinkedIn',url:'https://www.linkedin.com',color:'#0e7490'}]},
+ {id:'vrije-tijd',name:'Vrije tijd',tiles:[
+  {id:'c1',name:'Strava',url:'https://www.strava.com',color:'#c2410c'},
+  {id:'c2',name:'Spotify',url:'https://open.spotify.com',color:'#2f8a3a'},
+  {id:'c3',name:'NS',url:'https://www.ns.nl',color:'#a16207'},
+  {id:'c4',name:'Funda',url:'https://www.funda.nl',color:'#6d28d9'}]}]};
+const LS='startpagina-state',LST='startpagina-tab';
+const RESERVED=['settings','sidebar','customize','upgrade','downloads'];
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const clone=o=>JSON.parse(JSON.stringify(o));
+const uid=()=>Math.random().toString(36).slice(2,9);
+const lsGet=k=>{try{return localStorage.getItem(k)}catch(e){return null}};
+const lsSet=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
+
+function valid(s){return s&&Array.isArray(s.themes)&&s.themes.length&&s.themes.every(t=>t&&typeof t.id==='string'&&typeof t.name==='string'&&Array.isArray(t.tiles))}
+function clean(s){return{v:1,themes:s.themes.map(t=>({id:String(t.id),name:String(t.name).slice(0,30),tiles:t.tiles.filter(x=>x&&/^https:\/\//.test(x.url)).map(x=>({id:String(x.id||uid()),name:String(x.name||'').slice(0,40),url:String(x.url),color:COLORS.includes(x.color)?x.color:COLORS[0],...(x.label?{label:String(x.label).slice(0,3)}:{})}))}))}}
+
+let state,isSample=false,edit=false,cur,undoState=null,toastT;
+const cached=lsGet(LS);
+try{const p=JSON.parse(cached);if(valid(p))state=clean(p)}catch(e){}
+if(!state){state=clone(SAMPLE);isSample=true}
+
+function slug(name){let b=name.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')||'thema';
+ if(RESERVED.includes(b)||b.startsWith('comment-'))b+='-1';let id=b,i=2;while(state.themes.some(t=>t.id===id))id=b+'-'+i++;return id}
+function initials(t){if(t.label)return t.label;const w=t.name.trim().split(/\s+/).filter(Boolean);if(!w.length)return'?';return(w.length>1?w[0][0]+w[1][0]:w[0][0]).toUpperCase()}
+function host(u){try{return new URL(u).hostname.replace(/^www\./,'')}catch(e){return''}}
+function theme(){return state.themes.find(t=>t.id===cur)||state.themes[0]}
+function pickInitial(){const h=decodeURIComponent(location.hash.slice(1));cur=state.themes.some(t=>t.id===h)?h:(state.themes.some(t=>t.id===lsGet(LST))?lsGet(LST):state.themes[0].id)}
+
+/* ---------- render ---------- */
+function render(){
+ if(!state.themes.some(t=>t.id===cur))cur=state.themes[0].id;
+ const q=$('#q').value.trim().toLowerCase();
+ $('#tabs').innerHTML=state.themes.map(t=>`<button role="tab" data-tab="${esc(t.id)}" aria-selected="${!q&&t.id===cur}">${esc(t.name)}</button>`).join('')+(edit?'<button data-newtheme>+ Thema</button>':'');
+ document.body.classList.toggle('edit',edit);
+ const bar=$('#bar');
+ let tiles;
+ if(q){
+  tiles=state.themes.flatMap(t=>t.tiles.filter(x=>(x.name+' '+x.url).toLowerCase().includes(q)).map(x=>({...x,_t:t.name})));
+  bar.hidden=false;bar.innerHTML=`${tiles.length} ${tiles.length===1?'resultaat':'resultaten'} voor “${esc(q)}” · Enter opent de eerste`;
+ }else{
+  const t=theme();tiles=t.tiles;
+  bar.hidden=!edit&&!isSample;
+  bar.innerHTML=edit?`<button class="btn" data-rename>Thema “${esc(t.name)}” wijzigen</button><button class="btn" data-tmove="-1" title="Thema naar links">◀</button><button class="btn" data-tmove="1" title="Thema naar rechts">▶</button><button class="btn" data-backup>Back-up</button><span>Sleep tegels om de volgorde te wijzigen, of sleep ze naar een ander thema.</span>`
+   :'Dit zijn voorbeeldtegels. Kies Bewerken om je eigen links toe te voegen.';
+ }
+ const html=tiles.map(x=>edit&&!q
+  ?`<button class="tile" draggable="true" data-tile="${esc(x.id)}" style="background:${x.color}"><b>${esc(initials(x))}</b><span>${esc(x.name)}</span></button>`
+  :`<a class="tile" href="${esc(x.url)}" target="_blank" rel="noopener" title="${esc(x.url)}" style="background:${x.color}"><b>${esc(initials(x))}</b><span>${esc(x.name)}</span>${x._t?`<small>${esc(x._t)}</small>`:''}</a>`).join('');
+ $('#grid').innerHTML=html+(edit&&!q?'<button class="tile add" data-newtile><b>+</b><span>Tegel toevoegen</span></button>':'')+(!tiles.length&&!edit?`<p class="empty">${q?'Niets gevonden.':'Nog geen tegels in dit thema. Kies Bewerken om er een toe te voegen.'}</p>`:'');
+}
+
+/* ---------- opslaan en synchroniseren via links.json ---------- */
+const APP_VERSION='1.0.0';
+const LSB='startpagina-base',LSD='startpagina-dirty';
+const REPO=location.hostname.endsWith('.github.io')&&location.pathname.split('/')[1]?location.hostname.split('.')[0]+'/'+location.pathname.split('/')[1]:'Tuguntke/startpagina';
+let dirty=lsGet(LSD)==='1',remoteJson; /* undefined = laden, false = niet bereikbaar, tekst = inhoud */
+function fnv(s){let h=2166136261;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)}return(h>>>0).toString(36)}
+function status(cls,txt,btns){const s=$('#status');s.className=cls;s.querySelector('span').textContent=txt;$('#sBtns').innerHTML=btns||''}
+const B_PUB='<button class="btn" data-pub>Op al je apparaten zetten</button>',B_GH='<button class="btn" data-adopt>Gebruik versie van GitHub</button>';
+function showStatus(){
+ if(remoteJson===undefined)return status('','Laden…');
+ if(remoteJson===false)return status('warn',dirty?'links.json is niet bereikbaar. Je wijzigingen staan alleen op dit apparaat.':'links.json is niet bereikbaar. Je ziet de laatst bewaarde versie.',dirty?B_PUB:'');
+ if(!dirty)return status('ok','Gelijk aan links.json op GitHub');
+ if(lsGet(LSB)!==fnv(remoteJson))return status('warn','Op GitHub staat een nieuwere links.json dan waar jouw wijzigingen op gebaseerd zijn.',B_PUB+B_GH);
+ status('warn','Je wijzigingen staan alleen op dit apparaat.',B_PUB+B_GH);
+}
+function commit(prev){
+ if(prev){undoState=prev}
+ isSample=false;const s=JSON.stringify(state);lsSet(LS,s);
+ dirty=typeof remoteJson==='string'?s!==remoteJson:true;lsSet(LSD,dirty?'1':'');
+ render();showStatus();
+}
+function adopt(){state=JSON.parse(remoteJson);isSample=false;dirty=false;lsSet(LS,remoteJson);lsSet(LSB,fnv(remoteJson));lsSet(LSD,'');if(!document.querySelector('dialog[open]'))render();showStatus()}
+async function loadRemote(){
+ try{
+  const r=await fetch('links.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw 0;
+  const p=await r.json();if(!valid(p))throw 0;
+  remoteJson=JSON.stringify(clean(p));
+  if(JSON.stringify(state)===remoteJson){dirty=false;lsSet(LSD,'');lsSet(LSB,fnv(remoteJson))}
+  else if(!dirty||isSample){adopt();return}
+ }catch(e){if(remoteJson===undefined)remoteJson=false}
+ showStatus();
+}
+function change(fn,msg){const prev=clone(state);fn();commit(prev);if(msg)toast(msg)}
+function toast(msg){const t=$('#toast');t.querySelector('span').textContent=msg;t.classList.add('show');clearTimeout(toastT);toastT=setTimeout(()=>t.classList.remove('show'),6000)}
+$('#undo').onclick=()=>{if(!undoState)return;state=undoState;undoState=null;$('#toast').classList.remove('show');commit()};
+$('#sBtns').onclick=e=>{const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.pub!==undefined)openPub();
+ else if(b.dataset.adopt!==undefined){undoState=clone(state);adopt();toast('Versie van GitHub geladen')}};
+function openPub(){$('#pLink').href='https://github.com/'+REPO+'/edit/main/links.json';$('#pTxt').value=JSON.stringify(state,null,1);$('#pTxt').hidden=true;$('#pErr').textContent='';$('#dPub').showModal()}
+$('#pCopy').onclick=async()=>{try{await navigator.clipboard.writeText($('#pTxt').value);$('#pErr').textContent='Gekopieerd.'}catch(e){$('#pTxt').hidden=false;$('#pTxt').select();$('#pErr').textContent='Kopiëren werd geweigerd. De tekst staat hieronder geselecteerd; kopieer hem met Ctrl+C.'}};
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')loadRemote()});
+
+/* ---------- tegel-dialoog ---------- */
+let editId=null,editColor=COLORS[0];
+function openTile(id){
+ editId=id;const t=theme();const x=id?t.tiles.find(y=>y.id===id):null;
+ $('#dTileT').textContent=x?'Tegel wijzigen':'Nieuwe tegel';
+ $('#tName').value=x?x.name:'';nameAuto=!x;$('#tUrl').value=x?x.url:'';$('#tLbl').value=x&&x.label?x.label:'';
+ editColor=x?x.color:COLORS[t.tiles.length%COLORS.length];drawSw();
+ $('#tTheme').innerHTML=state.themes.map(th=>`<option value="${esc(th.id)}"${th.id===t.id?' selected':''}>${esc(th.name)}</option>`).join('');
+ $('#tDel').hidden=$('#tUp').hidden=$('#tDown').hidden=!x;
+ $('#tErr').textContent='';$('#dTile').showModal();$('#tName').focus();
+}
+function drawSw(){$('#tCol').innerHTML=COLORS.map(c=>`<button type="button" data-c="${c}" aria-pressed="${c===editColor}" aria-label="Kleur ${c}" style="background:${c}"></button>`).join('')}
+$('#tCol').onclick=e=>{const b=e.target.closest('[data-c]');if(b){editColor=b.dataset.c;drawSw()}};
+function normUrl(v){v=v.trim();if(!v)return null;if(/^http:\/\//i.test(v))v='https://'+v.slice(7);if(!/^[a-z][a-z0-9+.-]*:/i.test(v))v='https://'+v;try{const u=new URL(v);return u.protocol==='https:'&&u.hostname.includes('.')?u.href:null}catch(e){return null}}
+let nameAuto=false;
+$('#tName').addEventListener('input',()=>{nameAuto=false});
+$('#tUrl').addEventListener('input',()=>{if(!nameAuto)return;const h=host(normUrl($('#tUrl').value)||'');const w=h.split('.');$('#tName').value=(w.length>1?w[w.length-2]:w[0]).replace(/^./,c=>c.toUpperCase())});
+$('#fTile').onsubmit=e=>{
+ e.preventDefault();const url=normUrl($('#tUrl').value);const name=$('#tName').value.trim();
+ if(!url){$('#tErr').textContent='Dit adres klopt niet. Gebruik een webadres zoals nos.nl of https://nos.nl.';return}
+ if(!name){$('#tErr').textContent='Geef de tegel een naam.';return}
+ const lbl=$('#tLbl').value.trim();const to=$('#tTheme').value;
+ change(()=>{
+  const src=theme();let x=editId?src.tiles.find(y=>y.id===editId):null;
+  const data={name,url,color:editColor};
+  if(x){Object.assign(x,data);if(lbl)x.label=lbl;else delete x.label;
+   if(to!==src.id){src.tiles=src.tiles.filter(y=>y!==x);state.themes.find(t=>t.id===to).tiles.push(x)}}
+  else{x={id:uid(),...data};if(lbl)x.label=lbl;state.themes.find(t=>t.id===to).tiles.push(x)}
+ });
+ $('#dTile').close();
+};
+$('#tDel').onclick=()=>{const t=theme();const x=t.tiles.find(y=>y.id===editId);change(()=>{t.tiles=t.tiles.filter(y=>y.id!==editId)},`“${x.name}” verwijderd`);$('#dTile').close()};
+function moveTile(d){const t=theme();const i=t.tiles.findIndex(y=>y.id===editId),j=i+d;if(j<0||j>=t.tiles.length)return;change(()=>{const [x]=t.tiles.splice(i,1);t.tiles.splice(j,0,x)})}
+$('#tUp').onclick=()=>moveTile(-1);$('#tDown').onclick=()=>moveTile(1);
+
+/* ---------- thema-dialoog ---------- */
+let themeNew=false,delArmed=false;
+function openTheme(isNew){themeNew=isNew;delArmed=false;$('#dThemeT').textContent=isNew?'Nieuw thema':'Thema wijzigen';$('#thName').value=isNew?'':theme().name;
+ $('#thDel').hidden=isNew||state.themes.length<2;$('#thDel').textContent='Verwijderen';$('#thErr').textContent='';$('#dTheme').showModal();$('#thName').focus()}
+$('#fTheme').onsubmit=e=>{e.preventDefault();const n=$('#thName').value.trim();if(!n){$('#thErr').textContent='Geef het thema een naam.';return}
+ if(themeNew){const id=slug(n);change(()=>state.themes.push({id,name:n,tiles:[]}));go(id)}else change(()=>{theme().name=n});$('#dTheme').close()};
+$('#thDel').onclick=()=>{const t=theme();if(!delArmed&&t.tiles.length){delArmed=true;$('#thDel').textContent=`Ook ${t.tiles.length} tegel${t.tiles.length>1?'s':''} weg? Klik nogmaals`;return}
+ change(()=>{state.themes=state.themes.filter(x=>x.id!==t.id)},`Thema “${t.name}” verwijderd`);$('#dTheme').close();go(state.themes[0].id)};
+
+/* ---------- back-up ---------- */
+function openBackup(){$('#bTxt').value=JSON.stringify(state,null,1);$('#bErr').textContent='';$('#dBack').showModal()}
+$('#bCopy').onclick=async()=>{try{await navigator.clipboard.writeText($('#bTxt').value);$('#bErr').textContent='Gekopieerd.'}catch(e){$('#bTxt').select();$('#bErr').textContent='Kopiëren werd geweigerd; de tekst is geselecteerd, kopieer hem met Ctrl+C.'}};
+$('#bLoad').onclick=()=>{try{const p=JSON.parse($('#bTxt').value);if(!valid(p))throw 0;change(()=>{state=clean(p)},'Back-up teruggezet');$('#dBack').close();go(state.themes[0].id)}catch(e){$('#bErr').textContent='Dit is geen geldige back-up.'}};
+
+/* ---------- navigatie en events ---------- */
+function go(id){cur=id;lsSet(LST,id);if(location.hash.slice(1)!==id){try{location.hash=id}catch(e){}}render()}
+addEventListener('hashchange',()=>{const h=decodeURIComponent(location.hash.slice(1));if(h!==cur&&state.themes.some(t=>t.id===h)){cur=h;lsSet(LST,h);render()}});
+document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>b.closest('dialog').close());
+$('#editBtn').onclick=()=>{edit=!edit;$('#editBtn').classList.toggle('on',edit);$('#editBtn').setAttribute('aria-pressed',edit);$('#editBtn').textContent=edit?'Klaar':'Bewerken';render()};
+$('#tabs').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.newtheme!==undefined)return openTheme(true);$('#q').value='';go(b.dataset.tab)};
+$('#bar').onclick=e=>{const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.rename!==undefined)openTheme(false);
+ else if(b.dataset.backup!==undefined)openBackup();
+ else if(b.dataset.tmove){const i=state.themes.findIndex(t=>t.id===cur),j=i+ +b.dataset.tmove;if(j>=0&&j<state.themes.length)change(()=>{const [t]=state.themes.splice(i,1);state.themes.splice(j,0,t)})}};
+$('#grid').onclick=e=>{if(!edit||$('#q').value.trim())return;const b=e.target.closest('button');if(!b)return;if(b.dataset.newtile!==undefined)openTile(null);else if(b.dataset.tile)openTile(b.dataset.tile)};
+$('#q').addEventListener('input',render);
+$('#q').addEventListener('keydown',e=>{if(e.key==='Enter'){const a=$('#grid a.tile');if(a)a.click()}else if(e.key==='Escape'){$('#q').value='';render()}});
+addEventListener('keydown',e=>{if(e.key==='/'&&!/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)&&!document.querySelector('dialog[open]')){e.preventDefault();$('#q').focus()}});
+
+/* slepen */
+let dragId=null;
+$('#grid').addEventListener('dragstart',e=>{const t=e.target.closest('[data-tile]');if(!t)return;dragId=t.dataset.tile;t.classList.add('dragging');e.dataTransfer.effectAllowed='move';try{e.dataTransfer.setData('text/plain',dragId)}catch(_){}});
+$('#grid').addEventListener('dragend',()=>{dragId=null;document.querySelectorAll('.dragging,.over,.drop').forEach(x=>x.classList.remove('dragging','over','drop'))});
+$('#grid').addEventListener('dragover',e=>{if(!dragId)return;const t=e.target.closest('[data-tile],[data-newtile]');if(!t)return;e.preventDefault();document.querySelectorAll('.over').forEach(x=>x.classList.remove('over'));if(t.dataset.tile!==dragId)t.classList.add('over')});
+$('#grid').addEventListener('drop',e=>{if(!dragId)return;e.preventDefault();const t=e.target.closest('[data-tile],[data-newtile]');if(!t||t.dataset.tile===dragId)return;const th=theme();const id=dragId;
+ change(()=>{const i=th.tiles.findIndex(x=>x.id===id);const [x]=th.tiles.splice(i,1);let j=t.dataset.tile?th.tiles.findIndex(y=>y.id===t.dataset.tile):th.tiles.length;th.tiles.splice(j,0,x)})});
+$('#tabs').addEventListener('dragover',e=>{if(!dragId)return;const b=e.target.closest('[data-tab]');if(!b||b.dataset.tab===cur)return;e.preventDefault();document.querySelectorAll('.drop').forEach(x=>x.classList.remove('drop'));b.classList.add('drop')});
+$('#tabs').addEventListener('dragleave',e=>{const b=e.target.closest('[data-tab]');if(b)b.classList.remove('drop')});
+$('#tabs').addEventListener('drop',e=>{if(!dragId)return;const b=e.target.closest('[data-tab]');if(!b||b.dataset.tab===cur)return;e.preventDefault();const src=theme(),dst=state.themes.find(t=>t.id===b.dataset.tab),id=dragId,x=src.tiles.find(y=>y.id===id);
+ change(()=>{src.tiles=src.tiles.filter(y=>y.id!==id);dst.tiles.push(x)},`“${x.name}” verplaatst naar ${dst.name}`)});
+
+$('#ver').textContent='Versie '+APP_VERSION;
+pickInitial();render();showStatus();loadRemote();
+if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
+}
+</script>
+</body>
+</html>
