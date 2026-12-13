@@ -1,0 +1,29 @@
+name: favicons
+on:
+  push:
+    branches: [favicons]
+    paths: ['fav/hosts.txt']
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: fetch
+        run: |
+          mkdir -p fav/out
+          while read -r h; do
+            [ -z "$h" ] && continue
+            n=$(echo "$h" | sed -E 's#https?://##; s#[^a-zA-Z0-9.-]#_#g')
+            code=$(curl -s -o "fav/out/$n.png" -w '%{http_code}' "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=$h")
+            echo "$n $code" >> fav/out/status.txt
+            for p in /apple-touch-icon.png /apple-touch-icon-precomposed.png; do
+              c2=$(curl -sL -m 15 -A 'Mozilla/5.0' -o "fav/out/$n.atp$(echo $p | wc -c).png" -w '%{http_code}' "$h$p")
+              echo "$n atp$p $c2" >> fav/out/status.txt
+            done
+          done < fav/hosts.txt
+      - name: commit
+        run: |
+          git config user.name github-actions; git config user.email actions@github.com
+          git add fav/out && git commit -m "favicons opgehaald" && git push
