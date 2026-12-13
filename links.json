@@ -52,7 +52,7 @@
      "name": "Belasting",
      "url": "https://mijn.belastingdienst.nl/mbd-pmb/Overzicht",
      "color": "#1f6fb2",
-     "icon": "icons/l-bd4de0.svg",
+     "icon": "icons/f-mijn.belastingdienst.nl.webp",
      "desc": "Mijn Belastingdienst: overzicht."
     },
     {
@@ -60,7 +60,7 @@
      "name": "MijnOverheid",
      "url": "https://www.mijnoverheid.nl/startpagina/index",
      "color": "#0e7490",
-     "icon": "icons/l-7c7f9b.svg",
+     "icon": "icons/f-www.mijnoverheid.nl.webp",
      "desc": "Berichtenbox en persoonlijke gegevens bij de overheid."
     },
     {
@@ -68,7 +68,7 @@
      "name": "Pensioen",
      "url": "https://www.mijnpensioenoverzicht.nl/",
      "color": "#0f8a7e",
-     "icon": "icons/l-353bcf.svg",
+     "icon": "icons/f-www.mijnpensioenoverzicht.nl.webp",
      "desc": "Mijnpensioenoverzicht.nl: al je pensioenen bij elkaar."
     },
     {
@@ -76,7 +76,7 @@
      "name": "Gem. Arnhem",
      "url": "https://www.arnhem.nl/",
      "color": "#b91c1c",
-     "icon": "icons/l-4ef7ea.svg",
+     "icon": "icons/f-www.arnhem.nl.webp",
      "desc": "Website van de gemeente Arnhem."
     }
    ]
@@ -99,7 +99,7 @@
      "name": "Gaslicht",
      "url": "https://www.gaslicht.com/",
      "color": "#c2410c",
-     "icon": "icons/l-d441c2.svg",
+     "icon": "icons/f-www.gaslicht.com.webp",
      "desc": "Energieprijzen vergelijken."
     }
    ]
@@ -138,7 +138,7 @@
      "name": "CamScanner",
      "url": "https://www.camscanner.com/files/holder",
      "color": "#c2410c",
-     "icon": "icons/l-f26c2d.svg",
+     "icon": "icons/f-www.camscanner.com.webp",
      "desc": "Gescande documenten in CamScanner."
     },
     {
@@ -177,7 +177,7 @@
      "name": "Greenwheels",
      "url": "https://greenwheels.com/",
      "color": "#0f8a7e",
-     "icon": "icons/l-91e5eb.svg",
+     "icon": "icons/f-greenwheels.com.webp",
      "desc": "Deelauto huren."
     },
     {
@@ -185,7 +185,7 @@
      "name": "SnappCar",
      "url": "https://www.snappcar.nl/",
      "color": "#2f8a3a",
-     "icon": "icons/l-019d91.svg",
+     "icon": "icons/f-www.snappcar.nl.webp",
      "desc": "Auto huren van particulieren."
     },
     {
@@ -209,7 +209,7 @@
      "name": "Skyscanner",
      "url": "https://www.skyscanner.nl/",
      "color": "#b91c1c",
-     "icon": "icons/l-24bb8f.svg",
+     "icon": "icons/f-www.skyscanner.nl.webp",
      "desc": "Vliegtickets vergelijken."
     }
    ]
@@ -248,7 +248,7 @@
      "name": "Focus",
      "url": "https://www.focusarnhem.nl/",
      "color": "#2f8a3a",
-     "icon": "icons/l-80988b.svg",
+     "icon": "icons/f-www.focusarnhem.nl.webp",
      "desc": "Focus Filmtheater Arnhem."
     },
     {
@@ -256,7 +256,7 @@
      "name": "Rozet",
      "url": "https://mijn.rozet.nl/",
      "color": "#a16207",
-     "icon": "icons/l-c8900e.svg",
+     "icon": "icons/f-mijn.rozet.nl.webp",
      "desc": "Mijn Rozet (Arnhem): cursussen en tickets."
     },
     {
@@ -264,7 +264,7 @@
      "name": "Museumkaart",
      "url": "https://www.museumkaart.nl/",
      "color": "#c2410c",
-     "icon": "icons/l-3dc688.svg",
+     "icon": "icons/f-www.museumkaart.nl.webp",
      "desc": "Museumkaart: musea zoeken, kaart beheren."
     },
     {
@@ -272,7 +272,7 @@
      "name": "Datumprikker",
      "url": "https://datumprikker.nl/events/",
      "color": "#b91c1c",
-     "icon": "icons/l-c9f52d.svg",
+     "icon": "icons/f-datumprikker.nl.webp",
      "desc": "Datum plannen met een groep."
     },
     {
@@ -280,7 +280,7 @@
      "name": "NKBV",
      "url": "https://nkbv.nl/mijn-nkbv/profiel",
      "color": "#a21caf",
-     "icon": "icons/l-c276b1.svg",
+     "icon": "icons/f-nkbv.nl.webp",
      "desc": "Mijn NKBV: klim- en bergsportvereniging."
     },
     {
@@ -288,7 +288,7 @@
      "name": "Bol",
      "url": "https://www.bol.com/",
      "color": "#6d28d9",
-     "icon": "icons/l-730633.svg",
+     "icon": "icons/f-www.bol.com.webp",
      "desc": "Webwinkel bol."
     },
     {
@@ -311,7 +311,7 @@
      "name": "Planning",
      "url": "https://ulepanne.nl/zeilinstructeurs/instructeurspost.php",
      "color": "#1f6fb2",
-     "icon": "icons/l-4c8a1f.svg",
+     "icon": "icons/f-ulepanne.nl.webp",
      "desc": "Instructeurspost van zeilschool Ule Panne."
     },
     {
@@ -319,7 +319,7 @@
      "name": "Lesgeven",
      "url": "https://www.zeilschoolulepanne.nl/over-ons/instructeurspagina/beschikbaarheid-lesgeven",
      "color": "#0e7490",
-     "icon": "icons/l-4c8a1f.svg",
+     "icon": "icons/f-www.zeilschoolulepanne.nl.webp",
      "desc": "Ule Panne: beschikbaarheid voor lesgeven doorgeven."
     }
    ]
@@ -334,7 +334,7 @@
      "name": "Thuisarts",
      "url": "https://www.thuisarts.nl/",
      "color": "#1f6fb2",
-     "icon": "icons/l-0b2ffa.svg",
+     "icon": "icons/f-www.thuisarts.nl.webp",
      "desc": "Betrouwbare informatie over gezondheid (NHG)."
     }
    ]
@@ -349,7 +349,7 @@
      "name": "MathWorks",
      "url": "https://nl.mathworks.com/",
      "color": "#2f8a3a",
-     "icon": "icons/l-0b07e5.svg",
+     "icon": "icons/f-nl.mathworks.com.webp",
      "desc": "MATLAB en Simulink."
     }
    ]
@@ -364,7 +364,7 @@
      "name": "RE2 B2 26/27",
      "url": "https://dlo.mijnhva.nl/d2l/home/774681",
      "color": "#1f6fb2",
-     "icon": "icons/l-a00fea.svg",
+     "icon": "icons/f-www.d2l.com.webp",
      "desc": "Brightspace: RE2 blok 2, 2026-27."
     },
     {
@@ -372,7 +372,7 @@
      "name": "Kennisbites",
      "url": "https://dlo.mijnhva.nl/d2l/le/lessons/774767/lessons/2995267",
      "color": "#0e7490",
-     "icon": "icons/l-ef57ba.svg",
+     "icon": "icons/f-www.d2l.com.webp",
      "desc": "Brightspace: RE2 blok 2, kennisbites."
     },
     {
@@ -380,7 +380,7 @@
      "name": "WC2 B1",
      "url": "https://dlo.mijnhva.nl/d2l/home/774695",
      "color": "#0f8a7e",
-     "icon": "icons/l-0667fc.svg",
+     "icon": "icons/f-www.d2l.com.webp",
      "desc": "Brightspace: WC2 blok 1."
     },
     {
@@ -388,7 +388,7 @@
      "name": "GoodHabitz",
      "url": "https://dlo.mijnhva.nl/d2l/le/lessons/774767/units/2998131",
      "color": "#2f8a3a",
-     "icon": "icons/l-3e2540.svg",
+     "icon": "icons/f-www.goodhabitz.com.webp",
      "desc": "Brightspace: GoodHabitz-onderdeel."
     },
     {
@@ -396,7 +396,7 @@
      "name": "RE2 25/26 S1",
      "url": "https://dlo.mijnhva.nl/d2l/home/698401",
      "color": "#a16207",
-     "icon": "icons/l-85d8cf.svg",
+     "icon": "icons/f-www.d2l.com.webp",
      "desc": "Brightspace: RE2 2025-26, semester 1."
     },
     {
@@ -404,7 +404,7 @@
      "name": "RE2 B3",
      "url": "https://dlo.mijnhva.nl/d2l/home/698405",
      "color": "#c2410c",
-     "icon": "icons/l-85d8cf.svg",
+     "icon": "icons/f-www.d2l.com.webp",
      "desc": "Brightspace: RE2 blok 3."
     },
     {
@@ -412,7 +412,7 @@
      "name": "RE2 B4",
      "url": "https://dlo.mijnhva.nl/d2l/home/698407",
      "color": "#b91c1c",
-     "icon": "icons/l-85d8cf.svg",
+     "icon": "icons/f-www.d2l.com.webp",
      "desc": "Brightspace: RE2 blok 4."
     },
     {
@@ -420,7 +420,7 @@
      "name": "KB2 B2 25/26",
      "url": "https://dlo.mijnhva.nl/d2l/home/698339",
      "color": "#a21caf",
-     "icon": "icons/l-2d7706.svg",
+     "icon": "icons/f-www.d2l.com.webp",
      "desc": "Brightspace: KB2 blok 2, 2025-26."
     },
     {
@@ -428,7 +428,7 @@
      "name": "Leergang N2",
      "url": "https://dlo.mijnhva.nl/d2l/home/676017",
      "color": "#6d28d9",
-     "icon": "icons/l-463405.svg",
+     "icon": "icons/f-www.d2l.com.webp",
      "desc": "Brightspace: leergang niveau 2."
     },
     {
@@ -436,7 +436,7 @@
      "name": "Real. 24/25",
      "url": "https://dlo.mijnhva.nl/d2l/home/619633",
      "color": "#374151",
-     "icon": "icons/l-9eff46.svg",
+     "icon": "icons/f-www.d2l.com.webp",
      "desc": "Brightspace: Realiseren 2024-25 niveau 2."
     }
    ]
@@ -515,7 +515,7 @@
      "name": "CE Toolkit",
      "url": "https://hva-ai-toolkit-tp29zyg.gamma.site/",
      "color": "#6d28d9",
-     "icon": "icons/t9.svg",
+     "icon": "icons/f-gamma.app.webp",
      "desc": "AI-toolkit voor Commerciële Economie (HvA), gemaakt in Gamma."
     },
     {
@@ -538,7 +538,7 @@
      "name": "Attendance",
      "url": "https://hva.aattendance.nl/employee/dashboard",
      "color": "#1f6fb2",
-     "icon": "icons/l-a20a21.svg",
+     "icon": "icons/f-hva.aattendance.nl.webp",
      "desc": "Academy Attendance: aanwezigheid registreren."
     },
     {
@@ -546,7 +546,7 @@
      "name": "MeisterTask",
      "url": "https://www.meistertask.com/",
      "color": "#0e7490",
-     "icon": "icons/l-ba1e7e.svg",
+     "icon": "icons/f-www.meistertask.com.webp",
      "desc": "Taken- en projectbeheer."
     },
     {
@@ -554,7 +554,7 @@
      "name": "Wooclap",
      "url": "https://app.wooclap.com/events/MPNURJ/live-session",
      "color": "#0f8a7e",
-     "icon": "icons/l-5a4a90.svg",
+     "icon": "icons/f-www.wooclap.com.webp",
      "desc": "Wooclap-sessie MPNURJ (interactieve vragen in de les)."
     }
    ]
@@ -569,7 +569,7 @@
      "name": "Mijn HvA",
      "url": "https://start.mijnhva.nl/Paginas/default.aspx",
      "color": "#1f6fb2",
-     "icon": "icons/l-9d48fa.svg",
+     "icon": "icons/f-rooster.hva.nl.webp",
      "desc": "Intranet van de HvA."
     },
     {
@@ -577,7 +577,7 @@
      "name": "Rooster",
      "url": "http://rooster.hva.nl/",
      "color": "#0e7490",
-     "icon": "icons/l-7207dc.svg",
+     "icon": "icons/f-rooster.hva.nl.webp",
      "desc": "HvA-rooster."
     },
     {
@@ -585,7 +585,7 @@
      "name": "SiS",
      "url": "https://sis.hva.nl/",
      "color": "#0f8a7e",
-     "icon": "icons/l-a9efd4.svg",
+     "icon": "icons/f-rooster.hva.nl.webp",
      "desc": "Studie-informatiesysteem (cijfers, inschrijvingen)."
     },
     {
@@ -593,7 +593,7 @@
      "name": "DSPM",
      "url": "https://dspm.mijnhva.nl/",
      "color": "#2f8a3a",
-     "icon": "icons/l-59a191.svg",
+     "icon": "icons/f-rooster.hva.nl.webp",
      "desc": "DSPM van de HvA."
     },
     {
@@ -601,7 +601,7 @@
      "name": "Inzetplanning",
      "url": "https://inzetplanning.hva.nl/",
      "color": "#a16207",
-     "icon": "icons/l-297c2d.svg",
+     "icon": "icons/f-rooster.hva.nl.webp",
      "desc": "Inzetplanning van docenten."
     },
     {
@@ -609,7 +609,7 @@
      "name": "Studiegids",
      "url": "https://studiegids.hva.nl/",
      "color": "#c2410c",
-     "icon": "icons/l-db6936.svg",
+     "icon": "icons/f-rooster.hva.nl.webp",
      "desc": "Studiegids van de HvA."
     }
    ]
@@ -624,7 +624,7 @@
      "name": "Serviceportal",
      "url": "https://serviceportal.hva.nl/",
      "color": "#1f6fb2",
-     "icon": "icons/l-508089.svg",
+     "icon": "icons/f-rooster.hva.nl.webp",
      "desc": "Serviceportal van de HvA."
     },
     {
@@ -632,7 +632,7 @@
      "name": "ICTS Topdesk",
      "url": "https://hva-icts.topdesk.net/tas/public/ssp/",
      "color": "#0e7490",
-     "icon": "icons/l-62fb90.svg",
+     "icon": "icons/f-www.topdesk.com.webp",
      "desc": "ICT-meldingen (Topdesk)."
     },
     {
@@ -640,7 +640,7 @@
      "name": "Surfspot",
      "url": "https://www.surfspot.nl/",
      "color": "#0f8a7e",
-     "icon": "icons/l-3b1415.svg",
+     "icon": "icons/f-www.surfspot.nl.webp",
      "desc": "Software en hardware met onderwijskorting."
     }
    ]
@@ -655,7 +655,7 @@
      "name": "Mediatheek",
      "url": "http://www.bib.hva.nl/",
      "color": "#1f6fb2",
-     "icon": "icons/l-c141f6.svg",
+     "icon": "icons/f-rooster.hva.nl.webp",
      "desc": "HvA Bibliotheek."
     },
     {
@@ -663,7 +663,7 @@
      "name": "Van Dale",
      "url": "http://rps.hva.nl:3093/",
      "color": "#0e7490",
-     "icon": "icons/l-f85acc.svg",
+     "icon": "icons/f-www.vandale.nl.webp",
      "desc": "Van Dale-woordenboek via de HvA."
     },
     {
@@ -671,7 +671,7 @@
      "name": "Lexis",
      "url": "http://rps.hva.nl:2168/",
      "color": "#0f8a7e",
-     "icon": "icons/l-bfefe3.svg",
+     "icon": "icons/f-www.lexisnexis.com.webp",
      "desc": "Lexis Company Dashboard via de HvA."
     },
     {
@@ -679,7 +679,7 @@
      "name": "Onderwijs",
      "url": "https://www.onderwijsnieuwsdienst.nl/",
      "color": "#2f8a3a",
-     "icon": "icons/l-d04df2.svg",
+     "icon": "icons/f-www.onderwijsnieuwsdienst.nl.webp",
      "desc": "Onderwijsnieuwsdienst: nieuws over onderwijs."
     },
     {
@@ -733,7 +733,7 @@
      "name": "M42",
      "url": "https://dlo.mijnhva.nl/d2l/home/764519",
      "color": "#1f6fb2",
-     "icon": "icons/l-da6410.svg",
+     "icon": "icons/f-www.d2l.com.webp",
      "desc": "Brightspace: MMCI M42."
     },
     {
@@ -741,7 +741,7 @@
      "name": "M41",
      "url": "https://dlo.mijnhva.nl/d2l/home/697753",
      "color": "#0e7490",
-     "icon": "icons/l-34cc42.svg",
+     "icon": "icons/f-www.d2l.com.webp",
      "desc": "Brightspace: MMCI M41."
     },
     {
@@ -749,7 +749,7 @@
      "name": "M40",
      "url": "https://dlo.mijnhva.nl/d2l/home/697755",
      "color": "#0f8a7e",
-     "icon": "icons/l-c433b7.svg",
+     "icon": "icons/f-www.d2l.com.webp",
      "desc": "Brightspace: MMCI M40."
     },
     {
@@ -757,7 +757,7 @@
      "name": "M38",
      "url": "https://dlo.mijnhva.nl/d2l/home/615267",
      "color": "#2f8a3a",
-     "icon": "icons/l-a984f9.svg",
+     "icon": "icons/f-www.d2l.com.webp",
      "desc": "Brightspace: MMCI M38."
     }
    ]
@@ -795,7 +795,7 @@
      "name": "Typeset",
      "url": "https://typeset.io/",
      "color": "#0e7490",
-     "icon": "icons/l-e16c3c.svg",
+     "icon": "icons/f-typeset.io.webp",
      "desc": "AI-hulp bij wetenschappelijke artikelen (in Symbaloo: \"AI Sciene\")."
     },
     {
@@ -803,7 +803,7 @@
      "name": "Pitch",
      "url": "https://app.pitch.com/",
      "color": "#0f8a7e",
-     "icon": "icons/l-cd56c5.svg",
+     "icon": "icons/f-pitch.com.webp",
      "desc": "Presentaties maken."
     },
     {
@@ -819,7 +819,7 @@
      "name": "Playground",
      "url": "https://playground.com/",
      "color": "#a16207",
-     "icon": "icons/l-f09a19.svg",
+     "icon": "icons/f-playground.com.webp",
      "desc": "Afbeeldingen maken met AI."
     },
     {
@@ -843,7 +843,7 @@
      "name": "QR Monkey",
      "url": "https://www.qrcode-monkey.com/",
      "color": "#a21caf",
-     "icon": "icons/l-571e7b.svg",
+     "icon": "icons/f-www.qrcode-monkey.com.webp",
      "desc": "QR-codes maken."
     },
     {
@@ -851,7 +851,7 @@
      "name": "Link",
      "url": "https://link.com/nl",
      "color": "#6d28d9",
-     "icon": "icons/t31.svg",
+     "icon": "icons/f-link.com.webp",
      "desc": "Link (van Stripe), aanname, niet gecontroleerd."
     }
    ]
@@ -874,7 +874,7 @@
      "name": "Brainwash",
      "url": "https://www.brainwash.nl/",
      "color": "#0e7490",
-     "icon": "icons/l-c170f4.svg",
+     "icon": "icons/f-www.brainwash.nl.webp",
      "desc": "Brainwash: ideeën en gesprekken."
     },
     {
@@ -882,7 +882,7 @@
      "name": "Argumenten",
      "url": "https://www.argumentenfabriek.nl/",
      "color": "#0f8a7e",
-     "icon": "icons/l-7c7525.svg",
+     "icon": "icons/f-www.argumentenfabriek.nl.webp",
      "desc": "De Argumentenfabriek: denken in kaarten."
     },
     {
@@ -898,7 +898,7 @@
      "name": "Leren.nl",
      "url": "https://www.leren.nl/cursus/persoonlijke-effectiviteit/creatief-denken/",
      "color": "#a16207",
-     "icon": "icons/l-4e9498.svg",
+     "icon": "icons/f-www.leren.nl.webp",
      "desc": "Leren.nl: cursus creatief denken."
     },
     {
@@ -906,7 +906,7 @@
      "name": "COCD",
      "url": "https://www.cocd.org/",
      "color": "#c2410c",
-     "icon": "icons/l-3ad37a.svg",
+     "icon": "icons/f-www.cocd.org.webp",
      "desc": "COCD: training en advies in creativiteit."
     },
     {
@@ -914,7 +914,7 @@
      "name": "21st c. skills",
      "url": "https://www.p21.org/",
      "color": "#b91c1c",
-     "icon": "icons/l-00e42c.svg",
+     "icon": "icons/f-www.battelleforkids.org.webp",
      "desc": "21st century skills."
     },
     {
@@ -922,7 +922,7 @@
      "name": "Beleidsimpuls",
      "url": "http://www.beleidsimpuls.nl/index.php",
      "color": "#a21caf",
-     "icon": "icons/l-7e9cdd.svg",
+     "icon": "icons/f-www.beleidsimpuls.nl.webp",
      "desc": "Beleidsimpuls."
     },
     {
@@ -938,7 +938,7 @@
      "name": "Natuurkunde",
      "url": "https://www.natuurkunde.nl/",
      "color": "#374151",
-     "icon": "icons/l-f21bea.svg",
+     "icon": "icons/f-www.natuurkunde.nl.webp",
      "desc": "Natuurkunde.nl."
     },
     {
@@ -961,7 +961,7 @@
      "name": "Declareren",
      "url": "https://declaraties.hva.nl/",
      "color": "#0f8a7e",
-     "icon": "icons/l-415d52.svg",
+     "icon": "icons/f-declaraties.hva.nl.webp",
      "desc": "HvA-declaraties voor externen."
     }
    ]
@@ -1024,7 +1024,7 @@
      "name": "Glean",
      "url": "https://www.glean.com/",
      "color": "#b91c1c",
-     "icon": "icons/t7.svg",
+     "icon": "icons/f-www.glean.com.webp",
      "desc": "AI-zoek- en assistentplatform voor bedrijfskennis."
     }
    ]
@@ -1047,7 +1047,7 @@
      "name": "CE Toolkit",
      "url": "https://hva-ai-toolkit-tp29zyg.gamma.site/",
      "color": "#0e7490",
-     "icon": "icons/t9.svg",
+     "icon": "icons/f-gamma.app.webp",
      "desc": "AI-toolkit voor Commerciële Economie (HvA), gemaakt in Gamma."
     },
     {
@@ -1188,7 +1188,7 @@
      "name": "Venngage",
      "url": "https://venngage.com/",
      "color": "#0e7490",
-     "icon": "icons/t25.svg",
+     "icon": "icons/f-venngage.com.webp",
      "desc": "Infographics en visuele rapporten maken."
     },
     {
@@ -1235,7 +1235,7 @@
      "name": "Shortwave",
      "url": "https://www.shortwave.com/",
      "color": "#2f8a3a",
-     "icon": "icons/t30.svg",
+     "icon": "icons/f-www.shortwave.com.webp",
      "desc": "E-mailclient met AI voor Gmail."
     },
     {
@@ -1243,7 +1243,7 @@
      "name": "Link",
      "url": "https://link.com/nl",
      "color": "#a16207",
-     "icon": "icons/t31.svg",
+     "icon": "icons/f-link.com.webp",
      "desc": "Link (van Stripe): opgeslagen betaalgegevens voor snel online afrekenen."
     }
    ]

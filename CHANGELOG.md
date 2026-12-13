@@ -6,11 +6,19 @@
 - Naam: **Signpost** (titel, kopbalk, manifest, README).
 - Huisstijl Hockney: achtergrond van zand (#F4EFE4) naar badwater (#E3F1F4), kopbalk diep water (#13456B), witte tegels met een dunne rand (#D6DEE3), hoeken van 6 px, geen schaduwen. Knoppen in zwembadblauw (#0F6E9E). Oranje (#E8613C) alleen voor het actieve tabblad, de focusrand en de knop Klaar.
 - Lettertypen Jost (koppen, tabbladen, labels in hoofdletters) en Open Sans (tekst, tegelnamen dun), zelf gehost in `fonts/` (OFL 1.1).
-- Lettertegels (95 bestanden `icons/l-*.svg`) rustiger: lichte tint van de kleur (16%) met donkere letters in dezelfde kleur, hoeken minder rond.
+- De overgebleven lettertegels (`icons/l-*.svg`) rustiger: lichte tint van de kleur (16%) met donkere letters in dezelfde kleur, hoeken minder rond.
 - Alleen nog een lichte weergave. De donkere modus is vervallen, omdat de huisstijl licht is.
 
 ### Toegevoegd
 - Logo: een wegwijzer boven golvend water, met één wit en één oranje bord. Gebruikt in de kopbalk en als app-icoon (`icon.svg`, `icon-180/192/512.png`).
+
+## 1.6.2 – 2026-12-13
+
+### Gewijzigd
+- 68 tegels die een lettertegel hadden, tonen nu het echte logo van de site (47 bestanden `icons/f-<site>.webp`, 128 pixels). Eenmalig opgehaald via de logodienst van Google en lokaal opgeslagen; de pagina zelf vraagt niets bij Google op.
+- Brightspace-tegels tonen het D2L-logo, HvA-systemen het HvA-logo, ICTS Topdesk het TOPdesk-logo, CE Toolkit het Gamma-logo, 21st c. skills het logo van Battelle for Kids (waar P21 in opging).
+- Van Dale, Surfspot, Beleidsimpuls, Natuurkunde en Typeset hebben alleen een logo van 32–36 pixels; dat is wat zachter.
+- Lettertegel gebleven (site heeft geen bruikbaar logo): OV-chipkaart, Creatief, Womima, TFC, WisFaq, MemoMax.
 
 ## 1.6.1 – 2026-12-13
 
