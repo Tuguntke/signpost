@@ -1,16 +1,23 @@
 # Mijn startpagina
 
-Een persoonlijke startpagina met tegels per thema, vergelijkbaar met Symbaloo, maar zonder reclame, zonder account en zonder trackers. Het is één HTML-bestand en draait op GitHub Pages.
+Een persoonlijke startpagina met tegels in groepen, vergelijkbaar met Symbaloo, maar zonder reclame, zonder account en zonder trackers. Het is één HTML-bestand en draait op GitHub Pages.
 
 - **Live pagina**: `https://tuguntke.github.io/signpost/` (werkt pas als GitHub Pages aanstaat, zie hieronder)
 - **Repo (broncode)**: `https://github.com/Tuguntke/signpost`. Dit is níet de pagina zelf.
 
 ## Wat het doet
 
-1. Bovenaan staan tabbladen per thema (bijvoorbeeld *AI-assistenten*, *Bouwen & code*).
-2. Elk thema heeft gekleurde tegels. Een klik opent de site in een nieuw tabblad.
-3. Het zoekveld zoekt in de tegels van alle thema's. Met `/` spring je naar het zoekveld, Enter opent het eerste resultaat.
-4. Onder **Bewerken** voeg je tegels en thema's toe, wijzig je ze of verwijder je ze. Je kiest een kleur, sleept tegels in een andere volgorde of naar een ander thema, en kunt een verwijdering ongedaan maken.
+1. Alle tegels staan op één pagina, in groepen met een kopje (bijvoorbeeld *AI-assistenten*, *Bouwen & code*). Kleine groepen staan naast elkaar.
+2. De tegels zijn zo groot mogelijk zolang alles op het scherm past. Bij veel tegels worden ze kleiner, tot 48 pixels. Past het dan nog niet, dan scrol je.
+3. Elke tegel toont het logo van de site, als dat te vinden is, en anders letters. Een klik opent de site in een nieuw tabblad.
+4. Het zoekveld zoekt in alle tegels. Met `/` spring je naar het zoekveld, Enter opent het eerste resultaat.
+5. Onder **Bewerken** voeg je tegels en groepen toe, wijzig je ze of verwijder je ze. Je kiest een kleur, eventueel een eigen logo-adres, sleept tegels in een andere volgorde of naar een andere groep, en kunt een verwijdering ongedaan maken.
+
+In `links.json` heten groepen nog `themes`, zodat bestaande bestanden blijven werken.
+
+### Logo's
+
+De pagina haalt het logo rechtstreeks bij de site zelf op: eerst `/apple-touch-icon.png`, daarna `/favicon.ico`. Er zit geen externe logodienst tussen, zoals die van Google of DuckDuckGo. Zo'n dienst zou de lijst van al je sites te zien krijgen. Per site onthoudt de browser wat werkte. Werkte niets, dan probeert hij het na 7 dagen opnieuw. Vindt de pagina geen logo of een verkeerd logo, vul dan bij de tegel een **Logo-adres** in (een https-adres van een afbeelding). Dat komt in `links.json` als `icon`.
 
 ## Waar je tegels staan
 
@@ -21,7 +28,7 @@ Een persoonlijke startpagina met tegels per thema, vergelijkbaar met Symbaloo, m
 - Heeft een apparaat eigen wijzigingen terwijl `links.json` intussen is veranderd, dan meldt de pagina dat. Je kiest dan zelf: jouw versie op GitHub zetten, of **Gebruik versie van GitHub**.
 - **Back-up** (onder Bewerken) geeft al je tegels als tekst om te kopiëren of terug te zetten. Daarmee neem je ook tegels over uit de eerdere versie op claude.ai.
 
-**Privacy**: de pagina zelf stuurt niets naar een server en laadt geen lettertypen of scripts van andere sites. Wel zijn de repo en `links.json` openbaar: iedereen kan je tegels lezen. Zet er dus geen geheime links in (bijvoorbeeld links met een toegangscode).
+**Privacy**: de pagina zelf stuurt niets naar een server en laadt geen lettertypen of scripts van andere sites. Voor de logo's vraagt de browser bij elke site in je lijst één afbeelding op, zonder te vermelden waar het verzoek vandaan komt (no-referrer). Die site ziet dan wel je IP-adres. Wel zijn de repo en `links.json` openbaar: iedereen kan je tegels lezen. Zet er dus geen geheime links in (bijvoorbeeld links met een toegangscode).
 
 ## GitHub Pages aanzetten (eenmalig)
 
@@ -34,7 +41,7 @@ De repo is openbaar, want GitHub Pages werkt bij een gratis GitHub-account allee
 ## Instellen als startpagina in Chrome
 
 **Instellingen** → **Bij opstarten** → **Specifieke pagina of reeks pagina's openen** → **Een nieuwe pagina toevoegen** → `https://tuguntke.github.io/signpost/`.
-Een thema direct openen kan met het thema achter een `#`, bijvoorbeeld `…/signpost/#ai-assistenten`.
+Naar een groep springen kan met de groep achter een `#`, bijvoorbeeld `…/signpost/#ai-assistenten`.
 
 ## Op je telefoon installeren
 
@@ -43,7 +50,8 @@ Een thema direct openen kan met het thema achter een `#`, bijvoorbeeld `…/sign
 
 ## Beperkingen
 
-- Op de tegels staan letters, geen logo's van de sites. Logo's ophalen zou verzoeken naar andere servers betekenen.
+- Niet elke site heeft een logo op de standaardplek. Dan staan er letters, of je vult zelf een logo-adres in.
+- Logo's worden niet offline bewaard door de pagina, alleen door de gewone browsercache.
 - Synchroniseren gaat via `links.json` op GitHub, dus met een paar handelingen en niet automatisch. Een automatische koppeling met bijvoorbeeld Google Drive vraagt een login en een eigen Google-sleutel.
 - Na een commit duurt het een paar minuten voordat GitHub Pages de nieuwe `links.json` toont.
 

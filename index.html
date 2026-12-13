@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mijn startpagina</title>
-<meta name="description" content="Persoonlijke startpagina met tegels per thema, zonder reclame.">
+<meta name="description" content="Persoonlijke startpagina met tegels in groepen, zonder reclame.">
 <meta name="theme-color" content="#4fb3e8">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
@@ -22,7 +22,7 @@ button,input,select,textarea{font:inherit;color:inherit}
 button{cursor:pointer}
 :focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 header{background:var(--sky);color:var(--onsky);padding:20px 16px 0}
-.wrap{max-width:1240px;margin:0 auto}
+.wrap{max-width:1800px;margin:0 auto}
 .top{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
 h1{font:600 clamp(28px,5vw,40px)/1.05 "Segoe UI Variable Display","SF Pro Display",system-ui,sans-serif;margin:0}
 .tools{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
@@ -31,26 +31,34 @@ h1{font:600 clamp(28px,5vw,40px)/1.05 "Segoe UI Variable Display","SF Pro Displa
 .btn.on{background:var(--acc);border-color:var(--acc);color:#10223a}
 .btn.solid{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .btn.warn{border-color:#c0392b;color:#c0392b}
-nav{display:flex;gap:4px;overflow-x:auto;margin-top:18px;scrollbar-width:none}
-nav button{flex:none;height:46px;padding:0 18px;border:0;border-radius:12px 12px 0 0;background:transparent;font-weight:600;color:var(--onsky);opacity:.8}
-nav button[aria-selected=true]{background:var(--bg);color:var(--ink);opacity:1}
-nav button.drop{outline:3px dashed var(--acc);outline-offset:-3px}
-main{padding:24px 16px 48px}
+header{padding-bottom:16px}
+main{padding:14px 16px 24px}
+#grid{display:flex;flex-wrap:wrap;column-gap:calc(var(--ts)*.4 + 8px);row-gap:calc(var(--ts)*.15 + 6px)}
+section{flex:0 1 auto;max-width:100%;scroll-margin-top:12px}
+section h2{display:flex;white-space:nowrap;flex-wrap:wrap;align-items:center;gap:8px;font:600 15px/1.2 system-ui,sans-serif;color:var(--soft);margin:0 0 8px;letter-spacing:.02em}
+section h2 .btn{height:32px;font-size:13px;padding:0 10px;border-width:1px}
+section.drop .grid{outline:3px dashed var(--acc);outline-offset:4px;border-radius:12px}
 .bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:18px;color:var(--soft);font-size:14px}
 .bar .btn{height:40px;font-size:14px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:12px}
-.tile{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;aspect-ratio:1;border-radius:18px;color:#fff;text-decoration:none;padding:10px;text-align:center;border:0;transition:transform .12s}
+:root{--ts:96px}
+.grid{display:flex;flex-wrap:wrap;gap:calc(var(--ts)*.11 + 2px)}
+.tile{flex:none}
+.tile{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:calc(var(--ts)*.06);width:var(--ts);height:var(--ts);border-radius:calc(var(--ts)*.18);color:#fff;text-decoration:none;padding:calc(var(--ts)*.08);text-align:center;border:0;transition:transform .12s;overflow:hidden}
 .tile:hover{transform:translateY(-3px)}
-.tile b{font:600 clamp(26px,6vw,34px)/1 "Segoe UI Variable Display","SF Pro Display",system-ui,sans-serif}
-.tile span{font-size:14px;font-weight:500;line-height:1.2;overflow-wrap:anywhere}
-.tile small{font-size:12px;opacity:.85;margin-top:-4px}
+.tile b{display:grid;place-items:center;width:calc(var(--ts)*.46);height:calc(var(--ts)*.46);font:600 calc(var(--ts)*.3)/1 "Segoe UI Variable Display","SF Pro Display",system-ui,sans-serif}
+.tile b.lg{background:#fff;border-radius:calc(var(--ts)*.1);padding:calc(var(--ts)*.05)}
+.tile b img{width:100%;height:100%;object-fit:contain;display:block}
+.tile b:not(.lg) img,.tile b.lg i{display:none}
+.tile b i{font-style:normal}
+.tile span{font-size:max(9px,calc(var(--ts)*.135));font-weight:500;line-height:1.15;max-width:100%;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.tile small{font-size:max(9px,calc(var(--ts)*.11));opacity:.85;margin-top:-2px}
 .edit .tile{outline:2px dashed #ffffff99;outline-offset:-6px;cursor:grab}
 .tile.dragging{opacity:.35}
 .tile.over{box-shadow:-6px 0 0 var(--acc)}
 .add{background:var(--card);color:var(--soft);border:2px dashed var(--line)}
-.add b{font-size:40px}
+.add b{font-size:calc(var(--ts)*.4)}
 .empty{color:var(--soft);padding:24px 0}
-#status{font-size:13px;color:var(--soft);margin-top:28px}
+#status{font-size:13px;color:var(--soft);margin-top:16px}
 #status i{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--soft);margin-right:6px}
 #status.ok i{background:#2f9e44}#status.warn i{background:var(--acc)}
 #sBtns{display:inline-flex;flex-wrap:wrap;gap:8px;margin-left:10px;vertical-align:middle}#sBtns .btn{height:36px;font-size:13px;padding:0 12px}
@@ -84,11 +92,10 @@ dialog textarea{height:160px;padding:10px;font:13px/1.4 ui-monospace,monospace}
       <button id="editBtn" class="btn" aria-pressed="false">Bewerken</button>
     </div>
   </div>
-  <nav id="tabs" role="tablist" aria-label="Thema's"></nav>
 </div></header>
 <main><div class="wrap">
   <div id="bar" class="bar" hidden></div>
-  <div id="grid" class="grid"></div>
+  <div id="grid"></div>
   <p id="status"><i></i><span>Laden…</span><span id="sBtns"></span></p>
   <p id="ver"></p>
 </div></main>
@@ -99,8 +106,9 @@ dialog textarea{height:160px;padding:10px;font:13px/1.4 ui-monospace,monospace}
     <label for="tName">Naam</label><input id="tName" required maxlength="40">
     <label for="tUrl">Adres</label><input id="tUrl" required inputmode="url" placeholder="bijv. nos.nl">
     <label for="tLbl">Letters op de tegel (leeg = automatisch)</label><input id="tLbl" maxlength="3">
+    <label for="tIco">Logo-adres (leeg = automatisch van de site)</label><input id="tIco" inputmode="url" placeholder="https://…/logo.png">
     <label>Kleur</label><div id="tCol" class="sw"></div>
-    <label for="tTheme">Thema</label><select id="tTheme"></select>
+    <label for="tTheme">Groep</label><select id="tTheme"></select>
     <p id="tErr" class="err"></p>
     <div class="row">
       <button type="button" id="tDel" class="btn warn grow">Verwijderen</button>
@@ -116,7 +124,7 @@ dialog textarea{height:160px;padding:10px;font:13px/1.4 ui-monospace,monospace}
 
 <dialog id="dTheme">
   <form id="fTheme">
-    <h2 id="dThemeT">Thema</h2>
+    <h2 id="dThemeT">Groep</h2>
     <label for="thName">Naam</label><input id="thName" required maxlength="30">
     <p id="thErr" class="err"></p>
     <div class="row">
@@ -174,7 +182,7 @@ const SAMPLE={v:1,themes:[
   {id:'c2',name:'Spotify',url:'https://open.spotify.com',color:'#2f8a3a'},
   {id:'c3',name:'NS',url:'https://www.ns.nl',color:'#a16207'},
   {id:'c4',name:'Funda',url:'https://www.funda.nl',color:'#6d28d9'}]}]};
-const LS='startpagina-state',LST='startpagina-tab';
+const LS='startpagina-state',LSI='startpagina-icons';
 const RESERVED=['settings','sidebar','customize','upgrade','downloads'];
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -184,45 +192,77 @@ const lsGet=k=>{try{return localStorage.getItem(k)}catch(e){return null}};
 const lsSet=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
 
 function valid(s){return s&&Array.isArray(s.themes)&&s.themes.length&&s.themes.every(t=>t&&typeof t.id==='string'&&typeof t.name==='string'&&Array.isArray(t.tiles))}
-function clean(s){return{v:1,themes:s.themes.map(t=>({id:String(t.id),name:String(t.name).slice(0,30),tiles:t.tiles.filter(x=>x&&/^https:\/\//.test(x.url)).map(x=>({id:String(x.id||uid()),name:String(x.name||'').slice(0,40),url:String(x.url),color:COLORS.includes(x.color)?x.color:COLORS[0],...(x.label?{label:String(x.label).slice(0,3)}:{})}))}))}}
+function clean(s){return{v:1,themes:s.themes.map(t=>({id:String(t.id),name:String(t.name).slice(0,30),tiles:t.tiles.filter(x=>x&&/^https:\/\//.test(x.url)).map(x=>({id:String(x.id||uid()),name:String(x.name||'').slice(0,40),url:String(x.url),color:COLORS.includes(x.color)?x.color:COLORS[0],...(x.label?{label:String(x.label).slice(0,3)}:{}),...(x.icon&&/^https:\/\//.test(x.icon)?{icon:String(x.icon)}:{})}))}))}}
 
-let state,isSample=false,edit=false,cur,undoState=null,toastT;
+let hashDone=false,state,isSample=false,edit=false,cur,undoState=null,toastT;
 const cached=lsGet(LS);
 try{const p=JSON.parse(cached);if(valid(p))state=clean(p)}catch(e){}
 if(!state){state=clone(SAMPLE);isSample=true}
 
 function slug(name){let b=name.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')||'thema';
  if(RESERVED.includes(b)||b.startsWith('comment-'))b+='-1';let id=b,i=2;while(state.themes.some(t=>t.id===id))id=b+'-'+i++;return id}
-function initials(t){if(t.label)return t.label;const w=t.name.trim().split(/\s+/).filter(Boolean);if(!w.length)return'?';return(w.length>1?w[0][0]+w[1][0]:w[0][0]).toUpperCase()}
+function initials(t){if(t.label)return t.label;const w=t.name.match(/[\p{L}\p{N}][^\s]*/gu)||[];const f=x=>x.match(/[\p{L}\p{N}]/u)[0];if(!w.length)return'?';return(w.length>1?f(w[0])+f(w[1]):f(w[0])).toUpperCase()}
 function host(u){try{return new URL(u).hostname.replace(/^www\./,'')}catch(e){return''}}
 function theme(){return state.themes.find(t=>t.id===cur)||state.themes[0]}
-function pickInitial(){const h=decodeURIComponent(location.hash.slice(1));cur=state.themes.some(t=>t.id===h)?h:(state.themes.some(t=>t.id===lsGet(LST))?lsGet(LST):state.themes[0].id)}
+
+/* ---------- logo's: rechtstreeks van de site zelf, geen externe dienst ---------- */
+/* Volgorde: eigen logo-adres, /apple-touch-icon.png, /favicon.ico, anders letters.
+   Per site wordt onthouden wat werkte (of dat niets werkte, 7 dagen), zodat er geen onnodige verzoeken zijn. */
+const ICO_TRY=['/apple-touch-icon.png','/favicon.ico'],ICO_RETRY=7*864e5;
+let icoMem={};try{icoMem=JSON.parse(lsGet(LSI))||{}}catch(e){}
+function origin(u){try{return new URL(u).origin}catch(e){return''}}
+function icoSrcs(x){const o=origin(x.url);return[...(x.icon?[x.icon]:[]),...(o?ICO_TRY.map(p=>o+p):[])]}
+function icoStart(x){const srcs=icoSrcs(x),m=icoMem[origin(x.url)];
+ if(x.icon)return 0;
+ if(m&&typeof m.i==='number'&&srcs[m.i])return m.i;
+ if(m&&m.none&&Date.now()-m.none<ICO_RETRY)return -1;
+ return srcs.length?0:-1}
+function icoHtml(x){const i=icoStart(x);if(i<0)return'';return`<img src="${esc(icoSrcs(x)[i])}" data-i="${i}" alt="" referrerpolicy="no-referrer" decoding="async" draggable="false">`}
+function icoSave(){lsSet(LSI,JSON.stringify(icoMem))}
+function tileById(id){for(const t of state.themes){const x=t.tiles.find(y=>y.id===id);if(x)return x}}
+document.addEventListener('load',e=>{const im=e.target;if(im.tagName!=='IMG'||!im.closest('.tile'))return;
+ if(im.naturalWidth<16){im.dispatchEvent(new Event('error'));return}
+ im.parentNode.classList.add('lg');const x=tileById(im.closest('.tile').dataset.id);
+ if(x&&!x.icon){icoMem[origin(x.url)]={i:+im.dataset.i};icoSave()}},true);
+document.addEventListener('error',e=>{const im=e.target;if(im.tagName!=='IMG'||!im.closest('.tile'))return;
+ const x=tileById(im.closest('.tile').dataset.id);if(!x)return;const srcs=icoSrcs(x),i=+im.dataset.i+1;
+ if(i<srcs.length){im.dataset.i=i;im.src=srcs[i];return}
+ im.remove();if(!x.icon&&navigator.onLine){icoMem[origin(x.url)]={none:Date.now()};icoSave()}},true);
+
+/* ---------- tegels zo groot mogelijk, zolang alles op het scherm past ---------- */
+const TS_MIN=48,TS_MAX=120;
+function fit(){const r=document.documentElement;
+ const fits=n=>{r.style.setProperty('--ts',n+'px');return r.scrollHeight<=innerHeight+1};
+ if(fits(TS_MAX))return;let lo=TS_MIN,hi=TS_MAX;
+ while(hi-lo>2){const m=(lo+hi)>>1;if(fits(m))lo=m;else hi=m}
+ r.style.setProperty('--ts',lo+'px')}
+let fitT;addEventListener('resize',()=>{clearTimeout(fitT);fitT=setTimeout(fit,100)});
 
 /* ---------- render ---------- */
+function tileHtml(x,inEdit){const inner=`<b>${icoHtml(x)}<i>${esc(initials(x))}</i></b><span>${esc(x.name)}</span>`;
+ return inEdit?`<button class="tile" draggable="true" data-tile="${esc(x.id)}" data-id="${esc(x.id)}" style="background:${x.color}">${inner}</button>`
+  :`<a class="tile" data-id="${esc(x.id)}" href="${esc(x.url)}" target="_blank" rel="noopener" title="${esc(x.name)} – ${esc(x.url)}" style="background:${x.color}">${inner}${x._t?`<small>${esc(x._t)}</small>`:''}</a>`}
 function render(){
- if(!state.themes.some(t=>t.id===cur))cur=state.themes[0].id;
  const q=$('#q').value.trim().toLowerCase();
- $('#tabs').innerHTML=state.themes.map(t=>`<button role="tab" data-tab="${esc(t.id)}" aria-selected="${!q&&t.id===cur}">${esc(t.name)}</button>`).join('')+(edit?'<button data-newtheme>+ Thema</button>':'');
  document.body.classList.toggle('edit',edit);
  const bar=$('#bar');
- let tiles;
  if(q){
-  tiles=state.themes.flatMap(t=>t.tiles.filter(x=>(x.name+' '+x.url).toLowerCase().includes(q)).map(x=>({...x,_t:t.name})));
+  const tiles=state.themes.flatMap(t=>t.tiles.filter(x=>(x.name+' '+x.url).toLowerCase().includes(q)).map(x=>({...x,_t:t.name})));
   bar.hidden=false;bar.innerHTML=`${tiles.length} ${tiles.length===1?'resultaat':'resultaten'} voor “${esc(q)}” · Enter opent de eerste`;
+  $('#grid').innerHTML=`<div class="grid">${tiles.map(x=>tileHtml(x,false)).join('')}</div>`+(tiles.length?'':'<p class="empty">Niets gevonden.</p>');
  }else{
-  const t=theme();tiles=t.tiles;
   bar.hidden=!edit&&!isSample;
-  bar.innerHTML=edit?`<button class="btn" data-rename>Thema “${esc(t.name)}” wijzigen</button><button class="btn" data-tmove="-1" title="Thema naar links">◀</button><button class="btn" data-tmove="1" title="Thema naar rechts">▶</button><button class="btn" data-backup>Back-up</button><span>Sleep tegels om de volgorde te wijzigen, of sleep ze naar een ander thema.</span>`
+  bar.innerHTML=edit?`<button class="btn" data-newtheme>+ Groep</button><button class="btn" data-backup>Back-up</button><span>Sleep tegels om de volgorde te wijzigen, ook naar een andere groep.</span>`
    :'Dit zijn voorbeeldtegels. Kies Bewerken om je eigen links toe te voegen.';
+  $('#grid').innerHTML=state.themes.map((t,i)=>`<section data-theme="${esc(t.id)}"><h2>${esc(t.name)}${edit?`<button class="btn" data-rename>Wijzigen</button><button class="btn" data-tmove="-1" title="Groep omhoog"${i?'':' disabled'}>▲</button><button class="btn" data-tmove="1" title="Groep omlaag"${i<state.themes.length-1?'':' disabled'}>▼</button>`:''}</h2>`
+   +`<div class="grid">${t.tiles.map(x=>tileHtml(x,edit)).join('')}${edit?'<button class="tile add" data-newtile><b>+</b><span>Tegel toevoegen</span></button>':''}</div>`
+   +(!t.tiles.length&&!edit?'<p class="empty">Nog geen tegels in deze groep.</p>':'')+`</section>`).join('');
  }
- const html=tiles.map(x=>edit&&!q
-  ?`<button class="tile" draggable="true" data-tile="${esc(x.id)}" style="background:${x.color}"><b>${esc(initials(x))}</b><span>${esc(x.name)}</span></button>`
-  :`<a class="tile" href="${esc(x.url)}" target="_blank" rel="noopener" title="${esc(x.url)}" style="background:${x.color}"><b>${esc(initials(x))}</b><span>${esc(x.name)}</span>${x._t?`<small>${esc(x._t)}</small>`:''}</a>`).join('');
- $('#grid').innerHTML=html+(edit&&!q?'<button class="tile add" data-newtile><b>+</b><span>Tegel toevoegen</span></button>':'')+(!tiles.length&&!edit?`<p class="empty">${q?'Niets gevonden.':'Nog geen tegels in dit thema. Kies Bewerken om er een toe te voegen.'}</p>`:'');
+ fit();
 }
 
 /* ---------- opslaan en synchroniseren via links.json ---------- */
-const APP_VERSION='1.1.0';
+const APP_VERSION='1.2.0';
 const LSB='startpagina-base',LSD='startpagina-dirty';
 const REPO=location.hostname.endsWith('.github.io')&&location.pathname.split('/')[1]?location.hostname.split('.')[0]+'/'+location.pathname.split('/')[1]:'Tuguntke/signpost';
 let dirty=lsGet(LSD)==='1',remoteJson; /* undefined = laden, false = niet bereikbaar, tekst = inhoud */
@@ -242,7 +282,7 @@ function commit(prev){
  dirty=typeof remoteJson==='string'?s!==remoteJson:true;lsSet(LSD,dirty?'1':'');
  render();showStatus();
 }
-function adopt(){state=JSON.parse(remoteJson);isSample=false;if(!state.themes.some(t=>t.id===cur))pickInitial();dirty=false;lsSet(LS,remoteJson);lsSet(LSB,fnv(remoteJson));lsSet(LSD,'');if(!document.querySelector('dialog[open]'))render();showStatus()}
+function adopt(){state=JSON.parse(remoteJson);isSample=false;dirty=false;lsSet(LS,remoteJson);lsSet(LSB,fnv(remoteJson));lsSet(LSD,'');if(!document.querySelector('dialog[open]'))render();if(!hashDone)toHash();showStatus()}
 async function loadRemote(){
  try{
   const r=await fetch('links.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw 0;
@@ -268,7 +308,7 @@ let editId=null,editColor=COLORS[0];
 function openTile(id){
  editId=id;const t=theme();const x=id?t.tiles.find(y=>y.id===id):null;
  $('#dTileT').textContent=x?'Tegel wijzigen':'Nieuwe tegel';
- $('#tName').value=x?x.name:'';nameAuto=!x;$('#tUrl').value=x?x.url:'';$('#tLbl').value=x&&x.label?x.label:'';
+ $('#tName').value=x?x.name:'';nameAuto=!x;$('#tUrl').value=x?x.url:'';$('#tLbl').value=x&&x.label?x.label:'';$('#tIco').value=x&&x.icon?x.icon:'';
  editColor=x?x.color:COLORS[t.tiles.length%COLORS.length];drawSw();
  $('#tTheme').innerHTML=state.themes.map(th=>`<option value="${esc(th.id)}"${th.id===t.id?' selected':''}>${esc(th.name)}</option>`).join('');
  $('#tDel').hidden=$('#tUp').hidden=$('#tDown').hidden=!x;
@@ -285,12 +325,14 @@ $('#fTile').onsubmit=e=>{
  if(!url){$('#tErr').textContent='Dit adres klopt niet. Gebruik een webadres zoals nos.nl of https://nos.nl.';return}
  if(!name){$('#tErr').textContent='Geef de tegel een naam.';return}
  const lbl=$('#tLbl').value.trim();const to=$('#tTheme').value;
+ const icoIn=$('#tIco').value.trim(),ico=icoIn?normUrl(icoIn):'';
+ if(icoIn&&!ico){$('#tErr').textContent='Het logo-adres klopt niet. Gebruik een https-adres van een afbeelding.';return}
  change(()=>{
   const src=theme();let x=editId?src.tiles.find(y=>y.id===editId):null;
   const data={name,url,color:editColor};
-  if(x){Object.assign(x,data);if(lbl)x.label=lbl;else delete x.label;
+  if(x){Object.assign(x,data);if(lbl)x.label=lbl;else delete x.label;if(ico)x.icon=ico;else delete x.icon;
    if(to!==src.id){src.tiles=src.tiles.filter(y=>y!==x);state.themes.find(t=>t.id===to).tiles.push(x)}}
-  else{x={id:uid(),...data};if(lbl)x.label=lbl;state.themes.find(t=>t.id===to).tiles.push(x)}
+  else{x={id:uid(),...data};if(lbl)x.label=lbl;if(ico)x.icon=ico;state.themes.find(t=>t.id===to).tiles.push(x)}
  });
  $('#dTile').close();
 };
@@ -300,47 +342,48 @@ $('#tUp').onclick=()=>moveTile(-1);$('#tDown').onclick=()=>moveTile(1);
 
 /* ---------- thema-dialoog ---------- */
 let themeNew=false,delArmed=false;
-function openTheme(isNew){themeNew=isNew;delArmed=false;$('#dThemeT').textContent=isNew?'Nieuw thema':'Thema wijzigen';$('#thName').value=isNew?'':theme().name;
+function openTheme(isNew){themeNew=isNew;delArmed=false;$('#dThemeT').textContent=isNew?'Nieuwe groep':'Groep wijzigen';$('#thName').value=isNew?'':theme().name;
  $('#thDel').hidden=isNew||state.themes.length<2;$('#thDel').textContent='Verwijderen';$('#thErr').textContent='';$('#dTheme').showModal();$('#thName').focus()}
-$('#fTheme').onsubmit=e=>{e.preventDefault();const n=$('#thName').value.trim();if(!n){$('#thErr').textContent='Geef het thema een naam.';return}
- if(themeNew){const id=slug(n);change(()=>state.themes.push({id,name:n,tiles:[]}));go(id)}else change(()=>{theme().name=n});$('#dTheme').close()};
+$('#fTheme').onsubmit=e=>{e.preventDefault();const n=$('#thName').value.trim();if(!n){$('#thErr').textContent='Geef de groep een naam.';return}
+ if(themeNew){const id=slug(n);change(()=>state.themes.push({id,name:n,tiles:[]}));scrollTo(0,document.body.scrollHeight)}else change(()=>{theme().name=n});$('#dTheme').close()};
 $('#thDel').onclick=()=>{const t=theme();if(!delArmed&&t.tiles.length){delArmed=true;$('#thDel').textContent=`Ook ${t.tiles.length} tegel${t.tiles.length>1?'s':''} weg? Klik nogmaals`;return}
- change(()=>{state.themes=state.themes.filter(x=>x.id!==t.id)},`Thema “${t.name}” verwijderd`);$('#dTheme').close();go(state.themes[0].id)};
+ change(()=>{state.themes=state.themes.filter(x=>x.id!==t.id)},`Groep “${t.name}” verwijderd`);$('#dTheme').close()};
 
 /* ---------- back-up ---------- */
 function openBackup(){$('#bTxt').value=JSON.stringify(state,null,1);$('#bErr').textContent='';$('#dBack').showModal()}
 $('#bCopy').onclick=async()=>{try{await navigator.clipboard.writeText($('#bTxt').value);$('#bErr').textContent='Gekopieerd.'}catch(e){$('#bTxt').select();$('#bErr').textContent='Kopiëren werd geweigerd; de tekst is geselecteerd, kopieer hem met Ctrl+C.'}};
-$('#bLoad').onclick=()=>{try{const p=JSON.parse($('#bTxt').value);if(!valid(p))throw 0;change(()=>{state=clean(p)},'Back-up teruggezet');$('#dBack').close();go(state.themes[0].id)}catch(e){$('#bErr').textContent='Dit is geen geldige back-up.'}};
+$('#bLoad').onclick=()=>{try{const p=JSON.parse($('#bTxt').value);if(!valid(p))throw 0;change(()=>{state=clean(p)},'Back-up teruggezet');$('#dBack').close()}catch(e){$('#bErr').textContent='Dit is geen geldige back-up.'}};
 
 /* ---------- navigatie en events ---------- */
-function go(id){cur=id;lsSet(LST,id);if(location.hash.slice(1)!==id){try{location.hash=id}catch(e){}}render()}
-addEventListener('hashchange',()=>{const h=decodeURIComponent(location.hash.slice(1));if(h!==cur&&state.themes.some(t=>t.id===h)){cur=h;lsSet(LST,h);render()}});
+function toHash(){if(isSample)return;hashDone=true;const h=decodeURIComponent(location.hash.slice(1));const el=h&&document.querySelector(`section[data-theme="${CSS.escape(h)}"]`);if(el)el.scrollIntoView()}
+addEventListener('hashchange',toHash);
 document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>b.closest('dialog').close());
 $('#editBtn').onclick=()=>{edit=!edit;$('#editBtn').classList.toggle('on',edit);$('#editBtn').setAttribute('aria-pressed',edit);$('#editBtn').textContent=edit?'Klaar':'Bewerken';render()};
-$('#tabs').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.newtheme!==undefined)return openTheme(true);$('#q').value='';go(b.dataset.tab)};
 $('#bar').onclick=e=>{const b=e.target.closest('button');if(!b)return;
- if(b.dataset.rename!==undefined)openTheme(false);
- else if(b.dataset.backup!==undefined)openBackup();
+ if(b.dataset.newtheme!==undefined)openTheme(true);
+ else if(b.dataset.backup!==undefined)openBackup()};
+$('#grid').onclick=e=>{if(!edit||$('#q').value.trim())return;const b=e.target.closest('button');if(!b)return;const sec=b.closest('section');if(!sec)return;cur=sec.dataset.theme;
+ if(b.dataset.newtile!==undefined)openTile(null);
+ else if(b.dataset.tile)openTile(b.dataset.tile);
+ else if(b.dataset.rename!==undefined)openTheme(false);
  else if(b.dataset.tmove){const i=state.themes.findIndex(t=>t.id===cur),j=i+ +b.dataset.tmove;if(j>=0&&j<state.themes.length)change(()=>{const [t]=state.themes.splice(i,1);state.themes.splice(j,0,t)})}};
-$('#grid').onclick=e=>{if(!edit||$('#q').value.trim())return;const b=e.target.closest('button');if(!b)return;if(b.dataset.newtile!==undefined)openTile(null);else if(b.dataset.tile)openTile(b.dataset.tile)};
 $('#q').addEventListener('input',render);
 $('#q').addEventListener('keydown',e=>{if(e.key==='Enter'){const a=$('#grid a.tile');if(a)a.click()}else if(e.key==='Escape'){$('#q').value='';render()}});
 addEventListener('keydown',e=>{if(e.key==='/'&&!/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)&&!document.querySelector('dialog[open]')){e.preventDefault();$('#q').focus()}});
 
-/* slepen */
+/* slepen, ook naar een andere groep */
 let dragId=null;
+const clearDrag=()=>document.querySelectorAll('.over,.drop').forEach(x=>x.classList.remove('over','drop'));
 $('#grid').addEventListener('dragstart',e=>{const t=e.target.closest('[data-tile]');if(!t)return;dragId=t.dataset.tile;t.classList.add('dragging');e.dataTransfer.effectAllowed='move';try{e.dataTransfer.setData('text/plain',dragId)}catch(_){}});
-$('#grid').addEventListener('dragend',()=>{dragId=null;document.querySelectorAll('.dragging,.over,.drop').forEach(x=>x.classList.remove('dragging','over','drop'))});
-$('#grid').addEventListener('dragover',e=>{if(!dragId)return;const t=e.target.closest('[data-tile],[data-newtile]');if(!t)return;e.preventDefault();document.querySelectorAll('.over').forEach(x=>x.classList.remove('over'));if(t.dataset.tile!==dragId)t.classList.add('over')});
-$('#grid').addEventListener('drop',e=>{if(!dragId)return;e.preventDefault();const t=e.target.closest('[data-tile],[data-newtile]');if(!t||t.dataset.tile===dragId)return;const th=theme();const id=dragId;
- change(()=>{const i=th.tiles.findIndex(x=>x.id===id);const [x]=th.tiles.splice(i,1);let j=t.dataset.tile?th.tiles.findIndex(y=>y.id===t.dataset.tile):th.tiles.length;th.tiles.splice(j,0,x)})});
-$('#tabs').addEventListener('dragover',e=>{if(!dragId)return;const b=e.target.closest('[data-tab]');if(!b||b.dataset.tab===cur)return;e.preventDefault();document.querySelectorAll('.drop').forEach(x=>x.classList.remove('drop'));b.classList.add('drop')});
-$('#tabs').addEventListener('dragleave',e=>{const b=e.target.closest('[data-tab]');if(b)b.classList.remove('drop')});
-$('#tabs').addEventListener('drop',e=>{if(!dragId)return;const b=e.target.closest('[data-tab]');if(!b||b.dataset.tab===cur)return;e.preventDefault();const src=theme(),dst=state.themes.find(t=>t.id===b.dataset.tab),id=dragId,x=src.tiles.find(y=>y.id===id);
- change(()=>{src.tiles=src.tiles.filter(y=>y.id!==id);dst.tiles.push(x)},`“${x.name}” verplaatst naar ${dst.name}`)});
+$('#grid').addEventListener('dragend',()=>{dragId=null;document.querySelectorAll('.dragging').forEach(x=>x.classList.remove('dragging'));clearDrag()});
+$('#grid').addEventListener('dragover',e=>{if(!dragId)return;const sec=e.target.closest('section');if(!sec)return;e.preventDefault();clearDrag();
+ const t=e.target.closest('[data-tile]');if(t&&t.dataset.tile!==dragId)t.classList.add('over');else if(!t)sec.classList.add('drop')});
+$('#grid').addEventListener('drop',e=>{if(!dragId)return;const sec=e.target.closest('section');if(!sec)return;e.preventDefault();const t=e.target.closest('[data-tile]');if(t&&t.dataset.tile===dragId)return;
+ const id=dragId,src=state.themes.find(th=>th.tiles.some(x=>x.id===id)),dst=state.themes.find(th=>th.id===sec.dataset.theme);if(!src||!dst)return;
+ change(()=>{const i=src.tiles.findIndex(x=>x.id===id);const [x]=src.tiles.splice(i,1);const j=t?dst.tiles.findIndex(y=>y.id===t.dataset.tile):dst.tiles.length;dst.tiles.splice(j<0?dst.tiles.length:j,0,x)},src!==dst?`Verplaatst naar ${dst.name}`:'')});
 
 $('#ver').textContent='Versie '+APP_VERSION;
-pickInitial();render();showStatus();loadRemote();
+render();toHash();showStatus();loadRemote();
 if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
 }
 </script>
