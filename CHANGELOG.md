@@ -1,5 +1,17 @@
 # Wijzigingen
 
+## 1.2.0 – 2026-12-13
+
+### Gewijzigd
+- Geen tabbladen meer: alle groepen staan op één pagina, met een kopje per groep. Kleine groepen staan naast elkaar.
+- Tegels passen zich in grootte aan, van 120 tot 48 pixels, zodat alles zo veel mogelijk op één scherm past.
+- Een groep verplaats je met ▲ en ▼ bij het kopje (in Bewerken). Slepen naar een andere groep kan rechtstreeks.
+- Letters op tegels slaan leestekens over ("Vergader-App (MemoMax)" wordt VM in plaats van V().
+
+### Toegevoegd
+- Logo per tegel, rechtstreeks van de site (`/apple-touch-icon.png`, daarna `/favicon.ico`), met letters als terugval. Geen externe logodienst.
+- Optioneel eigen logo-adres per tegel (`icon` in `links.json`).
+
 ## 1.1.0 – 2026-12-13
 
 ### Gewijzigd
