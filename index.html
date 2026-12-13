@@ -222,7 +222,7 @@ function render(){
 }
 
 /* ---------- opslaan en synchroniseren via links.json ---------- */
-const APP_VERSION='1.0.0';
+const APP_VERSION='1.1.0';
 const LSB='startpagina-base',LSD='startpagina-dirty';
 const REPO=location.hostname.endsWith('.github.io')&&location.pathname.split('/')[1]?location.hostname.split('.')[0]+'/'+location.pathname.split('/')[1]:'Tuguntke/startpagina';
 let dirty=lsGet(LSD)==='1',remoteJson; /* undefined = laden, false = niet bereikbaar, tekst = inhoud */
@@ -242,7 +242,7 @@ function commit(prev){
  dirty=typeof remoteJson==='string'?s!==remoteJson:true;lsSet(LSD,dirty?'1':'');
  render();showStatus();
 }
-function adopt(){state=JSON.parse(remoteJson);isSample=false;dirty=false;lsSet(LS,remoteJson);lsSet(LSB,fnv(remoteJson));lsSet(LSD,'');if(!document.querySelector('dialog[open]'))render();showStatus()}
+function adopt(){state=JSON.parse(remoteJson);isSample=false;if(!state.themes.some(t=>t.id===cur))pickInitial();dirty=false;lsSet(LS,remoteJson);lsSet(LSB,fnv(remoteJson));lsSet(LSD,'');if(!document.querySelector('dialog[open]'))render();showStatus()}
 async function loadRemote(){
  try{
   const r=await fetch('links.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw 0;

@@ -2,104 +2,248 @@
  "v": 1,
  "themes": [
   {
-   "id": "dagelijks",
-   "name": "Dagelijks",
+   "id": "ai-assistenten",
+   "name": "AI-assistenten",
    "tiles": [
     {
-     "id": "a1",
-     "name": "NOS",
-     "url": "https://nos.nl",
-     "color": "#b91c1c"
-    },
-    {
-     "id": "a2",
-     "name": "Buienradar",
-     "url": "https://www.buienradar.nl",
-     "color": "#1f6fb2"
-    },
-    {
-     "id": "a3",
-     "name": "Gmail",
-     "url": "https://mail.google.com",
-     "color": "#c2410c"
-    },
-    {
-     "id": "a4",
-     "name": "Google Agenda",
-     "url": "https://calendar.google.com",
-     "color": "#0e7490"
-    },
-    {
-     "id": "a5",
-     "name": "Google Drive",
-     "url": "https://drive.google.com",
-     "color": "#2f8a3a"
-    },
-    {
-     "id": "a6",
-     "name": "YouTube",
-     "url": "https://www.youtube.com",
-     "color": "#b91c1c"
-    }
-   ]
-  },
-  {
-   "id": "werk",
-   "name": "Werk",
-   "tiles": [
-    {
-     "id": "b1",
+     "id": "t1",
      "name": "Claude",
-     "url": "https://claude.ai",
-     "color": "#c2410c"
-    },
-    {
-     "id": "b2",
-     "name": "GitHub",
-     "url": "https://github.com",
-     "color": "#374151"
-    },
-    {
-     "id": "b3",
-     "name": "Google Docs",
-     "url": "https://docs.google.com",
+     "url": "https://claude.ai/",
      "color": "#1f6fb2"
     },
     {
-     "id": "b4",
-     "name": "LinkedIn",
-     "url": "https://www.linkedin.com",
+     "id": "t2",
+     "name": "Gemini",
+     "url": "https://gemini.google.com/",
      "color": "#0e7490"
-    }
-   ]
-  },
-  {
-   "id": "vrije-tijd",
-   "name": "Vrije tijd",
-   "tiles": [
-    {
-     "id": "c1",
-     "name": "Strava",
-     "url": "https://www.strava.com",
-     "color": "#c2410c"
     },
     {
-     "id": "c2",
-     "name": "Spotify",
-     "url": "https://open.spotify.com",
+     "id": "t3",
+     "name": "ChatGPT",
+     "url": "https://chatgpt.com/",
+     "color": "#0f8a7e"
+    },
+    {
+     "id": "t4",
+     "name": "Perplexity",
+     "url": "https://www.perplexity.ai/",
      "color": "#2f8a3a"
     },
     {
-     "id": "c3",
-     "name": "NS",
-     "url": "https://www.ns.nl",
+     "id": "t5",
+     "name": "AI Chat HvA",
+     "url": "https://aichat.hva.nl/",
      "color": "#a16207"
     },
     {
-     "id": "c4",
-     "name": "Funda",
-     "url": "https://www.funda.nl",
-     "color": "#6d28d9"
+     "id": "t6",
+     "name": "Mistral",
+     "url": "https://console.mistral.ai/home",
+     "color": "#c2410c"
+    },
+    {
+     "id": "t7",
+     "name": "Glean",
+     "url": "https://www.glean.com/",
+     "color": "#b91c1c"
+    }
+   ]
+  },
+  {
+   "id": "kennis-en-onderzoek",
+   "name": "Kennis & onderzoek",
+   "tiles": [
+    {
+     "id": "t8",
+     "name": "NotebookLM",
+     "url": "https://notebooklm.google.com/",
+     "color": "#1f6fb2"
+    },
+    {
+     "id": "t9",
+     "name": "CE AI-Toolkit",
+     "url": "https://hva-ai-toolkit-tp29zyg.gamma.site/",
+     "color": "#0e7490"
+    },
+    {
+     "id": "t10",
+     "name": "AI voor Docenten",
+     "url": "https://aivoordocenten.nl/",
+     "color": "#0f8a7e"
+    },
+    {
+     "id": "t11",
+     "name": "AI Report",
+     "url": "https://www.aireport.nl/",
+     "color": "#2f8a3a"
+    },
+    {
+     "id": "t12",
+     "name": "RankmyAI",
+     "url": "https://www.rankmyai.com/",
+     "color": "#a16207"
+    }
+   ]
+  },
+  {
+   "id": "spraak-en-audio",
+   "name": "Spraak & audio",
+   "tiles": [
+    {
+     "id": "t13",
+     "name": "ElevenLabs",
+     "url": "https://elevenlabs.io/app/home",
+     "color": "#1f6fb2"
+    },
+    {
+     "id": "t14",
+     "name": "Good Tape",
+     "url": "https://app.goodtape.io/tapes/new",
+     "color": "#0e7490"
+    },
+    {
+     "id": "t15",
+     "name": "AssemblyAI",
+     "url": "https://www.assemblyai.com/dashboard/home",
+     "color": "#0f8a7e"
+    }
+   ]
+  },
+  {
+   "id": "bouwen-en-code",
+   "name": "Bouwen & code",
+   "tiles": [
+    {
+     "id": "t16",
+     "name": "Cursor",
+     "url": "https://cursor.com/",
+     "color": "#1f6fb2"
+    },
+    {
+     "id": "t17",
+     "name": "Google Antigravity",
+     "url": "https://antigravity.google/",
+     "color": "#0e7490"
+    },
+    {
+     "id": "t18",
+     "name": "Lovable",
+     "url": "https://lovable.dev/",
+     "color": "#0f8a7e"
+    },
+    {
+     "id": "t19",
+     "name": "Framer",
+     "url": "https://framer.com/",
+     "color": "#2f8a3a"
+    },
+    {
+     "id": "t20",
+     "name": "Glide · Create Apps",
+     "url": "https://go.glideapps.com/o/0",
+     "color": "#a16207"
+    },
+    {
+     "id": "t22",
+     "name": "GitHub",
+     "url": "https://github.com/",
+     "color": "#b91c1c"
+    },
+    {
+     "id": "t23",
+     "name": "Replicate",
+     "url": "https://replicate.com/",
+     "color": "#a21caf"
+    }
+   ]
+  },
+  {
+   "id": "ontwerp-en-beeld",
+   "name": "Ontwerp & beeld",
+   "tiles": [
+    {
+     "id": "t24",
+     "name": "Canva",
+     "url": "https://www.canva.com/",
+     "color": "#1f6fb2"
+    },
+    {
+     "id": "t25",
+     "name": "Venngage",
+     "url": "https://venngage.com/",
+     "color": "#0e7490"
+    },
+    {
+     "id": "t26",
+     "name": "Pika",
+     "url": "https://pika.art/",
+     "color": "#0f8a7e"
+    }
+   ]
+  },
+  {
+   "id": "automatisering-en-beheer",
+   "name": "Automatisering & beheer",
+   "tiles": [
+    {
+     "id": "t27",
+     "name": "n8n",
+     "url": "https://n8n.io/",
+     "color": "#1f6fb2"
+    },
+    {
+     "id": "t28",
+     "name": "Cloudflare",
+     "url": "https://dash.cloudflare.com/",
+     "color": "#0e7490"
+    },
+    {
+     "id": "t29",
+     "name": "Bitwarden",
+     "url": "https://vault.bitwarden.eu/",
+     "color": "#0f8a7e"
+    },
+    {
+     "id": "t30",
+     "name": "Shortwave",
+     "url": "https://www.shortwave.com/",
+     "color": "#2f8a3a"
+    },
+    {
+     "id": "t31",
+     "name": "Link",
+     "url": "https://link.com/nl",
+     "color": "#a16207"
+    }
+   ]
+  },
+  {
+   "id": "eigen-apps-en-links",
+   "name": "Eigen apps & links",
+   "tiles": [
+    {
+     "id": "t32",
+     "name": "Vergader-App (MemoMax)",
+     "url": "https://vergader-app.pages.dev/",
+     "color": "#1f6fb2"
+    },
+    {
+     "id": "t33",
+     "name": "eGym → Garmin",
+     "url": "https://tuguntke.github.io/egym2garmin/",
+     "color": "#0e7490"
+    },
+    {
+     "id": "t34",
+     "name": "Garmin Connect: Import Data",
+     "url": "https://connect.garmin.com/app/import-data",
+     "color": "#0f8a7e"
+    },
+    {
+     "id": "t35",
+     "name": "Afspraak plannen met Michael Tuguntke",
+     "url": "https://script.google.com/macros/s/AKfycbzEN1j3WmosyKCxlzf_hTj8omfIp6TxlTdTN1EdK98KGaZZm1YIU0KBxL7BcZKNXNSV/exec",
+     "color": "#2f8a3a"
     }
    ]
   }

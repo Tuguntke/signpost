@@ -7,7 +7,7 @@ Een persoonlijke startpagina met tegels per thema, vergelijkbaar met Symbaloo, m
 
 ## Wat het doet
 
-1. Bovenaan staan tabbladen per thema (bijvoorbeeld *Dagelijks*, *Werk*, *Vrije tijd*).
+1. Bovenaan staan tabbladen per thema (bijvoorbeeld *AI-assistenten*, *Bouwen & code*).
 2. Elk thema heeft gekleurde tegels. Een klik opent de site in een nieuw tabblad.
 3. Het zoekveld zoekt in de tegels van alle thema's. Met `/` spring je naar het zoekveld, Enter opent het eerste resultaat.
 4. Onder **Bewerken** voeg je tegels en thema's toe, wijzig je ze of verwijder je ze. Je kiest een kleur, sleept tegels in een andere volgorde of naar een ander thema, en kunt een verwijdering ongedaan maken.
@@ -34,7 +34,7 @@ GitHub Pages werkt bij een gratis GitHub-account alleen voor **openbare** repo's
 ## Instellen als startpagina in Chrome
 
 **Instellingen** → **Bij opstarten** → **Specifieke pagina of reeks pagina's openen** → **Een nieuwe pagina toevoegen** → `https://tuguntke.github.io/startpagina/`.
-Een thema direct openen kan met het thema achter een `#`, bijvoorbeeld `…/startpagina/#werk`.
+Een thema direct openen kan met het thema achter een `#`, bijvoorbeeld `…/startpagina/#ai-assistenten`.
 
 ## Op je telefoon installeren
 

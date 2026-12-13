@@ -1,5 +1,13 @@
 # Wijzigingen
 
+## 1.1.0 – 2026-12-13
+
+### Gewijzigd
+- `links.json`: voorbeeldtegels vervangen door 34 eigen AI-links (uit de Symbaloo-webmix "AI", zonder account-ID's), verdeeld over 7 thema's.
+
+### Opgelost
+- Bij het eerste bezoek (of als het open thema niet meer bestaat) werkte een thema-adres als `#bouwen-en-code` niet, omdat het thema werd gekozen vóór `links.json` was geladen.
+
 ## 1.0.0 – 2026-12-13
 
 ### Toegevoegd
