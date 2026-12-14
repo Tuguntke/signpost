@@ -32,12 +32,13 @@ Voor tegels zonder eigen logo haalt de pagina het logo rechtstreeks bij de site 
 
 - Het bestand **`links.json`** in deze repo is de gedeelde versie. Elk apparaat dat de pagina opent, laadt dit bestand.
 - Een wijziging die je in de pagina maakt, staat eerst **alleen op dat apparaat** (in de browser, `localStorage`). Onderaan zie je dan *Je wijzigingen staan alleen op dit apparaat*.
-- Om een wijziging op al je apparaten te krijgen: kies **Op al je apparaten zetten** → **Kopiëren** → open `links.json` op GitHub (potloodje, ingelogd) → selecteer alles, plak en kies **Commit changes**. Na een paar minuten is de nieuwe versie overal te zien.
+- **Automatisch opslaan (aanbevolen)**: geef elk apparaat één keer een GitHub-sleutel via **Bewerken → Automatisch opslaan**. Daarna gaat elke wijziging na anderhalve seconde vanzelf naar `links.json` (een commit op `main`), en leest dat apparaat `links.json` rechtstreeks via de GitHub-API, dus zonder de vertraging van GitHub Pages. Maak de sleutel op github.com → *Settings → Developer settings → Fine-grained tokens* (of de link in het venster): alleen repo `signpost`, alleen **Contents: Read and write**, met een vervaldatum. Maak hem op de telefoon zelf aan, dan hoef je niets tussen apparaten over te zetten. Zijn op twee apparaten tegelijk wijzigingen gemaakt, dan vraagt de pagina welke versie je wilt houden. Een verlopen of ingetrokken sleutel wordt gemeld; de pagina valt dan terug op `links.json` van GitHub Pages. **Ontkoppelen** wist de sleutel uit de browser; intrekken doe je op GitHub.
+- Zonder sleutel: kies **Op al je apparaten zetten** → **Kopiëren** → open `links.json` op GitHub (potloodje, ingelogd) → selecteer alles, plak en kies **Commit changes**. Na een paar minuten is de nieuwe versie overal te zien.
 - Je kunt `links.json` ook rechtstreeks op GitHub bewerken. Apparaten zonder eigen lokale wijzigingen nemen de nieuwe versie vanzelf over.
 - Heeft een apparaat eigen wijzigingen terwijl `links.json` intussen is veranderd, dan meldt de pagina dat. Je kiest dan zelf: jouw versie op GitHub zetten, of **Gebruik versie van GitHub**.
 - **Back-up** (onder Bewerken) geeft al je tegels als tekst om te kopiëren of terug te zetten. Daarmee neem je ook tegels over uit de eerdere versie op claude.ai.
 
-**Privacy**: de pagina zelf stuurt niets naar een server en laadt geen lettertypen of scripts van andere sites. Voor de logo's vraagt de browser bij elke site in je lijst één afbeelding op, zonder te vermelden waar het verzoek vandaan komt (no-referrer). Die site ziet dan wel je IP-adres. Wel zijn de repo en `links.json` openbaar: iedereen kan je tegels lezen. Zet er dus geen geheime links in (bijvoorbeeld links met een toegangscode).
+**Privacy**: de pagina zelf stuurt niets naar een server (behalve, als je automatisch opslaan aanzet, je tegels en de sleutel naar api.github.com) en laadt geen lettertypen of scripts van andere sites. Voor de logo's vraagt de browser bij elke site in je lijst één afbeelding op, zonder te vermelden waar het verzoek vandaan komt (no-referrer). Die site ziet dan wel je IP-adres. Wel zijn de repo en `links.json` openbaar: iedereen kan je tegels lezen. Zet er dus geen geheime links in (bijvoorbeeld links met een toegangscode).
 
 ## GitHub Pages aanzetten (eenmalig)
 
@@ -61,7 +62,8 @@ Naar een tabblad of groep springen kan met de naam achter een `#`, bijvoorbeeld 
 
 - Niet elke site heeft een logo op de standaardplek. Dan staan er letters, of je vult zelf een logo-adres in.
 - Logo's worden niet offline bewaard door de pagina, alleen door de gewone browsercache.
-- Synchroniseren gaat via `links.json` op GitHub, dus met een paar handelingen en niet automatisch. Een automatische koppeling met bijvoorbeeld Google Drive vraagt een login en een eigen Google-sleutel.
+- Zonder GitHub-sleutel gaat synchroniseren met kopiëren en plakken. Met sleutel automatisch, maar de sleutel geeft schrijfrechten op de hele repo `signpost` (GitHub kan het niet tot één bestand beperken). Wie de sleutel uit je browser haalt, kan dus ook `index.html` wijzigen. Gebruik daarom alleen *Contents* en een vervaldatum, en trek een sleutel in als een apparaat kwijt is.
+- Lokale tegels worden niet gesynchroniseerd: die gaan nooit naar GitHub.
 - Na een commit duurt het een paar minuten voordat GitHub Pages de nieuwe `links.json` toont.
 
 ## Techniek

@@ -194,6 +194,7 @@ dialog input,dialog select,dialog textarea{border-radius:var(--radius);backgroun
 
 <dialog id="dPub">
   <h2>Op al je apparaten zetten</h2>
+  <p class="hint">Geen zin in kopiëren en plakken? <button type="button" class="btn" data-gh>Automatisch opslaan instellen</button></p>
   <ol>
     <li>Kopieer je tegels: <button type="button" id="pCopy" class="btn">Kopiëren</button><p id="pErr" class="hint"></p></li>
     <li>Open <a id="pLink" href="#" target="_blank" rel="noopener">links.json op GitHub</a> (je moet daar ingelogd zijn). Selecteer alle tekst en plak de gekopieerde tekst eroverheen.</li>
@@ -202,6 +203,26 @@ dialog input,dialog select,dialog textarea{border-radius:var(--radius);backgroun
   <textarea id="pTxt" hidden spellcheck="false" aria-label="Tegels als tekst"></textarea>
   <p class="hint">Let op: links.json staat op een openbaar adres. Iedereen die het adres kent, kan je links zien.</p>
   <div class="row"><button type="button" class="btn solid" data-close>Sluiten</button></div>
+</dialog>
+
+<dialog id="dGh">
+  <h2>Automatisch opslaan op GitHub</h2>
+  <p class="hint">Met een GitHub-sleutel op dit apparaat gaat elke wijziging vanzelf naar links.json, en zie je wijzigingen van je andere apparaten meteen. Doe dit één keer per apparaat.</p>
+  <ol id="ghSteps">
+    <li>Open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">een nieuwe sleutel maken</a> (ingelogd op GitHub).</li>
+    <li>Naam: bijv. <i>Signpost laptop</i>. Vervaldatum: kies er een (bijv. 1 jaar).</li>
+    <li><b>Repository access</b>: <i>Only select repositories</i> → <b id="ghRepo"></b>.</li>
+    <li><b>Permissions</b> → <b>Contents</b>: <i>Read and write</i>. Verder niets.</li>
+    <li>Kies <b>Generate token</b>, kopieer de sleutel en plak hem hieronder.</li>
+  </ol>
+  <label for="ghTok">GitHub-sleutel</label><input id="ghTok" type="password" autocomplete="off" spellcheck="false" placeholder="github_pat_…">
+  <p id="ghErr" class="err"></p>
+  <p class="hint">De sleutel staat alleen in deze browser en gaat alleen naar GitHub. Wie hem in handen krijgt, kan de repo wijzigen; trek hem dan in op GitHub. Lokale tegels gaan nooit naar GitHub.</p>
+  <div class="row">
+    <button type="button" id="ghOff" class="btn warn grow">Ontkoppelen</button>
+    <button type="button" class="btn" data-close>Sluiten</button>
+    <button type="button" id="ghSave" class="btn solid">Opslaan</button>
+  </div>
 </dialog>
 
 <dialog id="dTab">
@@ -355,7 +376,7 @@ function render(){
  }else{
   bar.hidden=!edit&&!isSample;
   const pubTab=!tab||(state.tabs||[]).some(t=>t.id===tab);
-  bar.innerHTML=edit?`<button class="btn" data-newtheme${pubTab?'':' disabled'}>+ Groep</button><button class="btn" data-newtab>+ Tabblad</button>${tab&&pubTab?'<button class="btn" data-edittab>Tabblad wijzigen</button>':''}<button class="btn" data-local>Lokale tegels</button><button class="btn" data-backup>Back-up</button><span>Sleep tegels om de volgorde te wijzigen, ook naar een andere groep. Tegels met een oranje stip staan alleen op dit apparaat.</span>`
+  bar.innerHTML=edit?`<button class="btn" data-newtheme${pubTab?'':' disabled'}>+ Groep</button><button class="btn" data-newtab>+ Tabblad</button>${tab&&pubTab?'<button class="btn" data-edittab>Tabblad wijzigen</button>':''}<button class="btn" data-local>Lokale tegels</button><button class="btn" data-backup>Back-up</button><button class="btn" data-gh>${ghTok?'GitHub-koppeling':'Automatisch opslaan'}</button><span>Sleep tegels om de volgorde te wijzigen, ook naar een andere groep. Tegels met een oranje stip staan alleen op dit apparaat.</span>`
    :'Dit zijn voorbeeldtegels. Kies Bewerken om je eigen links toe te voegen.';
   const vis=v.themes.filter(t=>(!tab||t.tab===tab)&&(edit||t.tiles.length)),pub=vis.filter(t=>!t._l);
   $('#grid').innerHTML=vis.map(t=>{const i=pub.indexOf(t),ed=edit&&!t._l;return`<section data-theme="${esc(t.id)}"${t._l?' data-local':''}><h2>${esc(t.name)}${ed?`<button class="btn" data-rename>Wijzigen</button><button class="btn" data-tmove="-1" title="Groep omhoog"${i?'':' disabled'}>▲</button><button class="btn" data-tmove="1" title="Groep omlaag"${i<pub.length-1?'':' disabled'}>▼</button>`:''}</h2>`
@@ -366,15 +387,28 @@ function render(){
 }
 
 /* ---------- opslaan en synchroniseren via links.json ---------- */
-const APP_VERSION='1.7.2';
-const LSB='startpagina-base',LSD='startpagina-dirty';
+const APP_VERSION='1.8.0';
+const LSB='startpagina-base',LSD='startpagina-dirty',LSG='startpagina-gh';
 const REPO=location.hostname.endsWith('.github.io')&&location.pathname.split('/')[1]?location.hostname.split('.')[0]+'/'+location.pathname.split('/')[1]:'Tuguntke/signpost';
+const API='https://api.github.com/repos/'+REPO+'/contents/links.json';
 let dirty=lsGet(LSD)==='1',remoteJson; /* undefined = laden, false = niet bereikbaar, tekst = inhoud */
+/* GitHub-koppeling: met een sleutel lezen en schrijven we links.json via de GitHub-API (meteen actueel, geen wachten op Pages) */
+let ghTok=lsGet(LSG)||'',ghSha=null,ghState='',ghTimer=null,ghBusy=false,ghAgain=false; /* ghState: ''|'saving'|'conflict'|'auth'|'error' */
 function fnv(s){let h=2166136261;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)}return(h>>>0).toString(36)}
 function status(cls,txt,btns){const s=$('#status');s.className=cls;const n=localCount();s.querySelector('span').textContent=txt+(n?` · ${n} lokale tegel${n>1?'s':''} op dit apparaat`:'');$('#sBtns').innerHTML=btns||''}
-const B_PUB='<button class="btn" data-pub>Op al je apparaten zetten</button>',B_GH='<button class="btn" data-adopt>Gebruik versie van GitHub</button>';
+const B_PUB='<button class="btn" data-pub>Op al je apparaten zetten</button>',B_GH='<button class="btn" data-adopt>Gebruik versie van GitHub</button>',
+ B_FORCE='<button class="btn" data-force>Mijn versie op GitHub zetten</button>',B_SET='<button class="btn" data-gh>GitHub-sleutel instellen</button>',B_RETRY='<button class="btn" data-force>Opnieuw proberen</button>';
 function showStatus(){
  if(remoteJson===undefined)return status('','Laden…');
+ if(ghTok){
+  if(ghState==='auth')return status('warn','De GitHub-sleutel werkt niet (verlopen of ingetrokken?).'+(dirty?' Je wijzigingen staan alleen op dit apparaat.':''),B_SET);
+  if(remoteJson===false)return status('warn',dirty?'GitHub is niet bereikbaar. Je wijzigingen worden opgeslagen zodra er weer verbinding is.':'GitHub is niet bereikbaar. Je ziet de laatst bewaarde versie.',dirty?B_RETRY:'');
+  if(ghState==='saving')return status('','Opslaan op GitHub…');
+  if(!dirty)return status('ok','Automatisch opgeslagen op GitHub');
+  if(ghState==='conflict'||lsGet(LSB)!==fnv(remoteJson))return status('warn','Op GitHub is links.json intussen ook gewijzigd (op een ander apparaat). Welke versie wil je houden?',B_FORCE+B_GH);
+  if(ghState==='error')return status('warn','Opslaan op GitHub is niet gelukt.',B_RETRY);
+  return status('','Wijziging wordt op GitHub opgeslagen…');
+ }
  if(remoteJson===false)return status('warn',dirty?'links.json is niet bereikbaar. Je wijzigingen staan alleen op dit apparaat.':'links.json is niet bereikbaar. Je ziet de laatst bewaarde versie.',dirty?B_PUB:'');
  if(!dirty)return status('ok','Gelijk aan links.json op GitHub');
  if(lsGet(LSB)!==fnv(remoteJson))return status('warn','Op GitHub staat een nieuwere links.json dan waar jouw wijzigingen op gebaseerd zijn.',B_PUB+B_GH);
@@ -384,29 +418,78 @@ function commit(prev){
  if(prev){undoState=prev}
  isSample=false;const s=JSON.stringify(state);lsSet(LS,s);
  dirty=typeof remoteJson==='string'?s!==remoteJson:true;lsSet(LSD,dirty?'1':'');
- render();showStatus();
+ render();showStatus();ghSchedule();
 }
-function adopt(){state=JSON.parse(remoteJson);isSample=false;dirty=false;lsSet(LS,remoteJson);lsSet(LSB,fnv(remoteJson));lsSet(LSD,'');if(!document.querySelector('dialog[open]'))render();if(!hashDone)toHash();showStatus()}
+function adopt(){state=JSON.parse(remoteJson);isSample=false;dirty=false;lsSet(LS,remoteJson);lsSet(LSB,fnv(remoteJson));lsSet(LSD,'');if(ghState!=='auth')ghState='';if(!document.querySelector('dialog[open]'))render();if(!hashDone)toHash();showStatus()}
+const ghHead=()=>({Authorization:'Bearer '+ghTok,Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'});
+function b64enc(s){const b=new TextEncoder().encode(s);let o='';for(let i=0;i<b.length;i+=8192)o+=String.fromCharCode.apply(null,b.subarray(i,i+8192));return btoa(o)}
+function b64dec(s){const bin=atob(s.replace(/\s/g,''));const b=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)b[i]=bin.charCodeAt(i);return new TextDecoder().decode(b)}
+/* haalt links.json op; met sleutel via de API (geeft ook de sha die nodig is om op te slaan) */
+async function fetchRemote(){
+ if(ghTok){
+  const r=await fetch(API+'?ref=main&t='+Date.now(),{headers:ghHead(),cache:'no-store'});
+  if(r.status===401||r.status===403||r.status===404){ghState='auth';const e=new Error('auth');e.auth=1;throw e}
+  if(!r.ok)throw 0;const j=await r.json();ghSha=j.sha;if(ghState==='auth')ghState='';return JSON.parse(b64dec(j.content));
+ }
+ const r=await fetch('links.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw 0;return r.json();
+}
 async function loadRemote(){
  try{
-  const r=await fetch('links.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw 0;
-  const p=await r.json();if(!valid(p))throw 0;
+  let p;try{p=await fetchRemote()}catch(e){if(!e||!e.auth)throw e;const r=await fetch('links.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw 0;p=await r.json()}
+  if(!valid(p))throw 0;
   remoteJson=JSON.stringify(clean(p));
-  if(JSON.stringify(state)===remoteJson){dirty=false;lsSet(LSD,'');lsSet(LSB,fnv(remoteJson))}
+  if(JSON.stringify(state)===remoteJson){dirty=false;lsSet(LSD,'');lsSet(LSB,fnv(remoteJson));if(ghState!=='auth')ghState=''}
   else if(!dirty||isSample){adopt();return}
+  else ghSchedule(0);
  }catch(e){if(remoteJson===undefined)remoteJson=false}
  showStatus();
 }
+/* automatisch opslaan: kort na de laatste wijziging, alleen als die op de huidige versie op GitHub gebaseerd is */
+function ghSchedule(ms){if(!ghTok||!dirty||isSample||ghState==='auth')return;clearTimeout(ghTimer);ghTimer=setTimeout(()=>ghPush(false),ms===undefined?1500:ms)}
+async function ghPush(force){
+ if(!ghTok||!dirty)return;if(ghBusy){ghAgain=true;return}
+ ghBusy=true;try{
+  if(!ghSha||typeof remoteJson!=='string'){try{const p=await fetchRemote();if(valid(p))remoteJson=JSON.stringify(clean(p))}catch(e){remoteJson=remoteJson||false;showStatus();return}}
+  if(!force&&lsGet(LSB)!==fnv(remoteJson)){ghState='conflict';showStatus();return}
+  ghState='saving';showStatus();
+  const body=JSON.stringify(state,null,1)+'\n',sent=JSON.stringify(state);
+  const r=await fetch(API,{method:'PUT',headers:{...ghHead(),'Content-Type':'application/json'},body:JSON.stringify({message:'Signpost: tegels bijgewerkt',content:b64enc(body),sha:ghSha,branch:'main'})});
+  if(r.status===401||r.status===403){ghState='auth';showStatus();return}
+  if(r.status===409||r.status===422){/* iemand anders was eerder: nieuwe versie ophalen en laten kiezen */
+   ghSha=null;try{const p=await fetchRemote();if(valid(p))remoteJson=JSON.stringify(clean(p))}catch(e){}
+   if(typeof remoteJson==='string'&&remoteJson===JSON.stringify(state)){dirty=false;lsSet(LSD,'');lsSet(LSB,fnv(remoteJson));ghState=''}else ghState='conflict';
+   showStatus();return}
+  if(!r.ok){ghState='error';showStatus();return}
+  const j=await r.json();ghSha=j.content&&j.content.sha;remoteJson=sent;lsSet(LSB,fnv(sent));
+  dirty=JSON.stringify(state)!==sent;lsSet(LSD,dirty?'1':'');ghState='';showStatus();
+ }catch(e){remoteJson=remoteJson||false;ghState='error';showStatus()}
+ finally{ghBusy=false;if(ghAgain){ghAgain=false;ghSchedule(0)}}
+}
+function openGh(){$('#ghRepo').textContent=REPO.split('/')[1];$('#ghTok').value='';$('#ghTok').placeholder=ghTok?'Gekoppeld · plak een nieuwe sleutel om te vervangen':'github_pat_…';$('#ghOff').hidden=!ghTok;$('#ghErr').textContent='';document.querySelectorAll('dialog[open]').forEach(d=>d.close());$('#dGh').showModal()}
+$('#ghSave').onclick=async()=>{const t=$('#ghTok').value.trim();if(!t){$('#ghErr').textContent='Plak eerst de sleutel.';return}
+ $('#ghErr').textContent='Controleren…';
+ try{const r=await fetch('https://api.github.com/repos/'+REPO,{headers:{Authorization:'Bearer '+t,Accept:'application/vnd.github+json'},cache:'no-store'});
+  if(r.status===401){$('#ghErr').textContent='GitHub kent deze sleutel niet. Controleer of je hem helemaal hebt geplakt.';return}
+  if(!r.ok){$('#ghErr').textContent=`Deze sleutel geeft geen toegang tot ${REPO}. Kies bij Repository access de repo ${REPO.split('/')[1]}.`;return}
+  const j=await r.json();if(j.permissions&&!j.permissions.push){$('#ghErr').textContent='Deze sleutel mag alleen lezen. Zet bij Permissions → Contents op Read and write.';return}
+ }catch(e){$('#ghErr').textContent='GitHub is niet bereikbaar. Probeer het later opnieuw.';return}
+ ghTok=t;lsSet(LSG,t);ghSha=null;ghState='';$('#dGh').close();toast('Gekoppeld: wijzigingen gaan nu vanzelf naar GitHub');render();await loadRemote();
+ if(dirty&&typeof remoteJson==='string'&&lsGet(LSB)!==fnv(remoteJson)){ghState='conflict';showStatus()}};
+$('#ghOff').onclick=()=>{ghTok='';ghSha=null;ghState='';try{localStorage.removeItem(LSG)}catch(e){}$('#dGh').close();render();showStatus();toast('Ontkoppeld. De sleutel kun je op GitHub intrekken.')};
 function change(fn,msg){const prev=clone(state);fn();commit(prev);if(msg)toast(msg)}
 function toast(msg){$('#undo').onclick=undoMain;const t=$('#toast');t.querySelector('span').textContent=msg;t.classList.add('show');clearTimeout(toastT);toastT=setTimeout(()=>t.classList.remove('show'),6000)}
 function undoMain(){if(!undoState)return;state=undoState;undoState=null;$('#toast').classList.remove('show');commit()}
 $('#undo').onclick=undoMain;
 $('#sBtns').onclick=e=>{const b=e.target.closest('button');if(!b)return;
  if(b.dataset.pub!==undefined)openPub();
+ else if(b.dataset.gh!==undefined)openGh();
+ else if(b.dataset.force!==undefined){ghState='';ghPush(true)}
  else if(b.dataset.adopt!==undefined){undoState=clone(state);adopt();toast('Versie van GitHub geladen')}};
+document.addEventListener('click',e=>{const b=e.target.closest('dialog [data-gh]');if(b)openGh()});
 function openPub(){$('#pLink').href='https://github.com/'+REPO+'/edit/main/links.json';$('#pTxt').value=JSON.stringify(state,null,1);$('#pTxt').hidden=true;$('#pErr').textContent='';$('#dPub').showModal()}
 $('#pCopy').onclick=async()=>{try{await navigator.clipboard.writeText($('#pTxt').value);$('#pErr').textContent='Gekopieerd.'}catch(e){$('#pTxt').hidden=false;$('#pTxt').select();$('#pErr').textContent='Kopiëren werd geweigerd. De tekst staat hieronder geselecteerd; kopieer hem met Ctrl+C.'}};
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')loadRemote()});
+addEventListener('online',()=>loadRemote());
 
 /* ---------- tegel-dialoog ---------- */
 let editId=null,editColor=COLORS[0];
@@ -502,7 +585,8 @@ $('#bar').onclick=e=>{const b=e.target.closest('button');if(!b)return;
  else if(b.dataset.backup!==undefined)openBackup();
  else if(b.dataset.newtab!==undefined)openTab(true);
  else if(b.dataset.edittab!==undefined)openTab(false);
- else if(b.dataset.local!==undefined)openLocal()};
+ else if(b.dataset.local!==undefined)openLocal();
+ else if(b.dataset.gh!==undefined)openGh()};
 $('#tabs').onclick=e=>{const b=e.target.closest('[data-tab]');if(!b)return;setTab(b.dataset.tab);if($('#q').value){$('#q').value=''}history.replaceState(null,'','#'+b.dataset.tab);scrollTo(0,0);render()};
 $('#grid').onclick=e=>{if(!edit||$('#q').value.trim())return;if(e.target.closest('.tile.loc')){toast('Lokale tegel: wijzigen via Lokale tegels');return}const b=e.target.closest('button');if(!b)return;const sec=b.closest('section');if(!sec||sec.hasAttribute('data-local'))return;cur=sec.dataset.theme;
  if(b.dataset.newtile!==undefined)openTile(null);
