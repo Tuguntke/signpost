@@ -357,16 +357,16 @@ function render(){
   const pubTab=!tab||(state.tabs||[]).some(t=>t.id===tab);
   bar.innerHTML=edit?`<button class="btn" data-newtheme${pubTab?'':' disabled'}>+ Groep</button><button class="btn" data-newtab>+ Tabblad</button>${tab&&pubTab?'<button class="btn" data-edittab>Tabblad wijzigen</button>':''}<button class="btn" data-local>Lokale tegels</button><button class="btn" data-backup>Back-up</button><span>Sleep tegels om de volgorde te wijzigen, ook naar een andere groep. Tegels met een oranje stip staan alleen op dit apparaat.</span>`
    :'Dit zijn voorbeeldtegels. Kies Bewerken om je eigen links toe te voegen.';
-  const vis=v.themes.filter(t=>!tab||t.tab===tab),pub=vis.filter(t=>!t._l);
+  const vis=v.themes.filter(t=>(!tab||t.tab===tab)&&(edit||t.tiles.length)),pub=vis.filter(t=>!t._l);
   $('#grid').innerHTML=vis.map(t=>{const i=pub.indexOf(t),ed=edit&&!t._l;return`<section data-theme="${esc(t.id)}"${t._l?' data-local':''}><h2>${esc(t.name)}${ed?`<button class="btn" data-rename>Wijzigen</button><button class="btn" data-tmove="-1" title="Groep omhoog"${i?'':' disabled'}>▲</button><button class="btn" data-tmove="1" title="Groep omlaag"${i<pub.length-1?'':' disabled'}>▼</button>`:''}</h2>`
    +`<div class="grid">${t.tiles.map(x=>tileHtml(x,edit)).join('')}${ed?'<button class="tile add" data-newtile><b>+</b><span>Tegel toevoegen</span></button>':''}</div>`
-   +(!t.tiles.length&&!edit?'<p class="empty">Nog geen tegels in deze groep.</p>':'')+`</section>`}).join('')+(vis.length?'':'<p class="empty">Nog geen groepen in dit tabblad.</p>');
+   +`</section>`}).join('')+(vis.length?'':'<p class="empty">Nog geen groepen in dit tabblad.</p>');
  }
  fit();
 }
 
 /* ---------- opslaan en synchroniseren via links.json ---------- */
-const APP_VERSION='1.7.1';
+const APP_VERSION='1.7.2';
 const LSB='startpagina-base',LSD='startpagina-dirty';
 const REPO=location.hostname.endsWith('.github.io')&&location.pathname.split('/')[1]?location.hostname.split('.')[0]+'/'+location.pathname.split('/')[1]:'Tuguntke/signpost';
 let dirty=lsGet(LSD)==='1',remoteJson; /* undefined = laden, false = niet bereikbaar, tekst = inhoud */

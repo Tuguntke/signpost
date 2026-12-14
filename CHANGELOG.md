@@ -1,5 +1,9 @@
 # Wijzigingen
 
+## 1.7.2 – 2026-12-14
+
+- Groepen zonder tegels worden niet meer getoond. In Bewerken blijven ze zichtbaar, zodat je er tegels aan kunt toevoegen.
+
 ## 1.7.1 – 2026-12-14
 
 ### Opgelost
