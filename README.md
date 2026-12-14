@@ -70,7 +70,7 @@ Eén `index.html` met inline CSS en JavaScript, zonder bouwstap of externe bibli
 
 ## Huisstijl
 
-Signpost volgt de huisstijl *Hockney*: een zandkleurige achtergrond die naar licht badwater verloopt, een diepblauwe kopbalk, witte tegels met een dunne rand, hoeken van 6 px en geen schaduw. Oranje (`#E8613C`) is het enige accent: het actieve tabblad, de focusrand en de knop **Klaar**. Het logo is een eigen ontwerp: een wegwijzer boven golvend water (`icon.svg`, met PNG's in 180, 192 en 512 px).
+Signpost volgt de huisstijl *Hockney*: een zandkleurige achtergrond die naar licht badwater verloopt, een diepblauwe kopbalk, witte tegels met een dunne rand, hoeken van 6 px en geen schaduw. Oranje (`#E8613C`) is het enige accent: het actieve tabblad, de focusrand en de knop **Klaar**. Het logo is een eigen ontwerp: een wegwijzer boven golvend water (`signpost.svg`, met PNG's in 180, 192 en 512 px en een *maskable* variant voor Android). Na een nieuw logo: geef de bestanden een nieuwe naam, anders kan een browser of een geïnstalleerde app het oude logo uit de cache blijven tonen. Een al geïnstalleerde app pakt een nieuw icoon soms pas op na verwijderen en opnieuw installeren.
 
 Lettertypen: Jost (koppen, labels) en Open Sans (tekst). Ze staan zelf in de map `fonts/` (latin, variabel), onder de SIL Open Font License 1.1 (zie `fonts/LICENSE-*.txt`). Er wordt niets van Google Fonts geladen.
 

@@ -1,5 +1,14 @@
 # Wijzigingen
 
+## 1.7.1 – 2026-12-14
+
+### Opgelost
+- Bij installeren als app verscheen soms nog het oude logo. De iconen hadden dezelfde bestandsnaam als het oude logo (`icon-*.png`), zodat de browsercache (GitHub Pages: 10 minuten) en Chrome het oude icoon konden blijven gebruiken. De iconen heten nu `signpost.svg` en `signpost-180/192/512.png`, en de oude bestanden zijn verwijderd.
+
+### Toegevoegd
+- Maskable app-icoon (`signpost-maskable-512.png`) voor Android, dat de hele vorm vult. Daardoor komt er geen witte rand om het logo.
+- Het Apple-icoon (180 px) heeft geen transparante hoeken meer. iOS rondt de hoeken zelf af, en transparante hoeken werden daar zwart.
+
 ## 1.7.0 – 2026-12-13
 
 ### Gewijzigd
