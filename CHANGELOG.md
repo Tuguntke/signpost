@@ -1,5 +1,13 @@
 # Wijzigingen
 
+## 1.8.0 – 2026-12-14
+
+### Toegevoegd
+- **Automatisch opslaan op GitHub**: met een eigen GitHub-sleutel per apparaat (fine-grained, alleen repo `signpost`, Contents lezen en schrijven) gaat elke wijziging vanzelf naar `links.json`. Geen kopiëren en plakken meer. In te stellen via Bewerken → Automatisch opslaan, of via de link in *Op al je apparaten zetten*.
+- Met sleutel leest de pagina `links.json` via de GitHub-API, dus meteen actueel in plaats van na de paar minuten die GitHub Pages nodig heeft.
+- Gelijktijdige wijzigingen op twee apparaten worden herkend; je kiest **Mijn versie op GitHub zetten** of **Gebruik versie van GitHub**. Wijzigingen zonder verbinding worden opgeslagen zodra er weer verbinding is.
+- Een verlopen of ingetrokken sleutel wordt gemeld met een knop om een nieuwe in te stellen.
+
 ## 1.7.2 – 2026-12-14
 
 - Groepen zonder tegels worden niet meer getoond. In Bewerken blijven ze zichtbaar, zodat je er tegels aan kunt toevoegen.
