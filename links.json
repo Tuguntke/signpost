@@ -31,16 +31,7 @@
    "id": "home-geld",
    "name": "Geld & verzekeringen",
    "tab": "home",
-   "tiles": [
-    {
-     "id": "h5",
-     "name": "Crypto",
-     "url": "https://coinmarketcap.com/",
-     "color": "#a16207",
-     "icon": "icons/s-coinmarketcap.svg",
-     "desc": "CoinMarketCap: koersen en grafieken van cryptomunten."
-    }
-   ]
+   "tiles": []
   },
   {
    "id": "home-overheid",
