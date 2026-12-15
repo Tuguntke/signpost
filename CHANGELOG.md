@@ -1,5 +1,9 @@
 # Wijzigingen
 
+## 1.8.1 – 2026-12-15
+
+- 13 nieuwe logo's in `icons/` (128 pixels, van de sites zelf): ING, Lloyds Bank, Centraal Beheer, Zilveren Kruis, ABP, Epassi (BFNL), CNV, Liander, Vitens, Enphase, MijnGezondheid.net, BENU en OV-chipkaart. Ze vervangen lettertegels.
+
 ## 1.8.0 – 2026-12-14
 
 ### Toegevoegd
