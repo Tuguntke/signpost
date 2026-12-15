@@ -15,7 +15,7 @@
   },
   {
    "id": "mmci",
-   "name": "Minor MMCI"
+   "name": "MMCI"
   },
   {
    "id": "vabok",
@@ -140,14 +140,6 @@
      "color": "#c2410c",
      "icon": "icons/f-www.camscanner.com.webp",
      "desc": "Gescande documenten in CamScanner."
-    },
-    {
-     "id": "h25",
-     "name": "Dropbox",
-     "url": "https://www.dropbox.com/",
-     "color": "#b91c1c",
-     "icon": "icons/s-dropbox.svg",
-     "desc": "Bestanden in Dropbox (in Symbaloo heette deze tegel \"Buurtquiz\")."
     }
    ]
   },
@@ -169,7 +161,7 @@
      "name": "OV-chipkaart",
      "url": "https://www.ov-chipkaart.nl/",
      "color": "#0e7490",
-     "icon": "icons/l-02a88d.svg",
+     "icon": "icons/f-www.ov-chipkaart.nl.webp",
      "desc": "OV-chipkaart: saldo en reishistorie."
     },
     {
@@ -823,14 +815,6 @@
      "desc": "Afbeeldingen maken met AI."
     },
     {
-     "id": "m14",
-     "name": "GitHub",
-     "url": "https://github.com/",
-     "color": "#c2410c",
-     "icon": "icons/t22.svg",
-     "desc": "Code opslaan en publiceren."
-    },
-    {
      "id": "m15",
      "name": "Figma",
      "url": "https://www.figma.com/",
@@ -845,14 +829,6 @@
      "color": "#a21caf",
      "icon": "icons/f-www.qrcode-monkey.com.webp",
      "desc": "QR-codes maken."
-    },
-    {
-     "id": "m17",
-     "name": "Link",
-     "url": "https://link.com/nl",
-     "color": "#6d28d9",
-     "icon": "icons/f-link.com.webp",
-     "desc": "Link (van Stripe), aanname, niet gecontroleerd."
     }
    ]
   },
@@ -926,28 +902,12 @@
      "desc": "Beleidsimpuls."
     },
     {
-     "id": "m26",
-     "name": "TFC",
-     "url": "https://www.trainingsactiviteiten.nl/Content/Resultaten.aspx",
-     "color": "#6d28d9",
-     "icon": "icons/l-696614.svg",
-     "desc": "Trainingsactiviteiten.nl: werkvormen."
-    },
-    {
      "id": "m27",
      "name": "Natuurkunde",
      "url": "https://www.natuurkunde.nl/",
      "color": "#374151",
      "icon": "icons/f-www.natuurkunde.nl.webp",
      "desc": "Natuurkunde.nl."
-    },
-    {
-     "id": "m28",
-     "name": "WisFaq",
-     "url": "http://www.wisfaq.nl/",
-     "color": "#1f6fb2",
-     "icon": "icons/l-47fc75.svg",
-     "desc": "WisFaq: vragen over wiskunde."
     }
    ]
   },
@@ -1198,6 +1158,13 @@
      "color": "#0f8a7e",
      "icon": "icons/t26.svg",
      "desc": "Korte video's genereren met AI."
+    },
+    {
+     "id": "jz4aq54",
+     "name": "Google Project Genie",
+     "url": "https://labs.google/fx/projectgenie",
+     "color": "#2f8a3a",
+     "label": "Pro"
     }
    ]
   },
