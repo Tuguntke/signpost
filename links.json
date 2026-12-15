@@ -963,20 +963,20 @@
      "desc": "Console van Mistral AI: API-sleutels en modellen beheren."
     },
     {
-     "id": "t7",
-     "name": "Glean",
-     "url": "https://www.glean.com/",
-     "color": "#b91c1c",
-     "icon": "icons/f-www.glean.com.webp",
-     "desc": "AI-zoek- en assistentplatform voor bedrijfskennis."
-    },
-    {
      "id": "t2",
      "name": "Gemini",
      "url": "https://gemini.google.com/",
      "color": "#0e7490",
      "icon": "icons/t2.svg",
      "desc": "AI-assistent van Google, gekoppeld aan Google-diensten."
+    },
+    {
+     "id": "t7",
+     "name": "Glean",
+     "url": "https://www.glean.com/",
+     "color": "#b91c1c",
+     "icon": "icons/f-www.glean.com.webp",
+     "desc": "AI-zoek- en assistentplatform voor bedrijfskennis."
     }
    ]
   },
