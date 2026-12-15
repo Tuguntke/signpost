@@ -923,20 +923,20 @@
    "tab": "ai",
    "tiles": [
     {
-     "id": "t1",
-     "name": "Claude",
-     "url": "https://claude.ai/",
-     "color": "#1f6fb2",
-     "icon": "icons/t1.svg",
-     "desc": "AI-assistent van Anthropic voor schrijven, analyse, code en documenten."
-    },
-    {
      "id": "t2",
      "name": "Gemini",
      "url": "https://gemini.google.com/",
      "color": "#0e7490",
      "icon": "icons/t2.svg",
      "desc": "AI-assistent van Google, gekoppeld aan Google-diensten."
+    },
+    {
+     "id": "t1",
+     "name": "Claude",
+     "url": "https://claude.ai/",
+     "color": "#1f6fb2",
+     "icon": "icons/t1.svg",
+     "desc": "AI-assistent van Anthropic voor schrijven, analyse, code en documenten."
     },
     {
      "id": "t3",
