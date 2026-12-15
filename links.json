@@ -923,14 +923,6 @@
    "tab": "ai",
    "tiles": [
     {
-     "id": "t2",
-     "name": "Gemini",
-     "url": "https://gemini.google.com/",
-     "color": "#0e7490",
-     "icon": "icons/t2.svg",
-     "desc": "AI-assistent van Google, gekoppeld aan Google-diensten."
-    },
-    {
      "id": "t1",
      "name": "Claude",
      "url": "https://claude.ai/",
@@ -961,6 +953,14 @@
      "color": "#a16207",
      "icon": "icons/t5c.webp",
      "desc": "AI-chatomgeving van de HvA voor medewerkers en studenten."
+    },
+    {
+     "id": "t2",
+     "name": "Gemini",
+     "url": "https://gemini.google.com/",
+     "color": "#0e7490",
+     "icon": "icons/t2.svg",
+     "desc": "AI-assistent van Google, gekoppeld aan Google-diensten."
     },
     {
      "id": "t6",
