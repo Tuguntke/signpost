@@ -31,16 +31,7 @@
    "id": "home-geld",
    "name": "Nieuws",
    "tab": "home",
-   "tiles": [
-    {
-     "id": "oexbl5v",
-     "name": "Gisteren gehoord",
-     "url": "https://claude.ai/artifact/QbFrJbQGEupeTUPQPV3GvU",
-     "color": "#1f6fb2",
-     "label": "GG",
-     "desc": "Gisteren Gehoord"
-    }
-   ]
+   "tiles": []
   },
   {
    "id": "home-overheid",
