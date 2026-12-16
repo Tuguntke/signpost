@@ -31,7 +31,16 @@
    "id": "home-geld",
    "name": "Geld & verzekeringen",
    "tab": "home",
-   "tiles": []
+   "tiles": [
+    {
+     "id": "oexbl5v",
+     "name": "Gisteren gehoord",
+     "url": "https://claude.ai/code/artifact/bf0aa108-4af7-4c25-8a36-38974b6e70c9",
+     "color": "#1f6fb2",
+     "label": "GG",
+     "desc": "Gisteren Gehoord"
+    }
+   ]
   },
   {
    "id": "home-overheid",
@@ -334,14 +343,6 @@
      "color": "#2f8a3a",
      "icon": "icons/f-nl.mathworks.com.webp",
      "desc": "MATLAB en Simulink."
-    },
-    {
-     "id": "oexbl5v",
-     "name": "Gisteren gehoord",
-     "url": "https://claude.ai/code/artifact/bf0aa108-4af7-4c25-8a36-38974b6e70c9",
-     "color": "#1f6fb2",
-     "label": "GG",
-     "desc": "Gisteren Gehoord"
     }
    ]
   },
