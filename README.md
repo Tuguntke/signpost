@@ -72,9 +72,15 @@ Eén `index.html` met inline CSS en JavaScript, zonder bouwstap of externe bibli
 
 ## Huisstijl
 
-Signpost volgt sinds 1.9.0 de huisstijl van *MemoMax* (design system MemoMax, het standaardthema van de Vergader-App): een pastelverloop van zacht roze naar licht teal, diep teal (`#1F4E57`) voor koppen en knoppen, terracotta (`#B4573A`) als enige actiekleur (focusrand, knop **Klaar**/**Opslaan**, actief tabblad), pilvormige knoppen en hoeken van 18 px. Daaronder ligt een zacht motief van isometrische blokken, een zon en water (`motief.svg`, 25% zichtbaar). De kopbalk, de tegels en de vensters zijn matglas (`backdrop-filter: blur(14px) saturate(1.15)`, wit 72% dekkend), zodat het motief er wazig doorheen schemert. Met *minder transparantie* in het besturingssysteem vervalt het glas. Tekst die direct op de achtergrond staat heeft de tekstkleur `#1F3F46` (minstens 5,4:1, ook over het motief). Op een scherm smaller dan 700 px staat de kop niet vast bovenaan.
+Signpost volgt sinds 1.10.0 de huisstijl die je in **MemoMax** kiest (Instellingen → Vormgeving): kleuren, letters, hoeken, schaduw, het matglas en het achtergrondmotief van een eigen huisstijl. Kies je in MemoMax een andere huisstijl, dan verandert Signpost mee.
+
+Zo werkt het: MemoMax schrijft de gekozen huisstijl in `thema.json` in deze repo (met de GitHub-sleutel van MemoMax, die daarvoor ook toegang tot deze repo moet hebben: *Contents* lezen en schrijven). Signpost leest `thema.json` bij het openen: met een GitHub-sleutel op het apparaat via de GitHub-API (meteen actueel), anders via GitHub Pages (na een paar minuten). De laatst bekende huisstijl blijft op het apparaat bewaard, zodat de pagina direct goed verschijnt en ook zonder verbinding werkt. Zonder `thema.json` geldt het standaardthema MemoMax: pastelverloop roze naar teal, diep teal (`#1F4E57`), terracotta (`#B4573A`) als actiekleur, Nunito, pilvormige knoppen en hoeken van 18 px.
+
+Veiligheid: alleen bekende CSS-variabelen komen over, en waarden met `url(`, accolades, puntkomma's of `@` worden genegeerd. Het motief gaat door hetzelfde strenge filter als in MemoMax (alleen vormen, geen scripts, links of tekst) en wordt alleen als achtergrondafbeelding getoond. `thema.json` staat in een openbare repo; er staat alleen vormgeving in.
+
+Bij een donkere huisstijl (bijv. HvA) staan logo's op een wit vlakje, anders vallen donkere logo's weg. Met *minder transparantie* in het besturingssysteem vervalt het glas. Op een scherm smaller dan 700 px staat de kop niet vast bovenaan.
 
 Het logo is een eigen ontwerp: een wegwijzer boven golvend water (`signpost.svg`, met PNG's in 180, 192 en 512 px en een *maskable* variant voor Android); het is niet aangepast aan MemoMax. Na een nieuw logo: geef de bestanden een nieuwe naam, anders kan een browser of een geïnstalleerde app het oude logo uit de cache blijven tonen. Een al geïnstalleerde app pakt een nieuw icoon soms pas op na verwijderen en opnieuw installeren.
 
-Lettertype: Nunito (uit MemoMax, latin en latin-ext, variabel), terugval Open Sans. Ze staan zelf in de map `fonts/`, onder de SIL Open Font License 1.1 (zie `fonts/LICENSE-*.txt`). Er wordt niets van Google Fonts geladen.
+Lettertypen: dezelfde als in MemoMax (Nunito, Open Sans, Work Sans, Jost, Fraunces, Playfair Display, Lora; latin en latin-ext, variabel). Ze staan zelf in de map `fonts/`, onder de SIL Open Font License 1.1 (zie `fonts/OFL-*.txt`); de browser laadt alleen de letters die de huisstijl gebruikt. Er wordt niets van Google Fonts geladen.
 

@@ -1,5 +1,15 @@
 # Wijzigingen
 
+## 1.10.0 – 2026-12-17
+
+### Toegevoegd
+- **Huisstijl gekoppeld aan MemoMax**: Signpost volgt de huisstijl die je in MemoMax kiest (kleuren, letters, glas en achtergrondmotief). MemoMax (vanaf 1.83.0) schrijft die in `thema.json`; Signpost leest dat bestand bij het openen en bewaart de laatst bekende huisstijl op het apparaat.
+- Alle lettertypen van MemoMax in `fonts/`.
+- Bij een donkere huisstijl staan logo's op een wit vlakje.
+
+### Gewijzigd
+- Zonder `thema.json` precies het standaardthema van MemoMax: geen eigen motief meer (`motief.svg` verwijderd) en geen glas op de tegels; de kopbalk is matglas zoals in MemoMax.
+
 ## 1.9.0 – 2026-12-17
 
 ### Gewijzigd
