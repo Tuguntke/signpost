@@ -1,33 +1,45 @@
 <!DOCTYPE html>
-<html lang="nl">
+<html lang="nl" class="mv">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Signpost</title>
 <meta name="description" content="Signpost: persoonlijke startpagina met tegels in groepen, zonder reclame.">
 <meta name="theme-color" content="#FBE9E6">
-<link rel="preload" href="fonts/nunito.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/nunito-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="signpost.svg" type="image/svg+xml">
 <link rel="icon" href="signpost-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="signpost-180.png">
 <style>
-@font-face{font-family:Nunito;src:url(fonts/nunito.woff2) format("woff2");font-weight:200 1000;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
-@font-face{font-family:Nunito;src:url(fonts/nunito-ext.woff2) format("woff2");font-weight:200 1000;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
-@font-face{font-family:"Open Sans";src:url(fonts/open-sans.woff2) format("woff2");font-weight:300 800;font-display:swap}
-/* Huisstijl MemoMax (design system MemoMax, thema "mv" van de Vergader-App): pastelverloop roze naar teal, diep teal als inkt,
-   terracotta als enige actiekleur, Nunito, pilvormige knoppen, ronde hoeken en matglas over een zacht isometrisch motief */
+@font-face {font-family:'Nunito';font-style:normal;font-display:swap;font-weight:200 1000;src:url(fonts/nunito-latin-ext-wght-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}
+@font-face {font-family:'Nunito';font-style:normal;font-display:swap;font-weight:200 1000;src:url(fonts/nunito-latin-wght-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}
+@font-face {font-family:'Open Sans';font-style:normal;font-display:swap;font-weight:300 800;src:url(fonts/open-sans-latin-ext-wght-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}
+@font-face {font-family:'Open Sans';font-style:normal;font-display:swap;font-weight:300 800;src:url(fonts/open-sans-latin-wght-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}
+@font-face {font-family:'Fraunces';font-style:normal;font-display:swap;font-weight:100 900;src:url(fonts/fraunces-latin-ext-wght-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF;}
+@font-face {font-family:'Fraunces';font-style:normal;font-display:swap;font-weight:100 900;src:url(fonts/fraunces-latin-wght-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}
+@font-face {font-family:'Playfair Display';font-style:normal;font-display:swap;font-weight:400 900;src:url(fonts/playfair-display-latin-ext-wght-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}
+@font-face {font-family:'Playfair Display';font-style:normal;font-display:swap;font-weight:400 900;src:url(fonts/playfair-display-latin-wght-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}
+@font-face {font-family:'Lora';font-style:normal;font-display:swap;font-weight:400 700;src:url(fonts/lora-latin-ext-wght-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}
+@font-face {font-family:'Lora';font-style:normal;font-display:swap;font-weight:400 700;src:url(fonts/lora-latin-wght-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}
+@font-face {font-family:'Work Sans';font-style:normal;font-display:swap;font-weight:100 900;src:url(fonts/work-sans-latin-ext-wght-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}
+@font-face {font-family:'Work Sans';font-style:normal;font-display:swap;font-weight:100 900;src:url(fonts/work-sans-latin-wght-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}
+@font-face {font-family:'Jost';font-style:normal;font-display:swap;font-weight:100 900;src:url(fonts/jost-latin-ext-wght-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}
+@font-face {font-family:'Jost';font-style:normal;font-display:swap;font-weight:100 900;src:url(fonts/jost-latin-wght-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}
+/* Huisstijl uit MemoMax (sinds 1.10.0 gekoppeld): MemoMax schrijft de gekozen huisstijl in thema.json; die waarden
+   komen als --m-* op <html> (applyThema). Zonder thema.json gelden deze standaardwaarden: het thema MemoMax. */
 :root{color-scheme:light;
---mm-bg:#f6e3e1;--mm-light:#fbe9e6;--mm-bg2:#f3d3d3;--mm-bg3:#e9d6cc;--mm-bg4:#d9e6e3;
---mm-text:#1f3f46;--mm-muted:#435a5f;--mm-ink:#1f4e57;--mm-terra:#b4573a;--mm-teal:#1f6e6a;--mm-error:#b3261e;--mm-input:#fffaf8;
---mm-card:rgba(255,255,255,.72);--mm-line:rgba(31,78,87,.16);--mm-input-border:rgba(31,78,87,.22);
---shadow-card:0 1px 0 rgba(255,255,255,.9) inset,0 10px 24px -14px rgba(31,78,87,.45);
---glass:blur(14px) saturate(1.15);--radius:18px;
---font-kop:Nunito,"Open Sans",Arial,sans-serif;--font-tekst:Nunito,"Open Sans",Arial,sans-serif;
---sky:var(--mm-ink);--bg:var(--mm-input);--ink:var(--mm-text);--soft:var(--mm-muted);--line:var(--mm-line);--card:var(--mm-card);--acc:var(--mm-terra);--onsky:var(--mm-ink)}
+--m-bg:#f6e3e1;--m-bg-image:linear-gradient(165deg,#fbe9e6 0%,#f3d3d3 38%,#e9d6cc 70%,#d9e6e3 100%);
+--m-card:rgba(255,255,255,.72);--m-card-shadow:0 1px 0 rgba(255,255,255,.9) inset,0 10px 24px -14px rgba(31,78,87,.45);--m-card-radius:18px;--m-card-border:0;
+--m-text:#1f3f46;--m-muted:#435a5f;--m-line:rgba(31,78,87,.16);--m-header-text:#1f4e57;
+--m-input-bg:#fffaf8;--m-input-text:#1f3f46;--m-input-border:rgba(31,78,87,.22);--m-btn-border:#1f4e57;--m-btn-text:#1f4e57;--m-btn-radius:999px;--m-input-radius:12px;
+--m-primary-bg:#b4573a;--m-primary-text:#fff;--m-focus:#b4573a;--m-ok:#1f6e6a;--m-st-error-fg:#b3261e;
+--m-font:"Nunito","Open Sans",Arial,sans-serif;--m-heading-font:var(--m-font);--m-glass:none;--m-motif:none;--m-motif-opacity:.25;
+--m-kop-bg:rgba(251,233,230,.92);--m-kop-glas:blur(10px);
+--sky:var(--m-header-text);--bg:var(--m-input-bg);--ink:var(--m-text);--soft:var(--m-muted);--line:var(--m-line);--card:var(--m-card);--acc:var(--m-focus);--onsky:var(--m-header-text)}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
-body{margin:0;background:var(--mm-bg) linear-gradient(165deg,var(--mm-light) 0%,var(--mm-bg2) 38%,var(--mm-bg3) 70%,var(--mm-bg4) 100%) fixed;color:var(--ink);font:16px/1.5 var(--font-tekst);overflow-x:clip;min-height:100vh}
+body{margin:0;background:var(--m-bg) var(--m-bg-image) fixed;color:var(--ink);font:16px/1.5 var(--m-font);overflow-x:clip;min-height:100vh}
 button,input,select,textarea{font:inherit;color:inherit}
 button{cursor:pointer}
 :focus-visible{outline:3px solid var(--acc);outline-offset:2px}
@@ -96,51 +108,56 @@ dialog textarea{height:160px;padding:10px;font:13px/1.4 ui-monospace,monospace}
 #toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 12px 10px 18px;border-radius:24px;display:none;align-items:center;gap:12px;font-size:14px;box-shadow:0 8px 30px #0005}
 #toast.show{display:flex}
 #toast button{background:var(--acc);color:#10223a;border:0;border-radius:18px;height:36px;padding:0 14px;font-weight:600}
-/* ---------- Huisstijl MemoMax: specifieke onderdelen ---------- */
-/* Achtergrondmotief (isometrische blokken, zon, water) zacht achter alles; kop, tegels en vensters liggen er als matglas over */
-body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:url(motief.svg) center/cover no-repeat;opacity:.25}
-header{position:sticky;top:0;z-index:2;background:rgba(251,233,230,.8);color:var(--mm-ink);-webkit-backdrop-filter:var(--glass);backdrop-filter:var(--glass);box-shadow:0 8px 24px -16px rgba(31,78,87,.5)}
-h1{display:flex;align-items:center;gap:10px;font:800 clamp(22px,3.2vw,28px)/1 var(--font-kop);letter-spacing:.01em;color:var(--mm-ink)}
+/* ---------- Huisstijl uit MemoMax: specifieke onderdelen ---------- */
+/* Achtergrondmotief van een eigen huisstijl zacht achter alles; tegels en vensters als matglas erover (zoals in MemoMax) */
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:var(--m-motif) center/cover no-repeat;opacity:var(--m-motif-opacity)}
+header{position:sticky;top:0;z-index:2;background:var(--m-kop-bg);color:var(--m-header-text);-webkit-backdrop-filter:var(--m-kop-glas);backdrop-filter:var(--m-kop-glas);box-shadow:0 8px 24px -16px rgba(0,0,0,.35)}
+h1{display:flex;align-items:center;gap:10px;font:800 clamp(22px,3.2vw,28px)/1 var(--m-heading-font);letter-spacing:.01em;color:var(--m-header-text)}
 h1 .logo{width:1.35em;height:1.35em;flex:none}
-#q{border-radius:999px;background:var(--mm-input);color:var(--mm-text);border:1px solid var(--mm-input-border)}
-#q::placeholder{color:var(--mm-muted)}
-.btn{border-radius:999px;border-width:1.5px;border-color:var(--mm-ink);color:var(--mm-ink);font-family:var(--font-kop);font-weight:700}
-.btn.solid,.btn.on{background:var(--mm-terra);border-color:var(--mm-terra);color:#fff}
-.btn.warn{border-color:var(--mm-error);color:var(--mm-error)}
+#q{border-radius:var(--m-input-radius);background:var(--m-input-bg);color:var(--m-input-text);border:1px solid var(--m-input-border)}
+#q::placeholder{color:var(--m-input-text);opacity:.7}
+.btn{border-radius:var(--m-btn-radius);border-width:1.5px;border-color:var(--m-btn-border);color:var(--m-btn-text);font-family:var(--m-font);font-weight:700}
+header .btn:not(.on){border-color:currentColor;color:var(--m-header-text)}
+.btn.solid,.btn.on{background:var(--m-primary-bg);border-color:var(--m-primary-bg);color:var(--m-primary-text)}
+.btn.warn{border-color:var(--m-st-error-fg);color:var(--m-st-error-fg)}
 #tabs{gap:4px;margin-top:12px}
-#tabs button{height:36px;border-radius:999px;background:transparent;color:var(--mm-ink);font:700 14px/1 var(--font-kop);padding:0 14px}
-#tabs button:hover{background:var(--mm-card)}
-#tabs button[aria-selected=true]{background:var(--mm-card);color:var(--mm-ink);box-shadow:inset 0 -3px 0 var(--mm-terra)}
-section h2{font:800 15px/1.2 var(--font-kop);letter-spacing:.01em;text-transform:none;color:var(--mm-text)}
-/* Tekst direct op de achtergrond met motief: tekstkleur i.p.v. gedempt, anders onder 4,5:1 */
-#status,#ver,.bar,.empty{color:var(--mm-text)}
-/* Klein isometrisch blokje voor elke groepsnaam, zoals voor de kaarttitels in MemoMax */
-section h2::before{content:"";display:inline-block;flex:none;width:11px;height:11px;margin:0 4px 0 2px;background:linear-gradient(135deg,var(--mm-terra) 0 50%,var(--mm-teal) 50% 100%);transform:rotate(45deg) skew(-10deg,-10deg);border-radius:2px}
-.tile{border-radius:min(18px,calc(var(--ts)*.18));background:var(--mm-card);-webkit-backdrop-filter:var(--glass);backdrop-filter:var(--glass);box-shadow:var(--shadow-card);border:0;color:var(--mm-text)}
-.tile:hover{transform:translateY(-2px);box-shadow:0 1px 0 rgba(255,255,255,.9) inset,0 14px 28px -14px rgba(31,78,87,.6)}
-.tile b{border-radius:min(12px,calc(var(--ts)*.12));color:color-mix(in srgb,var(--c) 75%,#000);background:color-mix(in srgb,var(--c) 16%,#fff);font-family:var(--font-kop);font-weight:800}
+#tabs button{height:36px;border-radius:var(--m-btn-radius);background:transparent;color:var(--m-header-text);font:700 14px/1 var(--m-font);padding:0 14px}
+#tabs button:hover{background:var(--m-card)}
+#tabs button[aria-selected=true]{background:var(--m-card);color:var(--m-text);box-shadow:inset 0 -3px 0 var(--m-focus)}
+section h2{font:800 15px/1.2 var(--m-heading-font);letter-spacing:.01em;text-transform:none;color:var(--m-text)}
+/* Klein isometrisch blokje voor elke groepsnaam, alleen bij het thema MemoMax (zoals de kaarttitels daar) */
+:root.mv section h2::before{content:"";display:inline-block;flex:none;width:11px;height:11px;margin:0 4px 0 2px;background:linear-gradient(135deg,#b4573a 0 50%,#1f6e6a 50% 100%);transform:rotate(45deg) skew(-10deg,-10deg);border-radius:2px}
+/* Tekst direct op de achtergrond: tekstkleur, niet gedempt (contrast, ook over een motief) */
+#status,#ver,.bar,.empty{color:var(--m-text)}
+.tile{border-radius:min(var(--m-card-radius),calc(var(--ts)*.18));background:var(--m-card);-webkit-backdrop-filter:var(--m-glass);backdrop-filter:var(--m-glass);box-shadow:var(--m-card-shadow);border:var(--m-card-border);color:var(--m-text)}
+.tile:hover{transform:translateY(-2px);box-shadow:var(--m-card-shadow);outline:2px solid var(--m-focus);outline-offset:-2px}
+.tile b{border-radius:min(12px,calc(var(--ts)*.12));color:color-mix(in srgb,var(--c) 75%,#000);background:color-mix(in srgb,var(--c) 16%,#fff);font-family:var(--m-heading-font);font-weight:800}
 .tile b.lg{background:transparent}
+/* Donkere huisstijl (bijv. HvA): logo's op een licht vlak, anders vallen donkere logo's weg */
+:root.dark .tile b.lg{background:#fff;padding:calc(var(--ts)*.03)}
 .tile span{font-weight:600;font-size:max(10px,calc(var(--ts)*.115))}
-.tile small{color:var(--mm-muted)}
-.tile.add{border-radius:min(18px,calc(var(--ts)*.18));background:transparent;-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:none;border:1.5px dashed var(--mm-muted)}
-.edit .tile{outline:1.5px dashed var(--mm-muted);outline-offset:-5px}
-.tile.over{box-shadow:-4px 0 0 var(--mm-terra)}
-section.drop .grid{outline:2px dashed var(--mm-terra);border-radius:var(--radius)}
-dialog{border-radius:var(--radius);border:0;background:rgba(255,250,248,.9);-webkit-backdrop-filter:var(--glass);backdrop-filter:var(--glass);box-shadow:var(--shadow-card),0 24px 60px -20px rgba(31,78,87,.5);color:var(--mm-text)}
-dialog::backdrop{background:rgba(31,78,87,.35);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
-dialog h2{font:800 22px/1.1 var(--font-kop);color:var(--mm-ink)}
-label{font:700 14px/1.2 var(--font-kop);color:var(--mm-ink)}
-dialog input,dialog select,dialog textarea{border-radius:12px;background:var(--mm-input);border-color:var(--mm-input-border);color:var(--mm-text)}
+.tile small{color:var(--m-muted)}
+.tile.add{border-radius:min(var(--m-card-radius),calc(var(--ts)*.18));background:transparent;-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:none;border:1.5px dashed var(--m-muted)}
+.edit .tile{outline:1.5px dashed var(--m-muted);outline-offset:-5px}
+.tile.over{box-shadow:-4px 0 0 var(--m-focus)}
+section.drop .grid{outline:2px dashed var(--m-focus);border-radius:var(--m-card-radius)}
+:focus-visible{outline-color:var(--m-focus)}
+dialog{border-radius:var(--m-card-radius);border:var(--m-card-border);background:var(--m-bg) var(--m-bg-image);box-shadow:0 24px 60px -20px rgba(0,0,0,.5);color:var(--m-text)}
+dialog::backdrop{background:rgba(0,0,0,.35);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
+dialog h2{font:800 22px/1.1 var(--m-heading-font);color:var(--m-text)}
+label{font:700 14px/1.2 var(--m-font);color:var(--m-text)}
+dialog input,dialog select,dialog textarea{border-radius:var(--m-input-radius);background:var(--m-input-bg);border-color:var(--m-input-border);color:var(--m-input-text)}
 .sw button{border-radius:50%}
-.sw button[aria-pressed=true]{border-color:var(--mm-ink)}
-.err{color:var(--mm-error)}
-#toast{border-radius:999px;background:var(--mm-ink);color:#fff;box-shadow:0 10px 30px -12px rgba(31,78,87,.6)}
-#toast button{border-radius:999px;background:var(--mm-terra);color:#fff}
-#status.ok i{background:var(--mm-teal)}#status.warn i{background:var(--mm-terra)}
+.sw button[aria-pressed=true]{border-color:var(--m-text)}
+.err{color:var(--m-st-error-fg)}
+.hint{color:var(--m-muted)}
+#toast{border-radius:var(--m-btn-radius);background:var(--m-text);color:var(--m-bg);box-shadow:0 10px 30px -12px rgba(0,0,0,.5)}
+#toast button{border-radius:var(--m-btn-radius);background:var(--m-primary-bg);color:var(--m-primary-text)}
+#status.ok i{background:var(--m-ok)}#status.warn i{background:var(--m-focus)}
 @media(prefers-reduced-motion:reduce){.tile{transition:none}.tile:hover{transform:none}}
 /* Op een smal scherm is de kop hoog (zoekveld en knop eronder): dan niet vast bovenaan */
 @media(max-width:700px){header{position:static}}
-@media(prefers-reduced-transparency:reduce){header,.tile,dialog{-webkit-backdrop-filter:none;backdrop-filter:none}header{background:var(--mm-light)}.tile{background:#fff}dialog{background:var(--mm-input)}}
+@media(prefers-reduced-transparency:reduce){header,.tile{-webkit-backdrop-filter:none;backdrop-filter:none}header{background:var(--m-bg)}.tile{background:var(--m-input-bg)}}
 </style>
 </head>
 <body>
@@ -308,6 +325,47 @@ const clone=o=>JSON.parse(JSON.stringify(o));
 const uid=()=>Math.random().toString(36).slice(2,9);
 const lsGet=k=>{try{return localStorage.getItem(k)}catch(e){return null}};
 const lsSet=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
+/* ---------- huisstijl uit MemoMax (thema.json) ----------
+   MemoMax schrijft de gekozen huisstijl in thema.json in deze repo. Alleen bekende variabelen met veilige waarden komen
+   over (geen url(), geen accolades of puntkomma's); het motief alleen als het door hetzelfde strenge filter komt als in
+   MemoMax, en alleen als achtergrondafbeelding (data-URL), waarin een browser geen scripts uitvoert of iets laadt. */
+const LSTH='signpost-thema';
+const T_VARS=['--bg','--bg-image','--card','--card-shadow','--card-radius','--card-border','--text','--muted','--line','--header-text','--input-bg','--input-text','--input-border','--btn-border','--btn-text','--btn-radius','--input-radius','--primary-bg','--primary-text','--focus','--ok','--st-error-fg','--font','--heading-font','--glass','--motif-opacity'];
+const T_TAGS=new Set(['svg','g','path','rect','circle','ellipse','line','polyline','polygon','defs','lineargradient','radialgradient','stop']);
+const okVal=v=>typeof v==='string'&&v.length<=600&&!/url\s*\(|expression|javascript:|image-set|@|[;{}<>\\]/i.test(v);
+function safeMotif(svg){
+ const s=String(svg||'').trim();
+ if(!s||s.length>30000||!/^<svg[\s>]/i.test(s)||!/<\/svg>$/i.test(s))return'';
+ if(/<!|<\?|javascript:|&#|\\/i.test(s))return'';
+ for(const m of s.matchAll(/<\/?([a-zA-Z][\w:-]*)([^>]*)>/g)){if(!T_TAGS.has(m[1].toLowerCase()))return'';
+  for(const a of m[2].matchAll(/([a-zA-Z_:][\w:.-]*)\s*=/g)){const n=a[1].toLowerCase();if(n.startsWith('on')||n==='style'||n==='href'||n==='src'||n.startsWith('xlink:'))return''}}
+ for(const u of s.matchAll(/url\(([^)]*)\)/gi))if(!/^\s*['"]?#[\w-]+['"]?\s*$/.test(u[1]))return'';
+ if(s.replace(/<[^>]*>/g,'').trim())return'';
+ return/xmlns=/.test(s.slice(0,s.indexOf('>')))?s:s.replace(/^<svg/i,'<svg xmlns="http://www.w3.org/2000/svg"');
+}
+/* thema.json naar CSS-variabelen (--m-*); null als het bestand niet klopt */
+function themaVars(t){
+ if(!t||typeof t!=='object'||t.v!==1||typeof t.vars!=='object'||!t.vars)return null;
+ const out={};
+ for(const k of T_VARS){const v=t.vars[k];if(okVal(v)&&v.trim())out['--m'+k.slice(1)]=v.trim()}
+ const kb=t.kopbalk||{};
+ if(okVal(kb.achtergrond)&&kb.achtergrond.trim())out['--m-kop-bg']=kb.achtergrond.trim();
+ out['--m-kop-glas']=okVal(kb.glas)&&kb.glas.trim()?kb.glas.trim():'none';
+ const m=safeMotif(t.motief);
+ out['--m-motif']=m?'url("data:image/svg+xml,'+encodeURIComponent(m)+'")':'none';
+ return out;
+}
+function applyThema(t){
+ const root=document.documentElement,vars=t&&themaVars(t);
+ [...root.style].filter(k=>k.startsWith('--m-')).forEach(k=>root.style.removeProperty(k));
+ root.style.colorScheme='';root.classList.remove('dark');
+ const mv=!vars||t.naam==='MemoMax';root.classList.toggle('mv',mv);
+ let kop='#FBE9E6';
+ if(vars){Object.entries(vars).forEach(([k,v])=>root.style.setProperty(k,v));if(t.kleurenschema==='dark'){root.style.colorScheme='dark';root.classList.add('dark')}if(/^#[0-9a-f]{3,8}$/i.test(t.kop||''))kop=t.kop}
+ document.querySelector('meta[name="theme-color"]').content=kop;
+}
+let themaJson=lsGet(LSTH);
+try{applyThema(themaJson?JSON.parse(themaJson):null)}catch(e){applyThema(null)}
 
 function valid(s){return s&&Array.isArray(s.themes)&&s.themes.length&&s.themes.every(t=>t&&typeof t.id==='string'&&typeof t.name==='string'&&Array.isArray(t.tiles))}
 /* Tabbladen zijn optioneel: {tabs:[{id,name}]} en per groep "tab". Zonder tabs werkt alles zoals voorheen. */
@@ -405,7 +463,7 @@ function render(){
 }
 
 /* ---------- opslaan en synchroniseren via links.json ---------- */
-const APP_VERSION='1.9.0';
+const APP_VERSION='1.10.0';
 const LSB='startpagina-base',LSD='startpagina-dirty',LSG='startpagina-gh';
 const REPO=location.hostname.endsWith('.github.io')&&location.pathname.split('/')[1]?location.hostname.split('.')[0]+'/'+location.pathname.split('/')[1]:'Tuguntke/signpost';
 const API='https://api.github.com/repos/'+REPO+'/contents/links.json';
@@ -461,6 +519,24 @@ async function loadRemote(){
   else ghSchedule(0);
  }catch(e){if(remoteJson===undefined)remoteJson=false}
  showStatus();
+}
+/* thema.json ophalen: met GitHub-sleutel via de API (meteen actueel), anders van GitHub Pages; geen bestand = standaard */
+async function loadThema(){
+ let text=null;
+ try{
+  if(ghTok){
+   const r=await fetch(API.replace(/links\.json$/,'thema.json')+'?ref=main&t='+Date.now(),{headers:ghHead(),cache:'no-store'});
+   if(r.ok)text=b64dec((await r.json()).content);else if(r.status===404)text='';else throw 0;
+  }else{
+   const r=await fetch('thema.json?t='+Date.now(),{cache:'no-store'});
+   if(r.ok)text=await r.text();else if(r.status===404)text='';else throw 0;
+  }
+ }catch(e){return} /* geen verbinding: laatst bekende huisstijl houden */
+ if(text===themaJson)return;
+ if(!text){themaJson=null;try{localStorage.removeItem(LSTH)}catch(e){}applyThema(null);return}
+ let t;try{t=JSON.parse(text)}catch(e){return}
+ if(!themaVars(t))return;
+ themaJson=text;lsSet(LSTH,text);applyThema(t);
 }
 /* automatisch opslaan: kort na de laatste wijziging, alleen als die op de huidige versie op GitHub gebaseerd is */
 function ghSchedule(ms){if(!ghTok||!dirty||isSample||ghState==='auth')return;clearTimeout(ghTimer);ghTimer=setTimeout(()=>ghPush(false),ms===undefined?1500:ms)}
@@ -629,7 +705,7 @@ $('#grid').addEventListener('drop',e=>{if(!dragId)return;const sec=e.target.clos
  change(()=>{const i=src.tiles.findIndex(x=>x.id===id);const [x]=src.tiles.splice(i,1);const j=t?dst.tiles.findIndex(y=>y.id===t.dataset.tile):dst.tiles.length;dst.tiles.splice(j<0?dst.tiles.length:j,0,x)},src!==dst?`Verplaatst naar ${dst.name}`:'')});
 
 $('#ver').textContent='Versie '+APP_VERSION;
-render();toHash();showStatus();loadRemote();
+render();toHash();showStatus();loadRemote();loadThema();
 if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
 }
 </script>
