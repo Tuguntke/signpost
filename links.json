@@ -34,6 +34,12 @@
    "tiles": []
   },
   {
+   "id": "finance",
+   "name": "Finance",
+   "tab": "home",
+   "tiles": []
+  },
+  {
    "id": "home-overheid",
    "name": "Overheid & pensioen",
    "tab": "home",
@@ -71,12 +77,6 @@
      "desc": "Gemeente Arnhem."
     }
    ]
-  },
-  {
-   "id": "finance",
-   "name": "Finance",
-   "tab": "home",
-   "tiles": []
   },
   {
    "id": "home-wonen",
