@@ -96,6 +96,12 @@
    ]
   },
   {
+   "id": "finance",
+   "name": "Finance",
+   "tab": "home",
+   "tiles": []
+  },
+  {
    "id": "home-apparaten",
    "name": "Apparaten & opslag",
    "tab": "home",
@@ -133,12 +139,6 @@
      "desc": "Gescande documenten in CamScanner."
     }
    ]
-  },
-  {
-   "id": "finance",
-   "name": "Finance",
-   "tab": "home",
-   "tiles": []
   },
   {
    "id": "home-reizen",
