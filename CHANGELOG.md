@@ -1,5 +1,14 @@
 # Wijzigingen
 
+## 1.9.0 – 2026-12-17
+
+### Gewijzigd
+- **Huisstijl MemoMax** in plaats van Hockney: pastelverloop roze naar teal, diep teal voor koppen en knoppen, terracotta als actiekleur, Nunito, pilvormige knoppen, ronde tegels (18 px) met zachte schaduw, en voor elke groepsnaam het isometrische blokje uit MemoMax.
+- **Matglas**: kopbalk, tegels en vensters zijn halfdoorzichtig en vervaagd boven een zacht achtergrondmotief (`motief.svg`). Bij *minder transparantie* in het besturingssysteem vervalt het glas.
+- De kopbalk blijft op brede schermen vast bovenaan staan; onder 700 px breed niet, omdat hij daar hoog is.
+- Lettertype Nunito (`fonts/nunito*.woff2`); Jost is verwijderd. Kleur van de adresbalk en het app-scherm (`manifest.json`) aangepast.
+- Het logo is ongewijzigd.
+
 ## 1.8.1 – 2026-12-15
 
 - 13 nieuwe logo's in `icons/` (128 pixels, van de sites zelf): ING, Lloyds Bank, Centraal Beheer, Zilveren Kruis, ABP, Epassi (BFNL), CNV, Liander, Vitens, Enphase, MijnGezondheid.net, BENU en OV-chipkaart. Ze vervangen lettertegels.
