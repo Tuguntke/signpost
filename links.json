@@ -31,7 +31,14 @@
    "id": "finance",
    "name": "Finance",
    "tab": "home",
-   "tiles": []
+   "tiles": [
+    {
+     "id": "lspdvcn",
+     "name": "Ing",
+     "url": "https://mijn.ing.nl/login/",
+     "color": "#1f6fb2"
+    }
+   ]
   },
   {
    "id": "home-geld",
