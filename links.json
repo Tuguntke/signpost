@@ -73,6 +73,12 @@
    ]
   },
   {
+   "id": "finance",
+   "name": "Finance",
+   "tab": "home",
+   "tiles": []
+  },
+  {
    "id": "home-wonen",
    "name": "Wonen & energie",
    "tab": "home",
@@ -94,12 +100,6 @@
      "desc": "Energieprijzen vergelijken."
     }
    ]
-  },
-  {
-   "id": "finance",
-   "name": "Finance",
-   "tab": "home",
-   "tiles": []
   },
   {
    "id": "home-apparaten",
