@@ -1,5 +1,10 @@
 # Wijzigingen
 
+## 1.10.1 – 2026-12-17
+
+### Toegevoegd
+- **Wekelijkse linkcontrole** (`.github/workflows/linkcontrole.yml`, `.github/scripts/linkcheck.py`): elke maandag controleert GitHub alle links in `links.json` en zet het rapport in de issue *Linkcontrole*. Wijzigt zelf niets. De pagina is ongewijzigd.
+
 ## 1.10.0 – 2026-12-17
 
 ### Toegevoegd
