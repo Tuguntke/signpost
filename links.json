@@ -37,6 +37,12 @@
      "name": "Ing",
      "url": "https://mijn.ing.nl/login/",
      "color": "#1f6fb2"
+    },
+    {
+     "id": "f7qar5y",
+     "name": "Lloydsbank",
+     "url": "https://mijnhypotheek.lloydsbank.nl/",
+     "color": "#0e7490"
     }
    ]
   },
