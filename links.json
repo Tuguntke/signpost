@@ -308,6 +308,12 @@
    ]
   },
   {
+   "id": "finance",
+   "name": "Finance",
+   "tab": "home",
+   "tiles": []
+  },
+  {
    "id": "home-gezondheid",
    "name": "Gezondheid",
    "tab": "home",
@@ -321,12 +327,6 @@
      "desc": "Betrouwbare informatie over gezondheid (NHG)."
     }
    ]
-  },
-  {
-   "id": "finance",
-   "name": "Finance",
-   "tab": "home",
-   "tiles": []
   },
   {
    "id": "ce-brightspace",
