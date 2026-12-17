@@ -135,6 +135,12 @@
    ]
   },
   {
+   "id": "finance",
+   "name": "Finance",
+   "tab": "home",
+   "tiles": []
+  },
+  {
    "id": "home-reizen",
    "name": "Reizen & vervoer",
    "tab": "home",
@@ -196,12 +202,6 @@
      "desc": "Vliegtickets vergelijken."
     }
    ]
-  },
-  {
-   "id": "finance",
-   "name": "Finance",
-   "tab": "home",
-   "tiles": []
   },
   {
    "id": "home-vrije-tijd",
