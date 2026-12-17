@@ -198,6 +198,12 @@
    ]
   },
   {
+   "id": "finance",
+   "name": "Finance",
+   "tab": "home",
+   "tiles": []
+  },
+  {
    "id": "home-vrije-tijd",
    "name": "Vrije tijd & winkelen",
    "tab": "home",
@@ -283,12 +289,6 @@
      "desc": "Albert Heijn: boodschappen."
     }
    ]
-  },
-  {
-   "id": "finance",
-   "name": "Finance",
-   "tab": "home",
-   "tiles": []
   },
   {
    "id": "home-zeilen",
