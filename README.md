@@ -66,6 +66,11 @@ Naar een tabblad of groep springen kan met de naam achter een `#`, bijvoorbeeld 
 - Lokale tegels worden niet gesynchroniseerd: die gaan nooit naar GitHub.
 - Na een commit duurt het een paar minuten voordat GitHub Pages de nieuwe `links.json` toont.
 
+## Controles
+
+- **Links** (wekelijks, maandagochtend): GitHub Actions controleert alle links in `links.json` en zet de uitkomst in de issue **Linkcontrole** (dood, onbereikbaar, geblokkeerd). Veel sites (ChatGPT, banken, HvA-systemen) weigeren robots of vragen inloggen; die staan onder *geblokkeerd* en zijn niet per se kapot. Alleen *dood* (404/410 of domein bestaat niet) is een sterk signaal. Handmatig starten: tabblad **Actions** → *Linkcontrole* → **Run workflow**.
+- Lokale tegels worden niet gecontroleerd: die staan alleen op je apparaat.
+
 ## Techniek
 
 Eén `index.html` met inline CSS en JavaScript, zonder bouwstap of externe bibliotheken. Verder `manifest.json` en `sw.js` (PWA; netwerk eerst, offline de laatst bewaarde versie), `links.json` (de tegels) en iconen. Wijzigingen per versie staan in [CHANGELOG.md](CHANGELOG.md).

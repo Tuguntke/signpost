@@ -1,0 +1,29 @@
+# Wekelijkse controle van de links in links.json.
+# Schrijft het rapport in één vaste issue "Linkcontrole" (wordt bijgewerkt, niet telkens nieuw).
+# Wijzigt nooit bestanden in de repo.
+name: Linkcontrole
+on:
+  schedule:
+    - cron: '17 4 * * 1'   # maandag 04:17 UTC (05:17 Amsterdam in de winter)
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+jobs:
+  controle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Links controleren
+        run: python3 .github/scripts/linkcheck.py links.json rapport.md
+      - name: Rapport in issue zetten
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          nr=$(gh issue list --repo "$GITHUB_REPOSITORY" --state all --search 'Linkcontrole in:title' --json number,title --jq '[.[] | select(.title=="Linkcontrole")][0].number // empty')
+          if [ -z "$nr" ]; then
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "Linkcontrole" --body-file rapport.md
+          else
+            gh issue edit "$nr" --repo "$GITHUB_REPOSITORY" --body-file rapport.md
+          fi
