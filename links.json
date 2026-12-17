@@ -323,19 +323,10 @@
    ]
   },
   {
-   "id": "home-persoonlijk",
-   "name": "Persoonlijk",
+   "id": "finance",
+   "name": "Finance",
    "tab": "home",
-   "tiles": [
-    {
-     "id": "h51",
-     "name": "MathWorks",
-     "url": "https://nl.mathworks.com/",
-     "color": "#2f8a3a",
-     "icon": "icons/f-nl.mathworks.com.webp",
-     "desc": "MATLAB en Simulink."
-    }
-   ]
+   "tiles": []
   },
   {
    "id": "ce-brightspace",
@@ -1246,10 +1237,19 @@
    ]
   },
   {
-   "id": "finance",
-   "name": "Finance",
+   "id": "home-persoonlijk",
+   "name": "Persoonlijk",
    "tab": "home",
-   "tiles": []
+   "tiles": [
+    {
+     "id": "h51",
+     "name": "MathWorks",
+     "url": "https://nl.mathworks.com/",
+     "color": "#2f8a3a",
+     "icon": "icons/f-nl.mathworks.com.webp",
+     "desc": "MATLAB en Simulink."
+    }
+   ]
   }
  ]
 }
