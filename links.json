@@ -43,6 +43,12 @@
      "name": "Lloydsbank",
      "url": "https://mijnhypotheek.lloydsbank.nl/",
      "color": "#0e7490"
+    },
+    {
+     "id": "psd1hw1",
+     "name": "Centraalbeheer",
+     "url": "https://login.centraalbeheer.nl/",
+     "color": "#0f8a7e"
     }
    ]
   },
