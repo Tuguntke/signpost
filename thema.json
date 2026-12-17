@@ -1,0 +1,40 @@
+{
+ "v": 1,
+ "bron": "MemoMax",
+ "naam": "Hockney",
+ "kleurenschema": "light",
+ "kop": "#13456B",
+ "vars": {
+  "--bg": "#F4EFE4",
+  "--bg-image": "linear-gradient(165deg, #F4EFE4 0%, #E3F1F4 100%)",
+  "--card": "rgba(255, 255, 255, 0.72)",
+  "--card-shadow": "none",
+  "--card-radius": "4px",
+  "--card-border": "1px solid rgba(29, 43, 58, 0.22)",
+  "--text": "#1D2B3A",
+  "--muted": "#3E4A55",
+  "--line": "rgba(29, 43, 58, 0.18)",
+  "--header-text": "#FFFFFF",
+  "--input-bg": "#FFFFFF",
+  "--input-text": "#1D2B3A",
+  "--input-border": "rgba(29, 43, 58, 0.28)",
+  "--btn-border": "#1D2B3A",
+  "--btn-text": "#1D2B3A",
+  "--btn-radius": "4px",
+  "--input-radius": "4px",
+  "--primary-bg": "#0F6E9E",
+  "--primary-text": "#FFFFFF",
+  "--focus": "#EA7150",
+  "--ok": "#1f6e6a",
+  "--st-error-fg": "#b3261e",
+  "--font": "\"Open Sans\", Arial, sans-serif",
+  "--heading-font": "\"Jost\", 'Century Gothic', Arial, sans-serif",
+  "--glass": "blur(14px) saturate(1.15)",
+  "--motif-opacity": "0.25"
+ },
+ "kopbalk": {
+  "achtergrond": "rgba(19, 69, 107, 0.8)",
+  "glas": "blur(14px) saturate(1.15)"
+ },
+ "motief": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 390 844\" preserveAspectRatio=\"xMidYMid slice\"><defs><linearGradient id=\"l\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#E3F1F4\"/><stop offset=\"1\" stop-color=\"#F4EFE4\"/></linearGradient></defs><rect x=\"0\" y=\"0\" width=\"390\" height=\"844\" fill=\"url(#l)\"/><rect x=\"0\" y=\"230\" width=\"390\" height=\"160\" fill=\"#F4EFE4\"/><rect x=\"40\" y=\"260\" width=\"120\" height=\"90\" fill=\"#E3F1F4\" stroke=\"#13456B\" stroke-width=\"3\"/><line x1=\"100\" y1=\"260\" x2=\"100\" y2=\"350\" stroke=\"#13456B\" stroke-width=\"3\"/><rect x=\"300\" y=\"120\" width=\"10\" height=\"270\" fill=\"#4E5C6A\"/><ellipse cx=\"305\" cy=\"110\" rx=\"40\" ry=\"18\" fill=\"#0F6E9E\" opacity=\"0.5\"/><rect x=\"0\" y=\"390\" width=\"390\" height=\"454\" fill=\"#0F6E9E\"/><path d=\"M0 460 C60 440 110 480 170 460 S280 440 390 465\" fill=\"none\" stroke=\"#E3F1F4\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M0 560 C70 530 120 590 200 560 S310 530 390 565\" fill=\"none\" stroke=\"#E3F1F4\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M0 670 C80 640 130 700 210 670 S320 640 390 675\" fill=\"none\" stroke=\"#E3F1F4\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M0 770 C60 745 130 800 200 770 S320 745 390 780\" fill=\"none\" stroke=\"#13456B\" stroke-width=\"8\" stroke-linecap=\"round\"/><rect x=\"0\" y=\"384\" width=\"390\" height=\"10\" fill=\"#FFFFFF\"/><path d=\"M200 520 C180 480 230 470 215 430 C250 470 280 460 260 500 C300 490 290 530 250 535 Z\" fill=\"#FFFFFF\" opacity=\"0.8\"/><rect x=\"150\" y=\"370\" width=\"110\" height=\"14\" fill=\"#E8613C\"/></svg>"
+}
