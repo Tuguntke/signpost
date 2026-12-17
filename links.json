@@ -285,6 +285,12 @@
    ]
   },
   {
+   "id": "finance",
+   "name": "Finance",
+   "tab": "home",
+   "tiles": []
+  },
+  {
    "id": "home-zeilen",
    "name": "Zeilen",
    "tab": "home",
@@ -306,12 +312,6 @@
      "desc": "Ule Panne: beschikbaarheid voor lesgeven doorgeven."
     }
    ]
-  },
-  {
-   "id": "finance",
-   "name": "Finance",
-   "tab": "home",
-   "tiles": []
   },
   {
    "id": "home-gezondheid",
