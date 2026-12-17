@@ -49,6 +49,12 @@
      "name": "Centraalbeheer",
      "url": "https://login.centraalbeheer.nl/",
      "color": "#0f8a7e"
+    },
+    {
+     "id": "rdafb8i",
+     "name": "Belastingdienst",
+     "url": "https://mijn.belastingdienst.nl/",
+     "color": "#2f8a3a"
     }
    ]
   },
