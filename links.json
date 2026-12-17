@@ -55,6 +55,12 @@
      "name": "Belastingdienst",
      "url": "https://mijn.belastingdienst.nl/",
      "color": "#2f8a3a"
+    },
+    {
+     "id": "nao9tlw",
+     "name": "Zilverenkruis",
+     "url": "https://www.zilverenkruis.nl/consumenten/inloggen?returnUrl=%2Fconsumenten%2Fmijn",
+     "color": "#a16207"
     }
    ]
   },
