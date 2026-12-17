@@ -1244,6 +1244,12 @@
      "desc": "Boekingspagina om een afspraak met Michael in te plannen."
     }
    ]
+  },
+  {
+   "id": "finance",
+   "name": "Finance",
+   "tab": "home",
+   "tiles": []
   }
  ]
 }
