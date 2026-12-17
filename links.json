@@ -28,14 +28,14 @@
  ],
  "themes": [
   {
-   "id": "home-geld",
-   "name": "Nieuws",
+   "id": "finance",
+   "name": "Finance",
    "tab": "home",
    "tiles": []
   },
   {
-   "id": "finance",
-   "name": "Finance",
+   "id": "home-geld",
+   "name": "Nieuws",
    "tab": "home",
    "tiles": []
   },
