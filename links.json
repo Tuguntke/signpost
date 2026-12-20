@@ -390,6 +390,13 @@
      "icon": "icons/s-albertheijn.svg",
      "desc": "Albert Heijn: boodschappen.",
      "pos": 3
+    },
+    {
+     "id": "uqkz1eb",
+     "name": "Bfnl",
+     "url": "https://deelnemer.bfnl.nl/#/users",
+     "color": "#6d28d9",
+     "pos": 5
     }
    ]
   },
