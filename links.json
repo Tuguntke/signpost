@@ -44,7 +44,7 @@
     {
      "id": "f7qar5y",
      "name": "Lloydsbank",
-     "url": "https://login.e-servicing.com/",
+     "url": "https://login.e-servicing.com/auth/realms/co_lloyds/protocol/openid-connect/auth?scope=openid+offline_access&state=4Pb8ZvZcgMNSf--TbqEx25Tq5ATbbo69vN-doCV02F0.KZ83Rs8z2Nc.uBl9AFLHTfGMfKhIBs7FhQ.eyJydSI6Imh0dHBzOi8vbWlqbmh5cG90aGVlay5sbG95ZHNiYW5rLm5sL0xMTy9zaWduaW4tb2lkYyIsInJ0IjoiY29kZSIsInJtIjoiZm9ybV9wb3N0Iiwic3QiOiJDZkRKOENlWVQyV2haVlZKaFREWVY4bDROOXZkbkUtQVJTRElVVzZaa0dWN3BpT1gxRjZZWW4xUndGazlIT2ZoWm1jaU55UlNNaXJJaGVoN09ZUW91VXpPMGlSb2JpTEZnT0gxM1NsTXJ0MzREVUVGMkxMUHRQaXpOUHBSajVwaTZ2bWdrTExfMGs3c3FQc3docGNWQlFtcXM0c2k5Uno2RElhV0pMLXdpR25rcmpkQzNidm5ReTFTMkxtUGwtcXNtZDRkd3ZCajhFVkRnakNoS180NjdCR1VCWmxWaDBBNzN5RTRqVzNUcGcwYXFoUUNpaTdBamRlWjJPcVB1MHo5N0t4R2RqRzZoaW1jZnNRc2tQMWhPYXRrT3NkbWNSLVRVQW1nV0J5aHJKR3B2V25FSjdXeklEOVJQYWtCOTRVTTFzMzVuaEVMcENxT3k0R0taNldUbjRDU0xOZTRXREYtV0pZSEo3WFNreGFfek1HUUhjbExSRFVXYnEtdEktSzNSanVuWlRiWDR4Rk1IRjNOYWRtQ0FwRmFCTG1JTzdGTEExaWVkbGdXNnd1NFdTRUd1WGluZlZMNjVZek5KaFNhWmxGdFVlWTFwS0NTZWlUaUp1aVI3eVRfaDI0In0&response_type=code&client_id=StaterSSORealm&redirect_uri=https%3A%2F%2Flogin.e-servicing.com%2Fauth%2Frealms%2FStaterSSO%2Fbroker%2Fco_lloyds_realm%2Fendpoint&nonce=H11g17nebmSIYWLRoEw13w",
      "color": "#0e7490",
      "icon": "icons/f-www.lloydsbank.nl.webp",
      "pos": 1
