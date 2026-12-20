@@ -80,6 +80,15 @@
      "url": "https://cnvb2c.b2clogin.com/7889c0b2-be60-4166-962e-ba83f36a7e9b/b2c_1a_signin/oauth2/v2.0/authorize?client_id=fbb41ded-f9c6-4d00-abe0-ab2001d181cf&redirect_uri=https%3A%2F%2Fmijn.cnv.nl%2Fsignin-aad-b2c_1&response_type=code%20id_token&scope=openid&state=OpenIdConnect.AuthenticationProperties%3DbktizfDgX9j8hWjffDTxjyB2qowM-COpIfOv3eejpq-RRgXjYqYKfaJ_yedge1kgnCzTBAXGliDY2Q9__flFzchTcCguohjcY5g32bIyDXQQDwJqaZNsCg6MUU7IAFoRv71k62XCXtQYh6d9H5K1rHDDLgf0su2GIgotlqejrQdxfyrY3g7kjOexQ9o3vDxPv733DC4ujLoGeVbgiG6rd2_MR4OOH0PS2eDN_MAbfKhHFuScvOHZGpUJkvJEBS36CfLupWVfs-nKQAn6Dq_iYrmEIRqqPLNoIpg96R_oj4da1ghuR-HsR11sPScgHneU3eKnL5mN7KugEh129jlI9EiEyTVRn0fMvOYVfFQ3c8OXbgt9z2j5mD4Q6KDGyoWcp6hhL2WBgTdtpEPo9Sf5Y1CwfOBajJBCJqyyZIDG8LJXpM8ea4y_AsAyPHrTlafiS9rM8IbmwXgLdOPxCSruOXT9t1V7s_S-ELnG15uMCjm9TBiWOyZmXiFWpKywiOG4X2fn6q8uj1nX6Vqad4DHBCwklAp6afiEUtH5D60OB7zMTsfXuNQJtW8LZGoivJR4dYQxPT94r5THe9txbPyc1jaMbwtandu8xdh0Jg52pD5TUYmfQPSBDPA7HplrilP9&response_mode=form_post&nonce=639333814485561022.ZTQyZGUyN2ItMGViZS00ZTNiLWEwY2QtMDA3MmFhNTk1MWIyNzExYTE3MTMtMGEzMy00MjViLTk1ZTgtZmQzMWFiYjA2Y2I3&ui_locales=nl-NL&x-client-SKU=ID_NET472&x-client-ver=8.19.2.0",
      "color": "#c2410c",
      "pos": 5
+    },
+    {
+     "id": "h8",
+     "name": "Pensioen",
+     "url": "https://www.mijnpensioenoverzicht.nl/",
+     "color": "#0f8a7e",
+     "icon": "icons/f-www.mijnpensioenoverzicht.nl.webp",
+     "desc": "Mijnpensioenoverzicht.nl: al je pensioenen bij elkaar.",
+     "pos": 6
     }
    ]
   },
@@ -93,6 +102,7 @@
    "id": "home-overheid",
    "name": "Overheid & pensioen",
    "tab": "home",
+   "cols": 5,
    "tiles": [
     {
      "id": "h6",
@@ -100,7 +110,8 @@
      "url": "https://mijn.belastingdienst.nl/mbd-pmb/Overzicht",
      "color": "#1f6fb2",
      "icon": "icons/f-mijn.belastingdienst.nl.webp",
-     "desc": "Mijn Belastingdienst: overzicht."
+     "desc": "Mijn Belastingdienst: overzicht.",
+     "pos": 0
     },
     {
      "id": "h7",
@@ -108,15 +119,8 @@
      "url": "https://www.mijnoverheid.nl/startpagina/index",
      "color": "#0e7490",
      "icon": "icons/f-www.mijnoverheid.nl.webp",
-     "desc": "Berichtenbox en persoonlijke gegevens bij de overheid."
-    },
-    {
-     "id": "h8",
-     "name": "Pensioen",
-     "url": "https://www.mijnpensioenoverzicht.nl/",
-     "color": "#0f8a7e",
-     "icon": "icons/f-www.mijnpensioenoverzicht.nl.webp",
-     "desc": "Mijnpensioenoverzicht.nl: al je pensioenen bij elkaar."
+     "desc": "Berichtenbox en persoonlijke gegevens bij de overheid.",
+     "pos": 2
     },
     {
      "id": "h12",
@@ -124,7 +128,8 @@
      "url": "https://www.arnhem.nl/",
      "color": "#1f6fb2",
      "icon": "icons/f-www.arnhem.nl.webp",
-     "desc": "Gemeente Arnhem."
+     "desc": "Gemeente Arnhem.",
+     "pos": 1
     }
    ]
   },
