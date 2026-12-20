@@ -7,7 +7,7 @@ Signpost is een persoonlijke startpagina met tegels in groepen, vergelijkbaar me
 
 ## Wat het doet
 
-1. Tegels staan in **tabbladen** (Home, CE Next N2, HvA, Minor MMCI, Vabok 4, AI) en binnen een tabblad in groepen met een kopje. Kleine groepen staan naast elkaar. De pagina onthoudt welk tabblad je het laatst open had.
+1. Tegels staan in **tabbladen** (Home, CE Next N2, HvA, Minor MMCI, Vabok 4, AI) en binnen een tabblad in groepen met een kopje, op alfabet. Kleine groepen staan naast elkaar. De pagina onthoudt welk tabblad je het laatst open had.
 2. **Vaste plekken, zoals in Symbaloo**: elke groep is een raster met vaste vakjes. Lege vakjes zie je als zachte vlakjes. **Klik op een leeg vakje** (ook buiten Bewerken), vul het adres en de naam in, en de tegel komt op die plek. Het logo wordt automatisch gezocht (zie *Logo's*). Een verwijderde tegel laat een leeg vakje achter; de rest schuift niet op. Er is altijd minstens één leeg vakje; is een groep vol, dan komt er een lege rij bij. Tegels staan standaard op alfabet. **Slepen** kan altijd, ook buiten Bewerken: klik, houd vast en laat los op een ander vakje (op een bezet vakje ruilen de tegels); die plek blijft dan vast. *Op alfabet zetten* bij een groep (Bewerken → Wijzigen) zet hem weer op alfabet. Het aantal kolommen (1–12) en het minimale aantal rijen stel je per groep in via **Bewerken → Wijzigen** bij het kopje.
 3. De tegels zijn zo groot mogelijk zolang alles op het scherm past, maximaal 104 pixels breed. Bij veel tegels worden ze kleiner, tot 56 pixels. Past het dan nog niet, dan scrol je.
 4. Elke tegel is een wit vlak met een groot logo en een korte naam eronder (Symbaloo-stijl). De beschrijving staat in de tooltip en telt mee bij het zoeken. Een klik opent de site in een nieuw tabblad.
@@ -41,7 +41,7 @@ Voor tegels zonder eigen logo haalt de pagina in de tussentijd het logo rechtstr
 - Heeft een apparaat eigen wijzigingen terwijl `links.json` intussen is veranderd, dan meldt de pagina dat. Je kiest dan zelf: jouw versie op GitHub zetten, of **Gebruik versie van GitHub**.
 - **Back-up** (onder Bewerken) geeft al je tegels als tekst om te kopiëren of terug te zetten. Daarmee neem je ook tegels over uit de eerdere versie op claude.ai.
 
-**Privacy**: de pagina zelf stuurt niets naar een server (behalve, als je automatisch opslaan aanzet, je tegels en de sleutel naar api.github.com) en laadt geen lettertypen of scripts van andere sites. Voor de logo's vraagt de browser bij elke site in je lijst één afbeelding op, zonder te vermelden waar het verzoek vandaan komt (no-referrer). Die site ziet dan wel je IP-adres. Wel zijn de repo en `links.json` openbaar: iedereen kan je tegels lezen. Zet er dus geen geheime links in (bijvoorbeeld links met een toegangscode).
+**Privacy**: de pagina zelf stuurt niets naar een server (behalve, als je automatisch opslaan aanzet, je tegels en de sleutel naar api.github.com) en laadt geen lettertypen of scripts van andere sites. Voor de logo's vraagt de browser bij elke site in je lijst één afbeelding op, zonder te vermelden waar het verzoek vandaan komt (no-referrer). Die site ziet dan wel je IP-adres. Ook bij het openen van een tegel geeft de pagina niet mee dat je van Signpost komt (geen *referrer*); dat voorkomt ook dat een inlogpagina je terugstuurt naar Signpost in plaats van naar de site zelf. Wel zijn de repo en `links.json` openbaar: iedereen kan je tegels lezen. Zet er dus geen geheime links in (bijvoorbeeld links met een toegangscode).
 
 ## GitHub Pages aanzetten (eenmalig)
 
