@@ -1046,6 +1046,12 @@
      "color": "#a16207",
      "icon": "icons/t12c.webp",
      "desc": "Overzicht en ranglijsten van AI-tools."
+    },
+    {
+     "id": "qn0f86s",
+     "name": "Aireport",
+     "url": "https://hub.aireport.nl/",
+     "color": "#c2410c"
     }
    ]
   },
