@@ -229,8 +229,15 @@
      "name": "Enphaseenergy",
      "url": "https://enlighten.enphaseenergy.com/",
      "color": "#a21caf",
-     "pos": 7,
-     "icon": "icons/f-enlighten.enphaseenergy.com.webp"
+     "icon": "icons/f-enlighten.enphaseenergy.com.webp",
+     "pos": 7
+    },
+    {
+     "id": "6cn46fb",
+     "name": "Vitens",
+     "url": "https://mijn.vitens.nl/Inloggen",
+     "color": "#6d28d9",
+     "pos": 8
     }
    ]
   },
