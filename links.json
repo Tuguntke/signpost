@@ -240,7 +240,7 @@
      "color": "#0e7490",
      "icon": "icons/f-www.ov-chipkaart.nl.webp",
      "desc": "OV-chipkaart: saldo en reishistorie.",
-     "pos": 4
+     "pos": 3
     },
     {
      "id": "h28",
@@ -267,7 +267,7 @@
      "color": "#a16207",
      "icon": "icons/s-airbnb.svg",
      "desc": "Overnachtingen bij particulieren.",
-     "pos": 3
+     "pos": 4
     },
     {
      "id": "h31",
