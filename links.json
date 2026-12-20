@@ -186,6 +186,13 @@
      "color": "#374151",
      "icon": "https://www.synology.com/img/company/branding/synology_logo_variations2-1.jpg",
      "pos": 1
+    },
+    {
+     "id": "8m296xb",
+     "name": "Ziggo Router",
+     "url": "https://192.168.178.1/login",
+     "color": "#c2410c",
+     "pos": 5
     }
    ]
   },
