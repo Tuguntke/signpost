@@ -192,7 +192,8 @@
      "name": "NAS Play Black",
      "url": "https://tuguntke.de8.quickconnect.to/",
      "color": "#a16207",
-     "pos": 4
+     "pos": 4,
+     "icon": "icons/f-tuguntke.de8.quickconnect.to.webp"
     }
    ]
   },
