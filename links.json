@@ -147,17 +147,7 @@
    "name": "Wonen & energie",
    "tab": "home",
    "cols": 4,
-   "tiles": [
-    {
-     "id": "h18",
-     "name": "Gaslicht",
-     "url": "https://www.gaslicht.com/",
-     "color": "#c2410c",
-     "icon": "icons/f-www.gaslicht.com.webp",
-     "desc": "Energieprijzen vergelijken.",
-     "pos": 0
-    }
-   ]
+   "tiles": []
   },
   {
    "id": "home-apparaten",
@@ -239,6 +229,15 @@
      "color": "#6d28d9",
      "icon": "icons/f-www.vitens.nl.webp",
      "pos": 8
+    },
+    {
+     "id": "h18",
+     "name": "Gaslicht",
+     "url": "https://www.gaslicht.com/",
+     "color": "#c2410c",
+     "icon": "icons/f-www.gaslicht.com.webp",
+     "desc": "Energieprijzen vergelijken.",
+     "pos": 9
     }
    ]
   },
