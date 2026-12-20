@@ -1384,7 +1384,8 @@
      "name": "Buurtquiz",
      "url": "https://www.buurtquiz.nl/lombok-heijenoord/wp-admin/",
      "color": "#0f8a7e",
-     "pos": 2
+     "pos": 2,
+     "icon": "icons/f-buurtquiz.nl.webp"
     }
    ]
   }
