@@ -1,5 +1,12 @@
 # Wijzigingen
 
+## 1.12.0 – 2026-12-20
+
+### Gewijzigd
+- Tegels zonder vaste plek staan standaard **op alfabet** (Nederlands, hoofdletters maakt niet uit). Wat je zelf versleept of op een leeg vakje zet, blijft staan waar je het neerzet.
+- **Slepen kan nu altijd**, ook buiten Bewerken: klik op een tegel, houd vast en laat los op een ander vakje (ook een leeg vakje of een vakje in een andere groep; op een bezet vakje ruilen ze). Gewoon klikken opent de link nog steeds. Niet in zoekresultaten en niet bij lokale tegels.
+- Groep → Wijzigen → **Op alfabet zetten** zet een groep weer op alfabet.
+
 ## 1.11.0 – 2026-12-20
 
 ### Toegevoegd

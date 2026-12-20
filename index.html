@@ -222,6 +222,7 @@ details#tMore{margin-top:12px}details#tMore summary{cursor:pointer;font-weight:7
     <div id="thSize" style="display:flex;gap:12px"><div style="flex:1"><label for="thCols">Kolommen</label><input id="thCols" type="number" min="1" max="12" inputmode="numeric"></div>
     <div style="flex:1"><label for="thRows">Rijen (minimaal)</label><input id="thRows" type="number" min="1" max="40" inputmode="numeric"></div></div>
     <p class="hint">Tegels houden hun volgorde. Er blijft altijd minstens één lege plek over.</p>
+    <p><button type="button" id="thSort" class="btn">Op alfabet zetten</button></p>
     <p id="thErr" class="err"></p>
     <div class="row">
       <button type="button" id="thDel" class="btn warn grow">Verwijderen</button>
@@ -416,11 +417,12 @@ function host(u){try{return new URL(u).hostname.replace(/^www\./,'')}catch(e){re
 function theme(){return state.themes.find(t=>t.id===cur)||state.themes[0]}
 /* ---------- vaste plekken (matrix, zoals Symbaloo) ----------
    Elke groep is een raster van cols kolommen; een tegel staat op plek pos (0 = linksboven, dan per rij).
-   Tegels zonder pos (oude bestanden, lokale tegels) vullen de eerste vrije plekken. Er is altijd minstens
+   Tegels zonder pos (oude bestanden, lokale tegels) vullen op alfabet de eerste vrije plekken. Er is altijd minstens
    één lege plek; rows is het minimale aantal rijen. */
 function colsOf(t){return t.cols||Math.min(8,Math.max(4,t.tiles.filter(x=>!x._l).length+1))}
 function cells(t){const cols=colsOf(t),out=[],rest=[];
  for(const x of t.tiles){if(inRange(x.pos,0,POS_MAX-1)&&!out[x.pos])out[x.pos]=x;else rest.push(x)}
+ rest.sort((a,b)=>a.name.localeCompare(b.name,'nl',{sensitivity:'base',numeric:true}));
  let i=0;for(const x of rest){while(out[i])i++;out[i]=x}
  const n=Math.min(Math.max((t.rows||1)*cols,Math.ceil((out.length+1)/cols)*cols),Math.ceil(POS_MAX/cols)*cols);
  return Array.from({length:n},(_,k)=>out[k]||null)}
@@ -476,7 +478,7 @@ let fitT;addEventListener('resize',()=>{clearTimeout(fitT);fitT=setTimeout(fit,1
 function tileHtml(x,inEdit){const inner=`<b>${icoHtml(x)}<i>${esc(initials(x))}</i></b><span>${esc(x.name)}</span>${x.desc?`<em>${esc(x.desc)}</em>`:''}`;
  if(inEdit&&x._l)return`<div class="tile loc" data-id="${esc(x.id)}" data-local title="Lokale tegel: wijzigen via Lokale tegels" style="--c:${x.color}">${inner}</div>`;
  return inEdit?`<button class="tile" draggable="true" data-tile="${esc(x.id)}" data-id="${esc(x.id)}" style="--c:${x.color}">${inner}</button>`
-  :`<a class="tile${x._l?' loc':''}" data-id="${esc(x.id)}"${x._l?' data-local':''} href="${esc(x.url)}" target="_blank" rel="noopener" title="${esc(x.name)}${x.desc?' – '+esc(x.desc):''}${x._l?' (lokaal)':''}
+  :`<a class="tile${x._l?' loc':''}" data-id="${esc(x.id)}"${x._l?' data-local':''}${x._l||x._t?' draggable="false"':` draggable="true" data-tile="${esc(x.id)}"`} href="${esc(x.url)}" target="_blank" rel="noopener" title="${esc(x.name)}${x.desc?' – '+esc(x.desc):''}${x._l?' (lokaal)':''}
 ${esc(x.url)}" style="--c:${x.color}">${inner}${x._t?`<small>${esc(x._t)}</small>`:''}</a>`}
 function render(){
  const q=$('#q').value.trim().toLowerCase();
@@ -503,7 +505,7 @@ function render(){
 }
 
 /* ---------- opslaan en synchroniseren via links.json ---------- */
-const APP_VERSION='1.11.0';
+const APP_VERSION='1.12.0';
 const LSB='startpagina-base',LSBJ='startpagina-base-json',LSD='startpagina-dirty',LSG='startpagina-gh';
 function setBase(j){lsSet(LSB,fnv(j));lsSet(LSBJ,j)}
 /* De workflow "Logo's zoeken" zet na een wijziging een logo bij nieuwe tegels (alleen het veld icon).
@@ -685,7 +687,7 @@ $('#tUp').onclick=()=>moveTile(-1);$('#tDown').onclick=()=>moveTile(1);
 let themeNew=false,delArmed=false;
 function openTheme(isNew){themeNew=isNew;delArmed=false;$('#dThemeT').textContent=isNew?'Nieuwe groep':'Groep wijzigen';$('#thName').value=isNew?'':theme().name;
  $('#thTabW').hidden=isNew||!state.tabs;if(state.tabs)$('#thTab').innerHTML=state.tabs.map(tb=>`<option value="${esc(tb.id)}"${!isNew&&tb.id===theme().tab?' selected':''}>${esc(tb.name)}</option>`).join('');
- const g=isNew?null:theme();$('#thCols').value=g?colsOf(g):6;$('#thRows').value=g?Math.max(g.rows||1,cells(g).length/colsOf(g)):1;
+ const g=isNew?null:theme();$('#thSort').hidden=isNew;$('#thCols').value=g?colsOf(g):6;$('#thRows').value=g?Math.max(g.rows||1,cells(g).length/colsOf(g)):1;
  $('#thDel').hidden=isNew||state.themes.length<2;$('#thDel').textContent='Verwijderen';$('#thErr').textContent='';$('#dTheme').showModal();$('#thName').focus()}
 $('#fTheme').onsubmit=e=>{e.preventDefault();const n=$('#thName').value.trim();if(!n){$('#thErr').textContent='Geef de groep een naam.';return}
  const cols=Math.round(+$('#thCols').value),rows=Math.round(+$('#thRows').value);
@@ -694,6 +696,7 @@ $('#fTheme').onsubmit=e=>{e.preventDefault();const n=$('#thName').value.trim();i
  if(themeNew){const id=slug(n);change(()=>state.themes.push(state.tabs?{id,name:n,tab:curTab,cols,rows,tiles:[]}:{id,name:n,cols,rows,tiles:[]}));scrollTo(0,document.body.scrollHeight)}
  else{const to=$('#thTab').value;change(()=>{const t=theme();t.name=n;freeze(t);t.cols=cols;if(rows>1)t.rows=rows;else delete t.rows;if(state.tabs&&to&&to!==t.tab){t.tab=to;state.themes=state.themes.filter(x=>x!==t);state.themes.push(t)}},state.tabs&&to&&to!==theme().tab?`Groep verplaatst naar ${state.tabs.find(x=>x.id===to).name}`:'')}
  $('#dTheme').close()};
+$('#thSort').onclick=()=>{const t=theme();change(()=>{freeze(t);t.tiles.forEach(x=>delete x.pos)},`“${t.name}” staat weer op alfabet`);$('#dTheme').close()};
 $('#thDel').onclick=()=>{const t=theme();if(!delArmed&&t.tiles.length){delArmed=true;$('#thDel').textContent=`Ook ${t.tiles.length} tegel${t.tiles.length>1?'s':''} weg? Klik nogmaals`;return}
  change(()=>{state.themes=state.themes.filter(x=>x.id!==t.id)},`Groep “${t.name}” verwijderd`);$('#dTheme').close()};
 
