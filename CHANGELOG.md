@@ -1,5 +1,10 @@
 # Wijzigingen
 
+## 1.13.1 – 2026-12-20
+
+### Opgelost
+- Een klik op sommige tegels (bijv. Acer service) eindigde op een 404-pagina van GitHub (`tuguntke.github.io/?code=…`). De browser gaf het adres van Signpost mee (*referrer*); de inlogpagina van zo'n site stuurt je na het automatisch inloggen terug naar dat adres in plaats van naar de eigen site. Signpost geeft geen referrer meer mee (`rel="noreferrer"` en `<meta name="referrer" content="no-referrer">`). Daardoor zien sites ook niet meer dat je via Signpost komt.
+
 ## 1.13.0 – 2026-12-20
 
 ### Gewijzigd

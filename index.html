@@ -6,6 +6,7 @@
 <title>Signpost</title>
 <meta name="description" content="Signpost: persoonlijke startpagina met tegels in groepen, zonder reclame.">
 <meta name="theme-color" content="#FBE9E6">
+<meta name="referrer" content="no-referrer">
 <link rel="preload" href="fonts/nunito-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="signpost.svg" type="image/svg+xml">
@@ -479,7 +480,7 @@ let fitT;addEventListener('resize',()=>{clearTimeout(fitT);fitT=setTimeout(fit,1
 function tileHtml(x,inEdit){const inner=`<b>${icoHtml(x)}<i>${esc(initials(x))}</i></b><span>${esc(x.name)}</span>${x.desc?`<em>${esc(x.desc)}</em>`:''}`;
  if(inEdit&&x._l)return`<div class="tile loc" data-id="${esc(x.id)}" data-local title="Lokale tegel: wijzigen via Lokale tegels" style="--c:${x.color}">${inner}</div>`;
  return inEdit?`<button class="tile" draggable="true" data-tile="${esc(x.id)}" data-id="${esc(x.id)}" style="--c:${x.color}">${inner}</button>`
-  :`<a class="tile${x._l?' loc':''}" data-id="${esc(x.id)}"${x._l?' data-local':''}${x._l||x._t?' draggable="false"':` draggable="true" data-tile="${esc(x.id)}"`} href="${esc(x.url)}" target="_blank" rel="noopener" title="${esc(x.name)}${x.desc?' – '+esc(x.desc):''}${x._l?' (lokaal)':''}
+  :`<a class="tile${x._l?' loc':''}" data-id="${esc(x.id)}"${x._l?' data-local':''}${x._l||x._t?' draggable="false"':` draggable="true" data-tile="${esc(x.id)}"`} href="${esc(x.url)}" target="_blank" rel="noopener noreferrer" title="${esc(x.name)}${x.desc?' – '+esc(x.desc):''}${x._l?' (lokaal)':''}
 ${esc(x.url)}" style="--c:${x.color}">${inner}${x._t?`<small>${esc(x._t)}</small>`:''}</a>`}
 function render(){
  const q=$('#q').value.trim().toLowerCase();
@@ -507,7 +508,7 @@ function render(){
 }
 
 /* ---------- opslaan en synchroniseren via links.json ---------- */
-const APP_VERSION='1.13.0';
+const APP_VERSION='1.13.1';
 const LSB='startpagina-base',LSBJ='startpagina-base-json',LSD='startpagina-dirty',LSG='startpagina-gh';
 function setBase(j){lsSet(LSB,fnv(j));lsSet(LSBJ,j)}
 /* De workflow "Logo's zoeken" zet na een wijziging een logo bij nieuwe tegels (alleen het veld icon).
