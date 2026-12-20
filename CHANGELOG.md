@@ -1,5 +1,20 @@
 # Wijzigingen
 
+## 1.11.0 – 2026-12-20
+
+### Toegevoegd
+- **Vaste plekken, zoals in Symbaloo**: elke groep is een raster met vaste vakjes. Lege vakjes zijn zichtbaar als zachte vlakjes. Klik op een leeg vakje (ook buiten Bewerken), vul het adres en de naam in en kies Opslaan; de tegel komt precies op die plek.
+- Verwijder je een tegel, dan blijft zijn vakje leeg; de andere tegels schuiven niet op. Er is altijd minstens één leeg vakje. Is een groep vol, dan komt er een lege rij bij.
+- In Bewerken sleep je een tegel naar elk vakje, ook een leeg vakje of een vakje in een andere groep. Op een bezet vakje ruilen de twee tegels van plek. ◀ en ▶ in het tegelvenster schuiven een tegel één vakje op.
+- Per groep stel je onder **Wijzigen** het aantal **kolommen** (1–12) en het minimale aantal **rijen** in.
+- **Logo's zoeken** (`.github/workflows/logos.yml`, `.github/scripts/logos.py`): na elke wijziging van `links.json` zoekt GitHub een logo voor tegels zonder logo. Eerst een bestaand logo in `icons/`, anders het beste logo van de site zelf (apple-touch-icon, webmanifest, `<link rel="icon">`, `/favicon.ico`, zo nodig van de hoofdsite). Het logo komt als `icons/f-<site>.webp` in de repo en de tegel krijgt `icon`. Niets gevonden: na 7 dagen opnieuw (`.github/logos-niet-gevonden.json`).
+- Met een GitHub-sleutel kijkt de pagina na het opslaan (na ruim 1 en na 3 minuten) of er logo's zijn bijgekomen. Heeft GitHub alleen logo's toegevoegd terwijl je op dit apparaat verder werkte, dan neemt de pagina die stil over in plaats van te vragen welke versie je wilt houden.
+
+### Gewijzigd
+- Tegelvenster: eerst Adres, dan Naam. Beschrijving, logo-adres, letters, kleur en groep staan onder **Meer opties**.
+- Op een smal scherm worden de tegels kleiner (tot 44 pixels) en pas daarna krijgt een raster minder kolommen.
+- `links.json`: groepen kunnen `cols` en `rows` hebben, tegels `pos` (plek in het raster, 0 = linksboven, dan per rij). Bestanden zonder deze velden werken nog: de tegels vullen dan de eerste vakjes in hun volgorde.
+
 ## 1.10.1 – 2026-12-17
 
 ### Toegevoegd

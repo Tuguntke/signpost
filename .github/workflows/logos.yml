@@ -1,0 +1,39 @@
+# Zoekt een logo voor nieuwe tegels in links.json (tegels zonder "icon").
+# Draait na elke wijziging van links.json op main. Zet het logo in icons/ en het veld "icon"
+# in links.json, en commit dat. Wijzigt verder niets.
+# Een commit van deze workflow start de workflow niet opnieuw (GitHub start geen workflows
+# voor pushes met de standaard GITHUB_TOKEN).
+name: Logo's zoeken
+on:
+  push:
+    branches: [main]
+    paths: [links.json]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: logos
+  cancel-in-progress: false
+jobs:
+  logos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: pip install --quiet pillow
+      - name: Logo's zoeken
+        run: python3 .github/scripts/logos.py links.json
+      - name: Opslaan
+        run: |
+          git add -A icons links.json .github/logos-niet-gevonden.json
+          if git diff --cached --quiet; then echo "Niets nieuws."; exit 0; fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+            commit -q -m "Signpost: logo's voor nieuwe tegels"
+          for i in 1 2 3; do
+            git push -q origin HEAD:main && exit 0
+            sleep 5
+            git pull -q --rebase origin main || { git rebase --abort; echo "Botsing met een nieuwere links.json; volgende keer opnieuw."; exit 0; }
+          done
+          exit 1

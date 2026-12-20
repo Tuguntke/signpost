@@ -154,6 +154,16 @@ dialog input,dialog select,dialog textarea{border-radius:var(--m-input-radius);b
 #toast{border-radius:var(--m-btn-radius);background:var(--m-text);color:var(--m-bg);box-shadow:0 10px 30px -12px rgba(0,0,0,.5)}
 #toast button{border-radius:var(--m-btn-radius);background:var(--m-primary-bg);color:var(--m-primary-text)}
 #status.ok i{background:var(--m-ok)}#status.warn i{background:var(--m-focus)}
+/* Vaste plekken: raster per groep; lege plekken als zachte vakjes, klik = link toevoegen */
+.grid.mx{display:grid;grid-template-columns:repeat(var(--cols),var(--ts));grid-auto-rows:var(--ts)}
+.tile.slot{background:color-mix(in srgb,var(--m-card) 45%,transparent);-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:none;border:1.5px dashed color-mix(in srgb,var(--m-muted) 35%,transparent);color:var(--m-muted);padding:0}
+.tile.slot b{background:none;color:inherit;font-size:calc(var(--ts)*.36);font-weight:400;opacity:0;transition:opacity .12s}
+.tile.slot:hover,.tile.slot:focus-visible,.tile.slot.over{border-color:var(--m-focus);background:var(--m-card)}
+.tile.slot:hover b,.tile.slot:focus-visible b,.edit .tile.slot b{opacity:.8}
+.edit .tile.slot{outline:0}
+.tile.slot.over{box-shadow:none;outline:2px solid var(--m-focus);outline-offset:-2px}
+@media(hover:none){.tile.slot b{opacity:.5}}
+details#tMore{margin-top:12px}details#tMore summary{cursor:pointer;font-weight:700;font-size:14px;padding:12px 0;min-height:44px}
 @media(prefers-reduced-motion:reduce){.tile{transition:none}.tile:hover{transform:none}}
 /* Op een smal scherm is de kop hoog (zoekveld en knop eronder): dan niet vast bovenaan */
 @media(max-width:700px){header{position:static}}
@@ -181,18 +191,21 @@ dialog input,dialog select,dialog textarea{border-radius:var(--m-input-radius);b
 <dialog id="dTile">
   <form id="fTile">
     <h2 id="dTileT">Tegel</h2>
+    <label for="tUrl">Adres (URL)</label><input id="tUrl" required inputmode="url" placeholder="bijv. nos.nl">
     <label for="tName">Naam</label><input id="tName" required maxlength="40">
-    <label for="tUrl">Adres</label><input id="tUrl" required inputmode="url" placeholder="bijv. nos.nl">
-    <label for="tLbl">Letters op de tegel (leeg = automatisch)</label><input id="tLbl" maxlength="3">
+    <p id="tLogoHint" class="hint">Het logo wordt automatisch gezocht.</p>
+    <details id="tMore"><summary>Meer opties</summary>
     <label for="tDesc">Korte beschrijving</label><input id="tDesc" maxlength="120">
-    <label for="tIco">Logo-adres (leeg = automatisch van de site)</label><input id="tIco" inputmode="url" placeholder="https://…/logo.png">
+    <label for="tIco">Logo-adres (leeg = automatisch zoeken)</label><input id="tIco" inputmode="url" placeholder="https://…/logo.png">
+    <label for="tLbl">Letters op de tegel als er geen logo is (leeg = automatisch)</label><input id="tLbl" maxlength="3">
     <label>Kleur</label><div id="tCol" class="sw"></div>
     <label for="tTheme">Groep</label><select id="tTheme"></select>
+    </details>
     <p id="tErr" class="err"></p>
     <div class="row">
       <button type="button" id="tDel" class="btn warn grow">Verwijderen</button>
-      <button type="button" id="tUp" class="btn" title="Naar voren">◀</button>
-      <button type="button" id="tDown" class="btn" title="Naar achteren">▶</button>
+      <button type="button" id="tUp" class="btn" title="Eén plek naar links" aria-label="Eén plek naar links">◀</button>
+      <button type="button" id="tDown" class="btn" title="Eén plek naar rechts" aria-label="Eén plek naar rechts">▶</button>
     </div>
     <div class="row">
       <button type="button" class="btn" data-close>Annuleren</button>
@@ -206,6 +219,9 @@ dialog input,dialog select,dialog textarea{border-radius:var(--m-input-radius);b
     <h2 id="dThemeT">Groep</h2>
     <label for="thName">Naam</label><input id="thName" required maxlength="30">
     <div id="thTabW"><label for="thTab">Tabblad</label><select id="thTab"></select></div>
+    <div id="thSize" style="display:flex;gap:12px"><div style="flex:1"><label for="thCols">Kolommen</label><input id="thCols" type="number" min="1" max="12" inputmode="numeric"></div>
+    <div style="flex:1"><label for="thRows">Rijen (minimaal)</label><input id="thRows" type="number" min="1" max="40" inputmode="numeric"></div></div>
+    <p class="hint">Tegels houden hun volgorde. Er blijft altijd minstens één lege plek over.</p>
     <p id="thErr" class="err"></p>
     <div class="row">
       <button type="button" id="thDel" class="btn warn grow">Verwijderen</button>
@@ -370,7 +386,9 @@ try{applyThema(themaJson?JSON.parse(themaJson):null)}catch(e){applyThema(null)}
 function valid(s){return s&&Array.isArray(s.themes)&&s.themes.length&&s.themes.every(t=>t&&typeof t.id==='string'&&typeof t.name==='string'&&Array.isArray(t.tiles))}
 /* Tabbladen zijn optioneel: {tabs:[{id,name}]} en per groep "tab". Zonder tabs werkt alles zoals voorheen. */
 function cleanTabs(s){const out=[];if(Array.isArray(s.tabs))for(const t of s.tabs)if(t&&typeof t.id==='string'&&t.id&&typeof t.name==='string'&&!out.some(x=>x.id===t.id))out.push({id:t.id,name:t.name.slice(0,30)});return out}
-function clean(s){const tabs=cleanTabs(s);return{v:1,...(tabs.length?{tabs}:{}),themes:s.themes.map(t=>({id:String(t.id),name:String(t.name).slice(0,30),...(tabs.length?{tab:tabs.some(x=>x.id===t.tab)?t.tab:tabs[0].id}:{}),tiles:t.tiles.filter(x=>x&&/^https?:\/\//.test(x.url)).map(x=>({id:String(x.id||uid()),name:String(x.name||'').slice(0,40),url:String(x.url),color:COLORS.includes(x.color)?x.color:COLORS[0],...(x.label?{label:String(x.label).slice(0,3)}:{}),...(okIcon(x.icon)?{icon:String(x.icon)}:{}),...(x.desc?{desc:String(x.desc).slice(0,120)}:{})}))}))}}
+function clean(s){const tabs=cleanTabs(s);return{v:1,...(tabs.length?{tabs}:{}),themes:s.themes.map(t=>({id:String(t.id),name:String(t.name).slice(0,30),...(tabs.length?{tab:tabs.some(x=>x.id===t.tab)?t.tab:tabs[0].id}:{}),...(inRange(t.cols,1,COLS_MAX)?{cols:t.cols}:{}),...(inRange(t.rows,1,40)?{rows:t.rows}:{}),tiles:t.tiles.filter(x=>x&&/^https?:\/\//.test(x.url)).map(x=>({id:String(x.id||uid()),name:String(x.name||'').slice(0,40),url:String(x.url),color:COLORS.includes(x.color)?x.color:COLORS[0],...(x.label?{label:String(x.label).slice(0,3)}:{}),...(okIcon(x.icon)?{icon:String(x.icon)}:{}),...(x.desc?{desc:String(x.desc).slice(0,120)}:{}),...(inRange(x.pos,0,POS_MAX-1)?{pos:x.pos}:{})}))}))}}
+const COLS_MAX=12,POS_MAX=480;
+function inRange(v,lo,hi){return Number.isInteger(v)&&v>=lo&&v<=hi}
 function okIcon(v){return typeof v==='string'&&(/^https:\/\//.test(v)||/^icons\/[\w.-]+$/.test(v))}
 
 let hashDone=false,state,isSample=false,edit=false,cur,undoState=null,toastT;
@@ -396,6 +414,19 @@ function slug(name){let b=name.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g
 function initials(t){if(t.label)return t.label;const w=t.name.match(/[\p{L}\p{N}][^\s]*/gu)||[];const f=x=>x.match(/[\p{L}\p{N}]/u)[0];if(!w.length)return'?';return(w.length>1?f(w[0])+f(w[1]):f(w[0])).toUpperCase()}
 function host(u){try{return new URL(u).hostname.replace(/^www\./,'')}catch(e){return''}}
 function theme(){return state.themes.find(t=>t.id===cur)||state.themes[0]}
+/* ---------- vaste plekken (matrix, zoals Symbaloo) ----------
+   Elke groep is een raster van cols kolommen; een tegel staat op plek pos (0 = linksboven, dan per rij).
+   Tegels zonder pos (oude bestanden, lokale tegels) vullen de eerste vrije plekken. Er is altijd minstens
+   één lege plek; rows is het minimale aantal rijen. */
+function colsOf(t){return t.cols||Math.min(8,Math.max(4,t.tiles.filter(x=>!x._l).length+1))}
+function cells(t){const cols=colsOf(t),out=[],rest=[];
+ for(const x of t.tiles){if(inRange(x.pos,0,POS_MAX-1)&&!out[x.pos])out[x.pos]=x;else rest.push(x)}
+ let i=0;for(const x of rest){while(out[i])i++;out[i]=x}
+ const n=Math.min(Math.max((t.rows||1)*cols,Math.ceil((out.length+1)/cols)*cols),Math.ceil(POS_MAX/cols)*cols);
+ return Array.from({length:n},(_,k)=>out[k]||null)}
+/* legt de huidige plekken van een groep vast, zodat ze niet verschuiven als er iets verandert */
+function freeze(t){t.cols=colsOf(t);cells(t).forEach((x,k)=>{if(x)x.pos=k})}
+function freePos(t,from){const c=cells(t);let k=from||0;while(k<c.length&&c[k])k++;return k}
 
 /* ---------- logo's: rechtstreeks van de site zelf, geen externe dienst ---------- */
 /* Volgorde: eigen logo-adres, /apple-touch-icon.png, /favicon.ico, anders letters.
@@ -425,10 +456,18 @@ document.addEventListener('error',e=>{const im=e.target;if(im.tagName!=='IMG'||!
  im.remove();if(navigator.onLine){icoMem[icoKey(x)]={none:Date.now()};icoSave()}},true);
 
 /* ---------- tegels zo groot mogelijk, zolang alles op het scherm past ---------- */
-const TS_MIN=56,TS_MAX=104;
+const TS_MIN=56,TS_MAX=104,TS_NARROW=44;
 function fit(){const r=document.documentElement;
+ /* breedte: het breedste raster moet passen; op een smal scherm kleinere tegels, en pas daaronder minder kolommen */
+ const W=$('#grid').clientWidth||innerWidth,grids=[...document.querySelectorAll('.grid.mx')];
+ const tsFor=c=>Math.floor((W-2*(c-1))/(c+.12*(c-1)));
+ const maxCols=grids.reduce((m,g)=>Math.max(m,+g.dataset.cols),1);
+ let top=Math.min(TS_MAX,tsFor(maxCols)),bottom=TS_MIN;
+ if(top<TS_MIN){bottom=top=Math.max(TS_NARROW,top)}
+ let cmax=maxCols;while(cmax>1&&tsFor(cmax)<top)cmax--;
+ grids.forEach(g=>g.style.setProperty('--cols',Math.min(+g.dataset.cols,cmax)));
  const fits=n=>{r.style.setProperty('--ts',n+'px');r.classList.toggle('nodesc',n<80);return r.scrollHeight<=innerHeight+1};
- if(fits(TS_MAX))return;let lo=TS_MIN,hi=TS_MAX;
+ if(fits(top))return;let lo=bottom,hi=top;
  while(hi-lo>2){const m=(lo+hi)>>1;if(fits(m))lo=m;else hi=m}
  r.style.setProperty('--ts',lo+'px');r.classList.toggle('nodesc',lo<80)}
 let fitT;addEventListener('resize',()=>{clearTimeout(fitT);fitT=setTimeout(fit,100)});
@@ -452,19 +491,32 @@ function render(){
  }else{
   bar.hidden=!edit&&!isSample;
   const pubTab=!tab||(state.tabs||[]).some(t=>t.id===tab);
-  bar.innerHTML=edit?`<button class="btn" data-newtheme${pubTab?'':' disabled'}>+ Groep</button><button class="btn" data-newtab>+ Tabblad</button>${tab&&pubTab?'<button class="btn" data-edittab>Tabblad wijzigen</button>':''}<button class="btn" data-local>Lokale tegels</button><button class="btn" data-backup>Back-up</button><button class="btn" data-gh>${ghTok?'GitHub-koppeling':'Automatisch opslaan'}</button><span>Sleep tegels om de volgorde te wijzigen, ook naar een andere groep. Tegels met een oranje stip staan alleen op dit apparaat.</span>`
+  bar.innerHTML=edit?`<button class="btn" data-newtheme${pubTab?'':' disabled'}>+ Groep</button><button class="btn" data-newtab>+ Tabblad</button>${tab&&pubTab?'<button class="btn" data-edittab>Tabblad wijzigen</button>':''}<button class="btn" data-local>Lokale tegels</button><button class="btn" data-backup>Back-up</button><button class="btn" data-gh>${ghTok?'GitHub-koppeling':'Automatisch opslaan'}</button><span>Sleep een tegel naar een andere plek, ook een lege of in een andere groep (op een bezette plek ruilen ze). Klik op een lege plek om een link toe te voegen. Tegels met een oranje stip staan alleen op dit apparaat.</span>`
    :'Dit zijn voorbeeldtegels. Kies Bewerken om je eigen links toe te voegen.';
   const vis=v.themes.filter(t=>(!tab||t.tab===tab)&&(edit||t.tiles.length)),pub=vis.filter(t=>!t._l);
   $('#grid').innerHTML=vis.map(t=>{const i=pub.indexOf(t),ed=edit&&!t._l;return`<section data-theme="${esc(t.id)}"${t._l?' data-local':''}><h2>${esc(t.name)}${ed?`<button class="btn" data-rename>Wijzigen</button><button class="btn" data-tmove="-1" title="Groep omhoog"${i?'':' disabled'}>▲</button><button class="btn" data-tmove="1" title="Groep omlaag"${i<pub.length-1?'':' disabled'}>▼</button>`:''}</h2>`
-   +`<div class="grid">${t.tiles.map(x=>tileHtml(x,edit)).join('')}${ed?'<button class="tile add" data-newtile><b>+</b><span>Tegel toevoegen</span></button>':''}</div>`
+   +(t._l?`<div class="grid">${t.tiles.map(x=>tileHtml(x,edit)).join('')}</div>`
+    :`<div class="grid mx" style="--cols:${colsOf(t)}" data-cols="${colsOf(t)}">${cells(t).map((x,k)=>x?tileHtml(x,edit):`<button class="tile slot" data-slot="${k}" aria-label="Lege plek: link toevoegen" title="Link toevoegen"><b aria-hidden="true">+</b></button>`).join('')}</div>`)
    +`</section>`}).join('')+(vis.length?'':'<p class="empty">Nog geen groepen in dit tabblad.</p>');
  }
  fit();
 }
 
 /* ---------- opslaan en synchroniseren via links.json ---------- */
-const APP_VERSION='1.10.1';
-const LSB='startpagina-base',LSD='startpagina-dirty',LSG='startpagina-gh';
+const APP_VERSION='1.11.0';
+const LSB='startpagina-base',LSBJ='startpagina-base-json',LSD='startpagina-dirty',LSG='startpagina-gh';
+function setBase(j){lsSet(LSB,fnv(j));lsSet(LSBJ,j)}
+/* De workflow "Logo's zoeken" zet na een wijziging een logo bij nieuwe tegels (alleen het veld icon).
+   Verschilt GitHub alleen daarin van de versie waarop jouw wijzigingen gebaseerd zijn, dan neemt de pagina
+   die logo's stil over in plaats van te vragen welke versie je wilt houden. */
+function iconMerge(rj){const bj=lsGet(LSBJ);if(!bj||typeof rj!=='string')return false;let B,R;try{B=clean(JSON.parse(bj));R=JSON.parse(rj)}catch(e){return false}
+ const had={};B.themes.forEach(t=>t.tiles.forEach(x=>{had[x.id]=!!x.icon}));const add={};
+ R.themes.forEach(t=>t.tiles.forEach(x=>{if(x.icon&&had[x.id]===false){add[x.id]=x.icon;delete x.icon}}));
+ if(!Object.keys(add).length||JSON.stringify(clean(R))!==JSON.stringify(B))return false;
+ state.themes.forEach(t=>t.tiles.forEach(x=>{if(!x.icon&&add[x.id])x.icon=add[x.id]}));
+ state=clean(state);setBase(rj);const now=JSON.stringify(state);lsSet(LS,now);dirty=now!==rj;lsSet(LSD,dirty?'1':'');render();return true}
+/* na opslaan met tegels zonder logo: straks kijken of GitHub er een logo bij heeft gezet */
+let logoT=[];function logoPoll(){if(!state.themes.some(t=>t.tiles.some(x=>!x.icon)))return;logoT.forEach(clearTimeout);logoT=[75e3,18e4].map(ms=>setTimeout(()=>{if(document.visibilityState==='visible')loadRemote()},ms))}
 const REPO=location.hostname.endsWith('.github.io')&&location.pathname.split('/')[1]?location.hostname.split('.')[0]+'/'+location.pathname.split('/')[1]:'Tuguntke/signpost';
 const API='https://api.github.com/repos/'+REPO+'/contents/links.json';
 let dirty=lsGet(LSD)==='1',remoteJson; /* undefined = laden, false = niet bereikbaar, tekst = inhoud */
@@ -492,11 +544,11 @@ function showStatus(){
 }
 function commit(prev){
  if(prev){undoState=prev}
- isSample=false;const s=JSON.stringify(state);lsSet(LS,s);
+ isSample=false;state=clean(state);const s=JSON.stringify(state);lsSet(LS,s); /* vaste sleutelvolgorde, gelijk aan links.json */
  dirty=typeof remoteJson==='string'?s!==remoteJson:true;lsSet(LSD,dirty?'1':'');
  render();showStatus();ghSchedule();
 }
-function adopt(){state=JSON.parse(remoteJson);isSample=false;dirty=false;lsSet(LS,remoteJson);lsSet(LSB,fnv(remoteJson));lsSet(LSD,'');if(ghState!=='auth')ghState='';if(!document.querySelector('dialog[open]'))render();if(!hashDone)toHash();showStatus()}
+function adopt(){state=JSON.parse(remoteJson);isSample=false;dirty=false;lsSet(LS,remoteJson);setBase(remoteJson);lsSet(LSD,'');if(ghState!=='auth')ghState='';if(!document.querySelector('dialog[open]'))render();if(!hashDone)toHash();showStatus()}
 const ghHead=()=>({Authorization:'Bearer '+ghTok,Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'});
 function b64enc(s){const b=new TextEncoder().encode(s);let o='';for(let i=0;i<b.length;i+=8192)o+=String.fromCharCode.apply(null,b.subarray(i,i+8192));return btoa(o)}
 function b64dec(s){const bin=atob(s.replace(/\s/g,''));const b=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)b[i]=bin.charCodeAt(i);return new TextDecoder().decode(b)}
@@ -514,9 +566,9 @@ async function loadRemote(){
   let p;try{p=await fetchRemote()}catch(e){if(!e||!e.auth)throw e;const r=await fetch('links.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw 0;p=await r.json()}
   if(!valid(p))throw 0;
   remoteJson=JSON.stringify(clean(p));
-  if(JSON.stringify(state)===remoteJson){dirty=false;lsSet(LSD,'');lsSet(LSB,fnv(remoteJson));if(ghState!=='auth')ghState=''}
+  if(JSON.stringify(state)===remoteJson){dirty=false;lsSet(LSD,'');setBase(remoteJson);if(ghState!=='auth')ghState=''}
   else if(!dirty||isSample){adopt();return}
-  else ghSchedule(0);
+  else{if(lsGet(LSB)!==fnv(remoteJson))iconMerge(remoteJson);ghSchedule(0)}
  }catch(e){if(remoteJson===undefined)remoteJson=false}
  showStatus();
 }
@@ -544,18 +596,20 @@ async function ghPush(force){
  if(!ghTok||!dirty)return;if(ghBusy){ghAgain=true;return}
  ghBusy=true;try{
   if(!ghSha||typeof remoteJson!=='string'){try{const p=await fetchRemote();if(valid(p))remoteJson=JSON.stringify(clean(p))}catch(e){remoteJson=remoteJson||false;showStatus();return}}
-  if(!force&&lsGet(LSB)!==fnv(remoteJson)){ghState='conflict';showStatus();return}
+  if(!force&&lsGet(LSB)!==fnv(remoteJson)&&!iconMerge(remoteJson)){ghState='conflict';showStatus();return}
+  if(!dirty){ghState='';showStatus();return}
   ghState='saving';showStatus();
   const body=JSON.stringify(state,null,1)+'\n',sent=JSON.stringify(state);
   const r=await fetch(API,{method:'PUT',headers:{...ghHead(),'Content-Type':'application/json'},body:JSON.stringify({message:'Signpost: tegels bijgewerkt',content:b64enc(body),sha:ghSha,branch:'main'})});
   if(r.status===401||r.status===403){ghState='auth';showStatus();return}
   if(r.status===409||r.status===422){/* iemand anders was eerder: nieuwe versie ophalen en laten kiezen */
    ghSha=null;try{const p=await fetchRemote();if(valid(p))remoteJson=JSON.stringify(clean(p))}catch(e){}
-   if(typeof remoteJson==='string'&&remoteJson===JSON.stringify(state)){dirty=false;lsSet(LSD,'');lsSet(LSB,fnv(remoteJson));ghState=''}else ghState='conflict';
+   if(typeof remoteJson==='string'&&remoteJson===JSON.stringify(state)){dirty=false;lsSet(LSD,'');setBase(remoteJson);ghState=''}
+   else if(iconMerge(remoteJson)){ghState='';ghAgain=dirty}else ghState='conflict';
    showStatus();return}
   if(!r.ok){ghState='error';showStatus();return}
-  const j=await r.json();ghSha=j.content&&j.content.sha;remoteJson=sent;lsSet(LSB,fnv(sent));
-  dirty=JSON.stringify(state)!==sent;lsSet(LSD,dirty?'1':'');ghState='';showStatus();
+  const j=await r.json();ghSha=j.content&&j.content.sha;remoteJson=sent;setBase(sent);
+  dirty=JSON.stringify(state)!==sent;lsSet(LSD,dirty?'1':'');ghState='';showStatus();logoPoll();
  }catch(e){remoteJson=remoteJson||false;ghState='error';showStatus()}
  finally{ghBusy=false;if(ghAgain){ghAgain=false;ghSchedule(0)}}
 }
@@ -586,9 +640,10 @@ document.addEventListener('visibilitychange',()=>{if(document.visibilityState===
 addEventListener('online',()=>loadRemote());
 
 /* ---------- tegel-dialoog ---------- */
-let editId=null,editColor=COLORS[0];
-function openTile(id){
- editId=id;const t=theme();const x=id?t.tiles.find(y=>y.id===id):null;
+let editId=null,editColor=COLORS[0],editSlot=null;
+function openTile(id,slot){
+ editId=id;editSlot=Number.isInteger(slot)?slot:null;const t=theme();const x=id?t.tiles.find(y=>y.id===id):null;
+ $('#tMore').open=!!x;$('#tLogoHint').hidden=!!x;
  $('#dTileT').textContent=x?'Tegel wijzigen':'Nieuwe tegel';
  $('#tName').value=x?x.name:'';nameAuto=!x;$('#tUrl').value=x?x.url:'';$('#tLbl').value=x&&x.label?x.label:'';$('#tIco').value=x&&x.icon?x.icon:'';$('#tDesc').value=x&&x.desc?x.desc:'';
  editColor=x?x.color:COLORS[t.tiles.length%COLORS.length];drawSw();
@@ -614,24 +669,30 @@ $('#fTile').onsubmit=e=>{
  change(()=>{
   const src=theme();let x=editId?src.tiles.find(y=>y.id===editId):null;
   const data={name,url,color:editColor};
+  const dst=state.themes.find(t=>t.id===to);
   if(x){Object.assign(x,data);if(lbl)x.label=lbl;else delete x.label;if(ico)x.icon=ico;else delete x.icon;if(desc)x.desc=desc;else delete x.desc;
-   if(to!==src.id){src.tiles=src.tiles.filter(y=>y!==x);state.themes.find(t=>t.id===to).tiles.push(x)}}
-  else{x={id:uid(),...data};if(lbl)x.label=lbl;if(ico)x.icon=ico;if(desc)x.desc=desc;state.themes.find(t=>t.id===to).tiles.push(x)}
- });
+   if(to!==src.id){freeze(src);freeze(dst);src.tiles=src.tiles.filter(y=>y!==x);x.pos=freePos(dst);dst.tiles.push(x)}}
+  else{x={id:uid(),...data};if(lbl)x.label=lbl;if(ico)x.icon=ico;if(desc)x.desc=desc;freeze(dst);
+   const c=cells(dst);x.pos=to===src.id&&editSlot!==null&&!c[editSlot]?editSlot:freePos(dst);dst.tiles.push(x)}
+ },!editId?(ico?'Tegel toegevoegd':ghTok?'Tegel toegevoegd. Het logo wordt binnen een paar minuten gezocht.':'Tegel toegevoegd. Het logo wordt gezocht zodra links.json op GitHub staat.'):'');
  $('#dTile').close();
 };
-$('#tDel').onclick=()=>{const t=theme();const x=t.tiles.find(y=>y.id===editId);change(()=>{t.tiles=t.tiles.filter(y=>y.id!==editId)},`“${x.name}” verwijderd`);$('#dTile').close()};
-function moveTile(d){const t=theme();const i=t.tiles.findIndex(y=>y.id===editId),j=i+d;if(j<0||j>=t.tiles.length)return;change(()=>{const [x]=t.tiles.splice(i,1);t.tiles.splice(j,0,x)})}
+$('#tDel').onclick=()=>{const t=theme();const x=t.tiles.find(y=>y.id===editId);change(()=>{freeze(t);t.tiles=t.tiles.filter(y=>y.id!==editId)},`“${x.name}” verwijderd`);$('#dTile').close()};
+function moveTile(d){const t=theme();change(()=>{freeze(t);const x=t.tiles.find(y=>y.id===editId),p=x.pos+d;if(p<0||p>=POS_MAX)return;const o=t.tiles.find(y=>y.pos===p);if(o)o.pos=x.pos;x.pos=p})}
 $('#tUp').onclick=()=>moveTile(-1);$('#tDown').onclick=()=>moveTile(1);
 
 /* ---------- thema-dialoog ---------- */
 let themeNew=false,delArmed=false;
 function openTheme(isNew){themeNew=isNew;delArmed=false;$('#dThemeT').textContent=isNew?'Nieuwe groep':'Groep wijzigen';$('#thName').value=isNew?'':theme().name;
  $('#thTabW').hidden=isNew||!state.tabs;if(state.tabs)$('#thTab').innerHTML=state.tabs.map(tb=>`<option value="${esc(tb.id)}"${!isNew&&tb.id===theme().tab?' selected':''}>${esc(tb.name)}</option>`).join('');
+ const g=isNew?null:theme();$('#thCols').value=g?colsOf(g):6;$('#thRows').value=g?Math.max(g.rows||1,cells(g).length/colsOf(g)):1;
  $('#thDel').hidden=isNew||state.themes.length<2;$('#thDel').textContent='Verwijderen';$('#thErr').textContent='';$('#dTheme').showModal();$('#thName').focus()}
 $('#fTheme').onsubmit=e=>{e.preventDefault();const n=$('#thName').value.trim();if(!n){$('#thErr').textContent='Geef de groep een naam.';return}
- if(themeNew){const id=slug(n);change(()=>state.themes.push(state.tabs?{id,name:n,tab:curTab,tiles:[]}:{id,name:n,tiles:[]}));scrollTo(0,document.body.scrollHeight)}
- else{const to=$('#thTab').value;change(()=>{const t=theme();t.name=n;if(state.tabs&&to&&to!==t.tab){t.tab=to;state.themes=state.themes.filter(x=>x!==t);state.themes.push(t)}},state.tabs&&to&&to!==theme().tab?`Groep verplaatst naar ${state.tabs.find(x=>x.id===to).name}`:'')}
+ const cols=Math.round(+$('#thCols').value),rows=Math.round(+$('#thRows').value);
+ if(!inRange(cols,1,COLS_MAX)){$('#thErr').textContent=`Kies 1 tot ${COLS_MAX} kolommen.`;return}
+ if(!inRange(rows,1,40)){$('#thErr').textContent='Kies 1 tot 40 rijen.';return}
+ if(themeNew){const id=slug(n);change(()=>state.themes.push(state.tabs?{id,name:n,tab:curTab,cols,rows,tiles:[]}:{id,name:n,cols,rows,tiles:[]}));scrollTo(0,document.body.scrollHeight)}
+ else{const to=$('#thTab').value;change(()=>{const t=theme();t.name=n;freeze(t);t.cols=cols;if(rows>1)t.rows=rows;else delete t.rows;if(state.tabs&&to&&to!==t.tab){t.tab=to;state.themes=state.themes.filter(x=>x!==t);state.themes.push(t)}},state.tabs&&to&&to!==theme().tab?`Groep verplaatst naar ${state.tabs.find(x=>x.id===to).name}`:'')}
  $('#dTheme').close()};
 $('#thDel').onclick=()=>{const t=theme();if(!delArmed&&t.tiles.length){delArmed=true;$('#thDel').textContent=`Ook ${t.tiles.length} tegel${t.tiles.length>1?'s':''} weg? Klik nogmaals`;return}
  change(()=>{state.themes=state.themes.filter(x=>x.id!==t.id)},`Groep “${t.name}” verwijderd`);$('#dTheme').close()};
@@ -682,7 +743,8 @@ $('#bar').onclick=e=>{const b=e.target.closest('button');if(!b)return;
  else if(b.dataset.local!==undefined)openLocal();
  else if(b.dataset.gh!==undefined)openGh()};
 $('#tabs').onclick=e=>{const b=e.target.closest('[data-tab]');if(!b)return;setTab(b.dataset.tab);if($('#q').value){$('#q').value=''}history.replaceState(null,'','#'+b.dataset.tab);scrollTo(0,0);render()};
-$('#grid').onclick=e=>{if(!edit||$('#q').value.trim())return;if(e.target.closest('.tile.loc')){toast('Lokale tegel: wijzigen via Lokale tegels');return}const b=e.target.closest('button');if(!b)return;const sec=b.closest('section');if(!sec||sec.hasAttribute('data-local'))return;cur=sec.dataset.theme;
+$('#grid').onclick=e=>{const sl=e.target.closest('[data-slot]');if(sl&&!$('#q').value.trim()){const sec=sl.closest('section');if(!sec||sec.hasAttribute('data-local'))return;cur=sec.dataset.theme;openTile(null,+sl.dataset.slot);return}
+ if(!edit||$('#q').value.trim())return;if(e.target.closest('.tile.loc')){toast('Lokale tegel: wijzigen via Lokale tegels');return}const b=e.target.closest('button');if(!b)return;const sec=b.closest('section');if(!sec||sec.hasAttribute('data-local'))return;cur=sec.dataset.theme;
  if(b.dataset.newtile!==undefined)openTile(null);
  else if(b.dataset.tile)openTile(b.dataset.tile);
  else if(b.dataset.rename!==undefined)openTheme(false);
@@ -698,11 +760,17 @@ let dragId=null;
 const clearDrag=()=>document.querySelectorAll('.over,.drop').forEach(x=>x.classList.remove('over','drop'));
 $('#grid').addEventListener('dragstart',e=>{const t=e.target.closest('[data-tile]');if(!t)return;dragId=t.dataset.tile;t.classList.add('dragging');e.dataTransfer.effectAllowed='move';try{e.dataTransfer.setData('text/plain',dragId)}catch(_){}});
 $('#grid').addEventListener('dragend',()=>{dragId=null;document.querySelectorAll('.dragging').forEach(x=>x.classList.remove('dragging'));clearDrag()});
-$('#grid').addEventListener('dragover',e=>{if(!dragId)return;const sec=e.target.closest('section');if(!sec)return;e.preventDefault();clearDrag();
- const t=e.target.closest('[data-tile]');if(t&&t.dataset.tile!==dragId)t.classList.add('over');else if(!t)sec.classList.add('drop')});
-$('#grid').addEventListener('drop',e=>{if(!dragId)return;const sec=e.target.closest('section');if(!sec||sec.hasAttribute('data-local'))return;e.preventDefault();const t=e.target.closest('[data-tile]');if(t&&t.dataset.tile===dragId)return;
+$('#grid').addEventListener('dragover',e=>{if(!dragId)return;const sec=e.target.closest('section');if(!sec||sec.hasAttribute('data-local'))return;e.preventDefault();clearDrag();
+ const t=e.target.closest('[data-tile],[data-slot]');if(t&&t.dataset.tile!==dragId)t.classList.add('over');else if(!t)sec.classList.add('drop')});
+$('#grid').addEventListener('drop',e=>{if(!dragId)return;const sec=e.target.closest('section');if(!sec||sec.hasAttribute('data-local'))return;e.preventDefault();clearDrag();
+ if(e.target.closest('.tile.loc'))return;const t=e.target.closest('[data-tile],[data-slot]');if(t&&t.dataset.tile===dragId)return;
  const id=dragId,src=state.themes.find(th=>th.tiles.some(x=>x.id===id)),dst=state.themes.find(th=>th.id===sec.dataset.theme);if(!src||!dst)return;
- change(()=>{const i=src.tiles.findIndex(x=>x.id===id);const [x]=src.tiles.splice(i,1);const j=t?dst.tiles.findIndex(y=>y.id===t.dataset.tile):dst.tiles.length;dst.tiles.splice(j<0?dst.tiles.length:j,0,x)},src!==dst?`Verplaatst naar ${dst.name}`:'')});
+ change(()=>{freeze(src);if(dst!==src)freeze(dst);const x=src.tiles.find(y=>y.id===id),from=x.pos;
+  const p=!t?freePos(dst):t.dataset.slot!==undefined?+t.dataset.slot:dst.tiles.find(y=>y.id===t.dataset.tile).pos;
+  const o=dst.tiles.find(y=>y.pos===p&&y!==x);
+  if(dst!==src){src.tiles=src.tiles.filter(y=>y!==x);dst.tiles.push(x);if(o){dst.tiles=dst.tiles.filter(y=>y!==o);o.pos=from;src.tiles.push(o)}}
+  else if(o)o.pos=from;
+  x.pos=p},src!==dst?`Verplaatst naar ${dst.name}`:'')});
 
 $('#ver').textContent='Versie '+APP_VERSION;
 render();toHash();showStatus();loadRemote();loadThema();
