@@ -186,6 +186,13 @@
      "icon": "icons/s-ziggo.svg",
      "desc": "Website van Ziggo: internet en tv.",
      "pos": 2
+    },
+    {
+     "id": "hygymb9",
+     "name": "NAS Play Black",
+     "url": "https://tuguntke.de8.quickconnect.to/",
+     "color": "#a16207",
+     "pos": 4
     }
    ]
   },
