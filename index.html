@@ -419,10 +419,11 @@ function theme(){return state.themes.find(t=>t.id===cur)||state.themes[0]}
    Elke groep is een raster van cols kolommen; een tegel staat op plek pos (0 = linksboven, dan per rij).
    Tegels zonder pos (oude bestanden, lokale tegels) vullen op alfabet de eerste vrije plekken. Er is altijd minstens
    één lege plek; rows is het minimale aantal rijen. */
+function byName(a,b){return a.name.localeCompare(b.name,'nl',{sensitivity:'base',numeric:true})}
 function colsOf(t){return t.cols||Math.min(8,Math.max(4,t.tiles.filter(x=>!x._l).length+1))}
 function cells(t){const cols=colsOf(t),out=[],rest=[];
  for(const x of t.tiles){if(inRange(x.pos,0,POS_MAX-1)&&!out[x.pos])out[x.pos]=x;else rest.push(x)}
- rest.sort((a,b)=>a.name.localeCompare(b.name,'nl',{sensitivity:'base',numeric:true}));
+ rest.sort(byName);
  let i=0;for(const x of rest){while(out[i])i++;out[i]=x}
  const n=Math.min(Math.max((t.rows||1)*cols,Math.ceil((out.length+1)/cols)*cols),Math.ceil(POS_MAX/cols)*cols);
  return Array.from({length:n},(_,k)=>out[k]||null)}
@@ -495,8 +496,9 @@ function render(){
   const pubTab=!tab||(state.tabs||[]).some(t=>t.id===tab);
   bar.innerHTML=edit?`<button class="btn" data-newtheme${pubTab?'':' disabled'}>+ Groep</button><button class="btn" data-newtab>+ Tabblad</button>${tab&&pubTab?'<button class="btn" data-edittab>Tabblad wijzigen</button>':''}<button class="btn" data-local>Lokale tegels</button><button class="btn" data-backup>Back-up</button><button class="btn" data-gh>${ghTok?'GitHub-koppeling':'Automatisch opslaan'}</button><span>Sleep een tegel naar een andere plek, ook een lege of in een andere groep (op een bezette plek ruilen ze). Klik op een lege plek om een link toe te voegen. Tegels met een oranje stip staan alleen op dit apparaat.</span>`
    :'Dit zijn voorbeeldtegels. Kies Bewerken om je eigen links toe te voegen.';
-  const vis=v.themes.filter(t=>(!tab||t.tab===tab)&&(edit||t.tiles.length)),pub=vis.filter(t=>!t._l);
-  $('#grid').innerHTML=vis.map(t=>{const i=pub.indexOf(t),ed=edit&&!t._l;return`<section data-theme="${esc(t.id)}"${t._l?' data-local':''}><h2>${esc(t.name)}${ed?`<button class="btn" data-rename>Wijzigen</button><button class="btn" data-tmove="-1" title="Groep omhoog"${i?'':' disabled'}>▲</button><button class="btn" data-tmove="1" title="Groep omlaag"${i<pub.length-1?'':' disabled'}>▼</button>`:''}</h2>`
+  /* groepen (rubrieken) altijd op alfabet */
+  const vis=v.themes.filter(t=>(!tab||t.tab===tab)&&(edit||t.tiles.length)).sort(byName);
+  $('#grid').innerHTML=vis.map(t=>{const ed=edit&&!t._l;return`<section data-theme="${esc(t.id)}"${t._l?' data-local':''}><h2>${esc(t.name)}${ed?`<button class="btn" data-rename>Wijzigen</button>`:''}</h2>`
    +(t._l?`<div class="grid">${t.tiles.map(x=>tileHtml(x,edit)).join('')}</div>`
     :`<div class="grid mx" style="--cols:${colsOf(t)}" data-cols="${colsOf(t)}">${cells(t).map((x,k)=>x?tileHtml(x,edit):`<button class="tile slot" data-slot="${k}" aria-label="Lege plek: link toevoegen" title="Link toevoegen"><b aria-hidden="true">+</b></button>`).join('')}</div>`)
    +`</section>`}).join('')+(vis.length?'':'<p class="empty">Nog geen groepen in dit tabblad.</p>');
@@ -505,7 +507,7 @@ function render(){
 }
 
 /* ---------- opslaan en synchroniseren via links.json ---------- */
-const APP_VERSION='1.12.0';
+const APP_VERSION='1.13.0';
 const LSB='startpagina-base',LSBJ='startpagina-base-json',LSD='startpagina-dirty',LSG='startpagina-gh';
 function setBase(j){lsSet(LSB,fnv(j));lsSet(LSBJ,j)}
 /* De workflow "Logo's zoeken" zet na een wijziging een logo bij nieuwe tegels (alleen het veld icon).
@@ -650,7 +652,7 @@ function openTile(id,slot){
  $('#tName').value=x?x.name:'';nameAuto=!x;$('#tUrl').value=x?x.url:'';$('#tLbl').value=x&&x.label?x.label:'';$('#tIco').value=x&&x.icon?x.icon:'';$('#tDesc').value=x&&x.desc?x.desc:'';
  editColor=x?x.color:COLORS[t.tiles.length%COLORS.length];drawSw();
  const opt=th=>`<option value="${esc(th.id)}"${th.id===t.id?' selected':''}>${esc(th.name)}</option>`;
- $('#tTheme').innerHTML=state.tabs?state.tabs.map(tb=>`<optgroup label="${esc(tb.name)}">${state.themes.filter(th=>th.tab===tb.id).map(opt).join('')}</optgroup>`).join(''):state.themes.map(opt).join('');
+ $('#tTheme').innerHTML=state.tabs?state.tabs.map(tb=>`<optgroup label="${esc(tb.name)}">${state.themes.filter(th=>th.tab===tb.id).sort(byName).map(opt).join('')}</optgroup>`).join(''):state.themes.slice().sort(byName).map(opt).join('');
  $('#tDel').hidden=$('#tUp').hidden=$('#tDown').hidden=!x;
  $('#tErr').textContent='';$('#dTile').showModal();$('#tName').focus();
 }
@@ -750,8 +752,7 @@ $('#grid').onclick=e=>{const sl=e.target.closest('[data-slot]');if(sl&&!$('#q').
  if(!edit||$('#q').value.trim())return;if(e.target.closest('.tile.loc')){toast('Lokale tegel: wijzigen via Lokale tegels');return}const b=e.target.closest('button');if(!b)return;const sec=b.closest('section');if(!sec||sec.hasAttribute('data-local'))return;cur=sec.dataset.theme;
  if(b.dataset.newtile!==undefined)openTile(null);
  else if(b.dataset.tile)openTile(b.dataset.tile);
- else if(b.dataset.rename!==undefined)openTheme(false);
- else if(b.dataset.tmove){const t=state.themes.find(x=>x.id===cur),same=state.themes.filter(x=>!state.tabs||x.tab===t.tab),k=same.indexOf(t)+ +b.dataset.tmove;if(k>=0&&k<same.length){const o=same[k];change(()=>{const i=state.themes.indexOf(t),j=state.themes.indexOf(o);state.themes[i]=o;state.themes[j]=t})}}};
+ else if(b.dataset.rename!==undefined)openTheme(false)};
 $('#grid').addEventListener('contextmenu',e=>{const t=e.target.closest('.tile[data-id]');if(!t)return;if(t.hasAttribute('data-local')){e.preventDefault();toast('Lokale tegel: wijzigen via Bewerken → Lokale tegels');return}
  const th=state.themes.find(x=>x.tiles.some(y=>y.id===t.dataset.id));if(!th)return;e.preventDefault();cur=th.id;openTile(t.dataset.id)});
 $('#q').addEventListener('input',render);

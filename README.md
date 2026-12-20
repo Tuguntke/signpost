@@ -7,7 +7,7 @@ Signpost is een persoonlijke startpagina met tegels in groepen, vergelijkbaar me
 
 ## Wat het doet
 
-1. Tegels staan in **tabbladen** (Home, CE Next N2, HvA, Minor MMCI, Vabok 4, AI) en binnen een tabblad in groepen met een kopje. Kleine groepen staan naast elkaar. De pagina onthoudt welk tabblad je het laatst open had.
+1. Tegels staan in **tabbladen** (Home, CE Next N2, HvA, Minor MMCI, Vabok 4, AI) en binnen een tabblad in groepen met een kopje, op alfabet. Kleine groepen staan naast elkaar. De pagina onthoudt welk tabblad je het laatst open had.
 2. **Vaste plekken, zoals in Symbaloo**: elke groep is een raster met vaste vakjes. Lege vakjes zie je als zachte vlakjes. **Klik op een leeg vakje** (ook buiten Bewerken), vul het adres en de naam in, en de tegel komt op die plek. Het logo wordt automatisch gezocht (zie *Logo's*). Een verwijderde tegel laat een leeg vakje achter; de rest schuift niet op. Er is altijd minstens één leeg vakje; is een groep vol, dan komt er een lege rij bij. Tegels staan standaard op alfabet. **Slepen** kan altijd, ook buiten Bewerken: klik, houd vast en laat los op een ander vakje (op een bezet vakje ruilen de tegels); die plek blijft dan vast. *Op alfabet zetten* bij een groep (Bewerken → Wijzigen) zet hem weer op alfabet. Het aantal kolommen (1–12) en het minimale aantal rijen stel je per groep in via **Bewerken → Wijzigen** bij het kopje.
 3. De tegels zijn zo groot mogelijk zolang alles op het scherm past, maximaal 104 pixels breed. Bij veel tegels worden ze kleiner, tot 56 pixels. Past het dan nog niet, dan scrol je.
 4. Elke tegel is een wit vlak met een groot logo en een korte naam eronder (Symbaloo-stijl). De beschrijving staat in de tooltip en telt mee bij het zoeken. Een klik opent de site in een nieuw tabblad.

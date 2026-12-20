@@ -1,5 +1,10 @@
 # Wijzigingen
 
+## 1.13.0 – 2026-12-20
+
+### Gewijzigd
+- **Groepen (rubrieken) staan op alfabet** binnen elk tabblad, ook in de keuzelijst Groep van het tegelvenster. Een nieuwe of hernoemde groep komt vanzelf op de goede plek. De knoppen ▲ en ▼ om een groep te verplaatsen zijn vervallen. De volgorde in `links.json` verandert niet.
+
 ## 1.12.0 – 2026-12-20
 
 ### Gewijzigd
