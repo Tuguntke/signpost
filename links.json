@@ -221,7 +221,8 @@
      "name": "Liander",
      "url": "https://mijn-liander.web.liander.nl/dashboard",
      "color": "#b91c1c",
-     "pos": 6
+     "pos": 6,
+     "icon": "icons/f-www.liander.nl.webp"
     }
    ]
   },
