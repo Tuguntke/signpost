@@ -362,7 +362,7 @@
      "color": "#a16207",
      "icon": "icons/f-mijn.rozet.nl.webp",
      "desc": "Mijn Rozet (Arnhem): cursussen en tickets.",
-     "pos": 7
+     "pos": 1
     },
     {
      "id": "h38",
@@ -380,7 +380,7 @@
      "color": "#6d28d9",
      "icon": "icons/f-www.bol.com.webp",
      "desc": "Webwinkel bol.",
-     "pos": 1
+     "pos": 7
     },
     {
      "id": "h42",
