@@ -294,15 +294,6 @@
      "pos": 5
     },
     {
-     "id": "h31",
-     "name": "Booking",
-     "url": "https://www.booking.com/",
-     "color": "#c2410c",
-     "icon": "icons/s-bookingdotcom.svg",
-     "desc": "Hotels en accommodaties boeken.",
-     "pos": 6
-    },
-    {
      "id": "h32",
      "name": "Skyscanner",
      "url": "https://www.skyscanner.nl/",
@@ -1421,6 +1412,15 @@
      "color": "#374151",
      "icon": "icons/f-www.benu.nl.webp",
      "pos": 3
+    },
+    {
+     "id": "h31",
+     "name": "Booking",
+     "url": "https://www.booking.com/",
+     "color": "#c2410c",
+     "icon": "icons/s-bookingdotcom.svg",
+     "desc": "Hotels en accommodaties boeken.",
+     "pos": 4
     }
    ]
   }
