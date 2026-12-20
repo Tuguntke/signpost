@@ -404,7 +404,8 @@
      "name": "Benu",
      "url": "https://mijn.benu.nl/#/home",
      "color": "#374151",
-     "pos": 6
+     "pos": 6,
+     "icon": "icons/f-www.benu.nl.webp"
     }
    ]
   },
@@ -451,7 +452,8 @@
      "name": "Mijngezondheid",
      "url": "https://home.mijngezondheid.net/",
      "color": "#0e7490",
-     "pos": 1
+     "pos": 1,
+     "icon": "icons/f-home.mijngezondheid.net.webp"
     }
    ]
   },
