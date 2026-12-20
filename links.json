@@ -29,9 +29,10 @@
  "themes": [
   {
    "id": "finance",
-   "name": "Finance",
+   "name": "Finance & Verzekering",
    "tab": "home",
    "cols": 6,
+   "rows": 2,
    "tiles": [
     {
      "id": "lspdvcn",
