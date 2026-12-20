@@ -229,7 +229,8 @@
      "name": "Enphaseenergy",
      "url": "https://enlighten.enphaseenergy.com/",
      "color": "#a21caf",
-     "pos": 7
+     "pos": 7,
+     "icon": "icons/f-enlighten.enphaseenergy.com.webp"
     }
    ]
   },
