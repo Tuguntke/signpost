@@ -396,7 +396,8 @@
      "name": "Bfnl",
      "url": "https://deelnemer.bfnl.nl/#/users",
      "color": "#6d28d9",
-     "pos": 5
+     "pos": 5,
+     "icon": "icons/f-deelnemer.bfnl.nl.webp"
     }
    ]
   },
