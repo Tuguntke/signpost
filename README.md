@@ -8,13 +8,14 @@ Signpost is een persoonlijke startpagina met tegels in groepen, vergelijkbaar me
 ## Wat het doet
 
 1. Tegels staan in **tabbladen** (Home, CE Next N2, HvA, Minor MMCI, Vabok 4, AI) en binnen een tabblad in groepen met een kopje. Kleine groepen staan naast elkaar. De pagina onthoudt welk tabblad je het laatst open had.
-2. De tegels zijn zo groot mogelijk zolang alles op het scherm past, maximaal 104 pixels breed. Bij veel tegels worden ze kleiner, tot 56 pixels. Past het dan nog niet, dan scrol je.
-3. Elke tegel is een wit vlak met een groot logo en een korte naam eronder (Symbaloo-stijl). De beschrijving staat in de tooltip en telt mee bij het zoeken. Een klik opent de site in een nieuw tabblad.
-4. **Rechtsklik** op een tegel (op een telefoon: lang indrukken) opent direct het venster om de naam, de link, de beschrijving of het logo te wijzigen, ook buiten Bewerken.
-5. Het zoekveld zoekt in alle tegels van alle tabbladen. Met `/` spring je naar het zoekveld, Enter opent het eerste resultaat.
-6. Onder **Bewerken** voeg je tegels, groepen en tabbladen toe (een groep verplaats je naar een ander tabblad via **Wijzigen** bij het kopje), wijzig je ze of verwijder je ze. Je kiest een kleur (gebruikt voor de letters als er geen logo is), een korte beschrijving, eventueel een eigen logo-adres, sleept tegels in een andere volgorde of naar een andere groep, en kunt een verwijdering ongedaan maken.
+2. **Vaste plekken, zoals in Symbaloo**: elke groep is een raster met vaste vakjes. Lege vakjes zie je als zachte vlakjes. **Klik op een leeg vakje** (ook buiten Bewerken), vul het adres en de naam in, en de tegel komt op die plek. Het logo wordt automatisch gezocht (zie *Logo's*). Een verwijderde tegel laat een leeg vakje achter; de rest schuift niet op. Er is altijd minstens één leeg vakje; is een groep vol, dan komt er een lege rij bij. Het aantal kolommen (1–12) en het minimale aantal rijen stel je per groep in via **Bewerken → Wijzigen** bij het kopje.
+3. De tegels zijn zo groot mogelijk zolang alles op het scherm past, maximaal 104 pixels breed. Bij veel tegels worden ze kleiner, tot 56 pixels. Past het dan nog niet, dan scrol je.
+4. Elke tegel is een wit vlak met een groot logo en een korte naam eronder (Symbaloo-stijl). De beschrijving staat in de tooltip en telt mee bij het zoeken. Een klik opent de site in een nieuw tabblad.
+5. **Rechtsklik** op een tegel (op een telefoon: lang indrukken) opent direct het venster om de naam, de link, de beschrijving of het logo te wijzigen, ook buiten Bewerken.
+6. Het zoekveld zoekt in alle tegels van alle tabbladen. Met `/` spring je naar het zoekveld, Enter opent het eerste resultaat.
+7. Onder **Bewerken** voeg je tegels, groepen en tabbladen toe (een groep verplaats je naar een ander tabblad via **Wijzigen** bij het kopje), wijzig je ze of verwijder je ze. Je kiest een kleur (gebruikt voor de letters als er geen logo is), een korte beschrijving, eventueel een eigen logo-adres, sleept een tegel naar een ander vakje (ook een leeg vakje of een vakje in een andere groep; op een bezet vakje ruilen de tegels), en kunt een verwijdering ongedaan maken.
 
-In `links.json` heten groepen nog `themes`, zodat bestaande bestanden blijven werken. Tabbladen staan in `tabs` en elke groep heeft een `tab`. Een bestand zonder `tabs` werkt nog steeds; dan zijn er geen tabbladen.
+In `links.json` heten groepen nog `themes`, zodat bestaande bestanden blijven werken. Tabbladen staan in `tabs` en elke groep heeft een `tab`. Een bestand zonder `tabs` werkt nog steeds; dan zijn er geen tabbladen. Een groep kan `cols` (kolommen) en `rows` (minimaal aantal rijen) hebben, een tegel `pos` (zijn vakje: 0 is linksboven, dan per rij). Zonder `pos` vullen tegels de eerste vrije vakjes in hun volgorde.
 
 Een link mag ook met `http://` beginnen (voor een router of een oude site zonder https). Typ je geen `http://`, dan wordt het `https://`.
 
@@ -26,7 +27,9 @@ Links die niet openbaar mogen (bank, verzekering, pensioen, gezondheid, NAS, rou
 
 De logo's van de huidige tegels staan als bestanden in de map `icons/` van deze repo (merklogo's als SVG uit de open pakketten simple-icons en LobeHub Icons, een paar uitsneden uit de Symbaloo-webmix, en lettertegels waar geen goed logo was). Die laden altijd, ook offline, en er gaat geen verzoek naar andere sites. In `links.json` staat dan bijvoorbeeld `"icon": "icons/t1.svg"`.
 
-Voor tegels zonder eigen logo haalt de pagina het logo rechtstreeks bij de site op: eerst `/apple-touch-icon.png`, daarna `/favicon.ico`. Veel sites blokkeren dat of hebben die bestanden niet. Dan verschijnen letters. Er zit geen externe logodienst tussen, zoals die van Google of DuckDuckGo. Zo'n dienst zou de lijst van al je sites te zien krijgen. Per site onthoudt de browser wat werkte. Werkte niets, dan probeert hij het na een dag opnieuw. Vindt de pagina geen logo of een verkeerd logo, vul dan bij de tegel een **Logo-adres** in: een https-adres van een afbeelding, of `icons/<naam>` voor een bestand dat je zelf in de map `icons/` zet. Dat komt in `links.json` als `icon`. Een beschrijving komt in `links.json` als `desc`.
+**Automatisch logo zoeken**: na elke wijziging van `links.json` draait op GitHub de workflow *Logo's zoeken*. Die kijkt bij elke tegel zonder logo eerst of er in `icons/` al een logo van die site (of van de hoofdsite, bijvoorbeeld `www.ing.nl` voor `mijn.ing.nl`) staat. Zo niet, dan opent GitHub de pagina en kiest het beste logo dat de site zelf aanbiedt (apple-touch-icon, de iconen uit het webmanifest, `<link rel="icon">`, daarna `/apple-touch-icon.png` en `/favicon.ico`). Dat logo komt als `icons/f-<site>.webp` (maximaal 128 pixels) in de repo, en de tegel krijgt `icon`. Dit gebeurt op de servers van GitHub, niet vanaf jouw apparaat, en zonder logodienst ertussen. Duurt meestal een à twee minuten; met een GitHub-sleutel haalt de pagina het logo daarna vanzelf op, anders zie je het na een paar minuten (GitHub Pages). Vindt GitHub niets (sommige sites weigeren robots), dan blijven er letters staan en probeert GitHub het na 7 dagen opnieuw; je kunt dan zelf een logo-adres invullen onder **Meer opties**. Lokale tegels krijgen geen automatisch logo, want die gaan niet naar GitHub.
+
+Voor tegels zonder eigen logo haalt de pagina in de tussentijd het logo rechtstreeks bij de site op: eerst `/apple-touch-icon.png`, daarna `/favicon.ico`. Veel sites blokkeren dat of hebben die bestanden niet. Dan verschijnen letters. Er zit geen externe logodienst tussen, zoals die van Google of DuckDuckGo. Zo'n dienst zou de lijst van al je sites te zien krijgen. Per site onthoudt de browser wat werkte. Werkte niets, dan probeert hij het na een dag opnieuw. Vindt de pagina geen logo of een verkeerd logo, vul dan bij de tegel een **Logo-adres** in: een https-adres van een afbeelding, of `icons/<naam>` voor een bestand dat je zelf in de map `icons/` zet. Dat komt in `links.json` als `icon`. Een beschrijving komt in `links.json` als `desc`.
 
 ## Waar je tegels staan
 
@@ -69,6 +72,7 @@ Naar een tabblad of groep springen kan met de naam achter een `#`, bijvoorbeeld 
 ## Controles
 
 - **Links** (wekelijks, maandagochtend): GitHub Actions controleert alle links in `links.json` en zet de uitkomst in de issue **Linkcontrole** (dood, onbereikbaar, geblokkeerd). Veel sites (ChatGPT, banken, HvA-systemen) weigeren robots of vragen inloggen; die staan onder *geblokkeerd* en zijn niet per se kapot. Alleen *dood* (404/410 of domein bestaat niet) is een sterk signaal. Handmatig starten: tabblad **Actions** → *Linkcontrole* → **Run workflow**.
+- **Logo's** (na elke wijziging van `links.json`): workflow *Logo's zoeken*, zie *Logo's*. Handmatig: **Actions** → *Logo's zoeken* → **Run workflow**.
 - Lokale tegels worden niet gecontroleerd: die staan alleen op je apparaat.
 
 ## Techniek
