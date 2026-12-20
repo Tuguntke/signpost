@@ -215,6 +215,13 @@
      "url": "https://192.168.178.1/login",
      "color": "#c2410c",
      "pos": 5
+    },
+    {
+     "id": "rdqb0o7",
+     "name": "Liander",
+     "url": "https://mijn-liander.web.liander.nl/dashboard",
+     "color": "#b91c1c",
+     "pos": 6
     }
    ]
   },
