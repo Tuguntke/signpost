@@ -256,6 +256,7 @@
    "id": "home-vrije-tijd",
    "name": "Vrije tijd & winkelen",
    "tab": "home",
+   "cols": 8,
    "tiles": [
     {
      "id": "h33",
@@ -263,7 +264,8 @@
      "url": "https://www.youtube.com/",
      "color": "#1f6fb2",
      "icon": "icons/s-youtube.svg",
-     "desc": "Video's kijken."
+     "desc": "Video's kijken.",
+     "pos": 9
     },
     {
      "id": "h34",
@@ -271,7 +273,8 @@
      "url": "https://www.netflix.com/",
      "color": "#0e7490",
      "icon": "icons/s-netflix.svg",
-     "desc": "Films en series."
+     "desc": "Films en series.",
+     "pos": 10
     },
     {
      "id": "h35",
@@ -279,7 +282,8 @@
      "url": "https://web.whatsapp.com/",
      "color": "#0f8a7e",
      "icon": "icons/s-whatsapp.svg",
-     "desc": "WhatsApp Web."
+     "desc": "WhatsApp Web.",
+     "pos": 8
     },
     {
      "id": "h36",
@@ -287,7 +291,8 @@
      "url": "https://www.focusarnhem.nl/",
      "color": "#2f8a3a",
      "icon": "icons/f-www.focusarnhem.nl.webp",
-     "desc": "Focus Filmtheater Arnhem."
+     "desc": "Focus Filmtheater Arnhem.",
+     "pos": 3
     },
     {
      "id": "h37",
@@ -295,7 +300,8 @@
      "url": "https://mijn.rozet.nl/",
      "color": "#a16207",
      "icon": "icons/f-mijn.rozet.nl.webp",
-     "desc": "Mijn Rozet (Arnhem): cursussen en tickets."
+     "desc": "Mijn Rozet (Arnhem): cursussen en tickets.",
+     "pos": 7
     },
     {
      "id": "h38",
@@ -303,7 +309,8 @@
      "url": "https://www.museumkaart.nl/",
      "color": "#c2410c",
      "icon": "icons/f-www.museumkaart.nl.webp",
-     "desc": "Museumkaart: musea zoeken, kaart beheren."
+     "desc": "Museumkaart: musea zoeken, kaart beheren.",
+     "pos": 4
     },
     {
      "id": "h39",
@@ -311,7 +318,8 @@
      "url": "https://datumprikker.nl/events/",
      "color": "#b91c1c",
      "icon": "icons/f-datumprikker.nl.webp",
-     "desc": "Datum plannen met een groep."
+     "desc": "Datum plannen met een groep.",
+     "pos": 2
     },
     {
      "id": "h40",
@@ -319,7 +327,8 @@
      "url": "https://nkbv.nl/mijn-nkbv/profiel",
      "color": "#a21caf",
      "icon": "icons/f-nkbv.nl.webp",
-     "desc": "Mijn NKBV: klim- en bergsportvereniging."
+     "desc": "Mijn NKBV: klim- en bergsportvereniging.",
+     "pos": 6
     },
     {
      "id": "h41",
@@ -327,7 +336,8 @@
      "url": "https://www.bol.com/",
      "color": "#6d28d9",
      "icon": "icons/f-www.bol.com.webp",
-     "desc": "Webwinkel bol."
+     "desc": "Webwinkel bol.",
+     "pos": 1
     },
     {
      "id": "h42",
@@ -335,7 +345,8 @@
      "url": "https://ah.nl/",
      "color": "#374151",
      "icon": "icons/s-albertheijn.svg",
-     "desc": "Albert Heijn: boodschappen."
+     "desc": "Albert Heijn: boodschappen.",
+     "pos": 0
     }
    ]
   },
