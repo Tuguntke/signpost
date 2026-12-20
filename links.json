@@ -38,42 +38,48 @@
      "name": "Ing",
      "url": "https://mijn.ing.nl/login/",
      "color": "#1f6fb2",
-     "pos": 0
+     "pos": 0,
+     "icon": "icons/f-www.ing.nl.webp"
     },
     {
      "id": "f7qar5y",
      "name": "Lloydsbank",
      "url": "https://mijnhypotheek.lloydsbank.nl/",
      "color": "#0e7490",
-     "pos": 1
+     "pos": 1,
+     "icon": "icons/f-www.lloydsbank.nl.webp"
     },
     {
      "id": "psd1hw1",
      "name": "Centraalbeheer",
      "url": "https://login.centraalbeheer.nl/",
      "color": "#0f8a7e",
-     "pos": 2
+     "pos": 2,
+     "icon": "icons/f-www.centraalbeheer.nl.webp"
     },
     {
      "id": "rdafb8i",
      "name": "Belastingdienst",
      "url": "https://mijn.belastingdienst.nl/",
      "color": "#2f8a3a",
-     "pos": 3
+     "pos": 3,
+     "icon": "icons/f-mijn.belastingdienst.nl.webp"
     },
     {
      "id": "nao9tlw",
      "name": "Zilverenkruis",
      "url": "https://www.zilverenkruis.nl/consumenten/inloggen",
      "color": "#a16207",
-     "pos": 4
+     "pos": 4,
+     "icon": "icons/f-www.zilverenkruis.nl.webp"
     },
     {
      "id": "zcp0xah",
      "name": "Abp",
      "url": "https://mijn.abp.nl/account/login?TAM_OP",
      "color": "#c2410c",
-     "pos": 5
+     "pos": 5,
+     "icon": "icons/f-www.abp.nl.webp"
     }
    ]
   },
@@ -1064,7 +1070,8 @@
      "id": "qn0f86s",
      "name": "Aireport",
      "url": "https://hub.aireport.nl/",
-     "color": "#c2410c"
+     "color": "#c2410c",
+     "icon": "icons/f-hub.aireport.nl.webp"
     }
    ]
   },
@@ -1196,7 +1203,8 @@
      "name": "Google Project Genie",
      "url": "https://labs.google/fx/projectgenie",
      "color": "#2f8a3a",
-     "label": "Pro"
+     "label": "Pro",
+     "icon": "icons/f-labs.google.webp"
     }
    ]
   },
