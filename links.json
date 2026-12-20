@@ -132,22 +132,16 @@
    "id": "home-wonen",
    "name": "Wonen & energie",
    "tab": "home",
+   "cols": 4,
    "tiles": [
-    {
-     "id": "h17",
-     "name": "Ziggo",
-     "url": "https://www.ziggo.nl/",
-     "color": "#a16207",
-     "icon": "icons/s-ziggo.svg",
-     "desc": "Website van Ziggo: internet en tv."
-    },
     {
      "id": "h18",
      "name": "Gaslicht",
      "url": "https://www.gaslicht.com/",
      "color": "#c2410c",
      "icon": "icons/f-www.gaslicht.com.webp",
-     "desc": "Energieprijzen vergelijken."
+     "desc": "Energieprijzen vergelijken.",
+     "pos": 0
     }
    ]
   },
@@ -183,6 +177,15 @@
      "icon": "icons/s-acer.svg",
      "desc": "Contact met Acer-service.",
      "pos": 0
+    },
+    {
+     "id": "h17",
+     "name": "Ziggo",
+     "url": "https://www.ziggo.nl/",
+     "color": "#a16207",
+     "icon": "icons/s-ziggo.svg",
+     "desc": "Website van Ziggo: internet en tv.",
+     "pos": 2
     }
    ]
   },
