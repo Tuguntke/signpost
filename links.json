@@ -244,7 +244,8 @@
      "name": "Frankenergie",
      "url": "https://www.frankenergie.nl/",
      "color": "#1f6fb2",
-     "pos": 10
+     "pos": 10,
+     "icon": "icons/f-frankenergie.nl.webp"
     }
    ]
   },
