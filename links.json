@@ -394,10 +394,10 @@
     {
      "id": "uqkz1eb",
      "name": "Bfnl",
-     "url": "https://deelnemer.bfnl.nl/#/users",
+     "url": "https://app.epassi.nl/sports?transition=fade",
      "color": "#6d28d9",
-     "pos": 5,
-     "icon": "icons/f-deelnemer.bfnl.nl.webp"
+     "icon": "icons/f-deelnemer.bfnl.nl.webp",
+     "pos": 5
     }
    ]
   },
