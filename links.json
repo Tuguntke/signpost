@@ -1378,6 +1378,13 @@
      "icon": "icons/f-datumprikker.nl.webp",
      "desc": "Datum plannen met een groep.",
      "pos": 1
+    },
+    {
+     "id": "kmgpi6u",
+     "name": "Buurtquiz",
+     "url": "https://www.buurtquiz.nl/lombok-heijenoord/wp-admin/",
+     "color": "#0f8a7e",
+     "pos": 2
     }
    ]
   }
