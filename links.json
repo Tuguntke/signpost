@@ -1258,7 +1258,7 @@
     {
      "id": "t23",
      "name": "Replicate",
-     "url": "https://replicate.com/",
+     "url": "https://replicate.com/signin",
      "color": "#a21caf",
      "icon": "icons/t23.svg",
      "desc": "AI-modellen draaien via een API."
