@@ -155,6 +155,7 @@
    "id": "home-apparaten",
    "name": "Apparaten & opslag",
    "tab": "home",
+   "cols": 5,
    "tiles": [
     {
      "id": "h21",
@@ -162,7 +163,8 @@
      "url": "https://account.synology.com/",
      "color": "#0f8a7e",
      "icon": "icons/s-synology.svg",
-     "desc": "Synology-account: apparaten en licenties."
+     "desc": "Synology-account: apparaten en licenties.",
+     "pos": 2
     },
     {
      "id": "h22",
@@ -170,7 +172,8 @@
      "url": "https://www.google.com/android/devicemanager",
      "color": "#2f8a3a",
      "icon": "icons/s-android.svg",
-     "desc": "Google Find My Device: telefoon zoeken."
+     "desc": "Google Find My Device: telefoon zoeken.",
+     "pos": 3
     },
     {
      "id": "h23",
@@ -178,15 +181,8 @@
      "url": "https://www.acer.com/nl-nl/account/sign-in",
      "color": "#a16207",
      "icon": "icons/s-acer.svg",
-     "desc": "Contact met Acer-service."
-    },
-    {
-     "id": "h24",
-     "name": "CamScanner",
-     "url": "https://www.camscanner.com/files/holder",
-     "color": "#c2410c",
-     "icon": "icons/f-www.camscanner.com.webp",
-     "desc": "Gescande documenten in CamScanner."
+     "desc": "Contact met Acer-service.",
+     "pos": 0
     }
    ]
   },
