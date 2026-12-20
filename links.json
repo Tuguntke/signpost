@@ -353,7 +353,7 @@
      "color": "#2f8a3a",
      "icon": "icons/f-www.focusarnhem.nl.webp",
      "desc": "Focus Filmtheater Arnhem.",
-     "pos": 3
+     "pos": 0
     },
     {
      "id": "h37",
@@ -389,7 +389,7 @@
      "color": "#374151",
      "icon": "icons/s-albertheijn.svg",
      "desc": "Albert Heijn: boodschappen.",
-     "pos": 0
+     "pos": 3
     }
    ]
   },
