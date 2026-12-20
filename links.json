@@ -238,6 +238,13 @@
      "icon": "icons/f-www.gaslicht.com.webp",
      "desc": "Energieprijzen vergelijken.",
      "pos": 9
+    },
+    {
+     "id": "orfwuf7",
+     "name": "Frankenergie",
+     "url": "https://www.frankenergie.nl/",
+     "color": "#1f6fb2",
+     "pos": 10
     }
    ]
   },
