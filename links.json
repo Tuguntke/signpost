@@ -404,8 +404,8 @@
      "name": "Benu",
      "url": "https://mijn.benu.nl/#/home",
      "color": "#374151",
-     "pos": 6,
-     "icon": "icons/f-www.benu.nl.webp"
+     "icon": "icons/f-www.benu.nl.webp",
+     "pos": 6
     }
    ]
   },
@@ -452,8 +452,8 @@
      "name": "Mijngezondheid",
      "url": "https://home.mijngezondheid.net/",
      "color": "#0e7490",
-     "pos": 1,
-     "icon": "icons/f-home.mijngezondheid.net.webp"
+     "icon": "icons/f-home.mijngezondheid.net.webp",
+     "pos": 1
     }
    ]
   },
@@ -1026,6 +1026,7 @@
    "id": "vabok-links",
    "name": "Vabok 4",
    "tab": "vabok",
+   "cols": 4,
    "tiles": [
     {
      "id": "vb3",
@@ -1033,7 +1034,15 @@
      "url": "https://declaraties.hva.nl/",
      "color": "#0f8a7e",
      "icon": "icons/f-declaraties.hva.nl.webp",
-     "desc": "HvA-declaraties voor externen."
+     "desc": "HvA-declaraties voor externen.",
+     "pos": 0
+    },
+    {
+     "id": "35kpj73",
+     "name": "Talland Sharepoint",
+     "url": "https://tallandcollege.sharepoint.com/:f:/r/sites/HC-Mbohbobeleidinternenextern/Gedeelde%20documenten/Subsidies%20beroepskolom%20(VABOK)/Subsidie%20VABOK%204%20Business%20Services?e=5%253aa8abdf72d3dc481a995a7bfd5ebe9053&sharingv2=true&fromShare=true&at=9&xsdata=MDV8MDJ8",
+     "color": "#0e7490",
+     "pos": 1
     }
    ]
   },
