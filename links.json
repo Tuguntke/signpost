@@ -185,7 +185,7 @@
      "color": "#a16207",
      "icon": "icons/s-ziggo.svg",
      "desc": "Website van Ziggo: internet en tv.",
-     "pos": 2
+     "pos": 4
     },
     {
      "id": "hygymb9",
@@ -193,7 +193,7 @@
      "url": "https://tuguntke.de8.quickconnect.to/",
      "color": "#374151",
      "icon": "https://www.synology.com/img/company/branding/synology_logo_variations2-1.jpg",
-     "pos": 4
+     "pos": 2
     }
    ]
   },
