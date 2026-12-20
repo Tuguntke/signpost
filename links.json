@@ -435,6 +435,7 @@
    "id": "home-gezondheid",
    "name": "Gezondheid",
    "tab": "home",
+   "cols": 4,
    "tiles": [
     {
      "id": "h45",
@@ -442,7 +443,15 @@
      "url": "https://www.thuisarts.nl/",
      "color": "#1f6fb2",
      "icon": "icons/f-www.thuisarts.nl.webp",
-     "desc": "Betrouwbare informatie over gezondheid (NHG)."
+     "desc": "Betrouwbare informatie over gezondheid (NHG).",
+     "pos": 0
+    },
+    {
+     "id": "h3tht1m",
+     "name": "Mijngezondheid",
+     "url": "https://home.mijngezondheid.net/",
+     "color": "#0e7490",
+     "pos": 1
     }
    ]
   },
