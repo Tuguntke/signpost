@@ -45,7 +45,7 @@
     {
      "id": "f7qar5y",
      "name": "Lloydsbank",
-     "url": "https://login.e-servicing.com/auth/realms/co_lloyds/protocol/openid-connect/auth?scope=openid+offline_access&state=4Pb8ZvZcgMNSf--TbqEx25Tq5ATbbo69vN-doCV02F0.KZ83Rs8z2Nc.uBl9AFLHTfGMfKhIBs7FhQ.eyJydSI6Imh0dHBzOi8vbWlqbmh5cG90aGVlay5sbG95ZHNiYW5rLm5sL0xMTy9zaWduaW4tb2lkYyIsInJ0IjoiY29kZSIsInJtIjoiZm9ybV9wb3N0Iiwic3QiOiJDZkRKOENlWVQyV2haVlZKaFREWVY4bDROOXZkbkUtQVJTRElVVzZaa0dWN3BpT1gxRjZZWW4xUndGazlIT2ZoWm1jaU55UlNNaXJJaGVoN09ZUW91VXpPMGlSb2JpTEZnT0gxM1NsTXJ0MzREVUVGMkxMUHRQaXpOUHBSajVwaTZ2bWdrTExfMGs3c3FQc3docGNWQlFtcXM0c2k5Uno2RElhV0pMLXdpR25rcmpkQzNidm5ReTFTMkxtUGwtcXNtZDRkd3ZCajhFVkRnakNoS180NjdCR1VCWmxWaDBBNzN5RTRqVzNUcGcwYXFoUUNpaTdBamRlWjJPcVB1MHo5N0t4R2RqRzZoaW1jZnNRc2tQMWhPYXRrT3NkbWNSLVRVQW1nV0J5aHJKR3B2V25FSjdXeklEOVJQYWtCOTRVTTFzMzVuaEVMcENxT3k0R0taNldUbjRDU0xOZTRXREYtV0pZSEo3WFNreGFfek1HUUhjbExSRFVXYnEtdEktSzNSanVuWlRiWDR4Rk1IRjNOYWRtQ0FwRmFCTG1JTzdGTEExaWVkbGdXNnd1NFdTRUd1WGluZlZMNjVZek5KaFNhWmxGdFVlWTFwS0NTZWlUaUp1aVI3eVRfaDI0In0&response_type=code&client_id=StaterSSORealm&redirect_uri=https%3A%2F%2Flogin.e-servicing.com%2Fauth%2Frealms%2FStaterSSO%2Fbroker%2Fco_lloyds_realm%2Fendpoint&nonce=H11g17nebmSIYWLRoEw13w",
+     "url": "https://mijnhypotheek.lloydsbank.nl/",
      "color": "#0e7490",
      "icon": "icons/f-www.lloydsbank.nl.webp",
      "pos": 1
@@ -53,7 +53,7 @@
     {
      "id": "psd1hw1",
      "name": "Centraalbeheer",
-     "url": "https://login.centraalbeheer.nl/e1a5f0d2-013b-48b4-bf3c-442ce8d33644/b2c_1a_signin/oauth2/v2.0/authorize?client_id=77a94281-7c06-4779-a338-1906d5bd4c33&redirect_uri=https%3A%2F%2Fbroker.nxtid.nl%2Fsignin-oidc-cb-ownidpv3&response_type=code&scope=openid%2077a94281-7c06-4779-a338-1906d5bd4c33&code_challenge=04SVrszW8e9gUB2vhobL1Jb0V-22m3f38arAOd4DkGE&code_challenge_method=S256&response_mode=form_post&nonce=639333678775711033.YzYyNzBjMjMtYzQ5YS00MjRmLWJhOTItMDk1ZGRlMmFlMjNkYTU3MWE4NzEtMzQxOS00ZjQ5LWE5YTYtZjc2YjgwMWYwMTY1&ocl=d7322232e7654856adea6801da65c293&cust_type=prive&env=https%3A%2F%2Fwww.centraalbeheer.nl%2Fmijncb%3Ftype%3Daffiliate%26pla%3Dzanox-284723%26sv1%3Daffiliate%26awc%3D8357_1797771071_fac6ee8f096303b90e0768be9c534385&state=CfDJ8JGdY79gY35EggLTiwVpWKhwEP5gLyHZgBR2xl7s12X7pO2PAowuY1lfEWpn560_j5D72NheB1ia_Hb_3-M5YDjizmeYc1lXA5XHHE_2PzyURXc-ahXQ1wow9UU3lP8k7USkBjwyobmUdr3VoTw10uJQ2K0f02VeORg73pM6q6KvFuUgZJ7EpBkdR8n2dcFkOLH7UxoJLaFCiFYCUi5W19X6ub27x8QirJDg6baeaz3LHRmKvEI3Zxs5Mo6BlMi_uMjPUe69cRgJZX5LBn2mi8-DyH250fPTu336nopOkTFEsBjTyR2I-yRb55EoC_Xvw4s20yBNDPLEqrMNGEf_aCDqG14TTNp33hGVS8guY2hSof70Ty2BOzyZllqcjCnT_NDCOjrys9Z8sLhjslO5LUTRZ39K26Y_ioF5wnoIvEoPQ5ZR3Irc6L5Bs0C-1Fgp0FZrCjrMXdj5AqqvRv_8zQCh181YNFQx2nt6tXn5hWfHZ-tkJx1Dy9jbZ9hgza_Vui4xO09_HTod3naCMYJGBGGwsz2zMjH-LRbkP5_bY89Twny2ArDxm_OEKkog8bxefV5jONdOehWSIBydsbm8DPuI4XsTrhi2w5yoPXwd8IaB8N4-auydiF5A0RZCRds_uvC9NW2MnAfbnJAGVWM9OfCQuInGfNzfOhnMpnvPuxq4aiYXwzhpV6hTt1to16r1q-QF1z7nnYxM2piaY2ktOjt4QtjfppJMlHlvc8W_pYJ-&x-client-SKU=ID_NET10_0&x-client-ver=8.19.2.0",
+     "url": "https://www.centraalbeheer.nl/mijncb",
      "color": "#0f8a7e",
      "icon": "icons/f-www.centraalbeheer.nl.webp",
      "pos": 2
@@ -69,7 +69,7 @@
     {
      "id": "0io705s",
      "name": "CNV",
-     "url": "https://cnvb2c.b2clogin.com/7889c0b2-be60-4166-962e-ba83f36a7e9b/b2c_1a_signin/oauth2/v2.0/authorize?client_id=fbb41ded-f9c6-4d00-abe0-ab2001d181cf&redirect_uri=https%3A%2F%2Fmijn.cnv.nl%2Fsignin-aad-b2c_1&response_type=code%20id_token&scope=openid&state=OpenIdConnect.AuthenticationProperties%3DbktizfDgX9j8hWjffDTxjyB2qowM-COpIfOv3eejpq-RRgXjYqYKfaJ_yedge1kgnCzTBAXGliDY2Q9__flFzchTcCguohjcY5g32bIyDXQQDwJqaZNsCg6MUU7IAFoRv71k62XCXtQYh6d9H5K1rHDDLgf0su2GIgotlqejrQdxfyrY3g7kjOexQ9o3vDxPv733DC4ujLoGeVbgiG6rd2_MR4OOH0PS2eDN_MAbfKhHFuScvOHZGpUJkvJEBS36CfLupWVfs-nKQAn6Dq_iYrmEIRqqPLNoIpg96R_oj4da1ghuR-HsR11sPScgHneU3eKnL5mN7KugEh129jlI9EiEyTVRn0fMvOYVfFQ3c8OXbgt9z2j5mD4Q6KDGyoWcp6hhL2WBgTdtpEPo9Sf5Y1CwfOBajJBCJqyyZIDG8LJXpM8ea4y_AsAyPHrTlafiS9rM8IbmwXgLdOPxCSruOXT9t1V7s_S-ELnG15uMCjm9TBiWOyZmXiFWpKywiOG4X2fn6q8uj1nX6Vqad4DHBCwklAp6afiEUtH5D60OB7zMTsfXuNQJtW8LZGoivJR4dYQxPT94r5THe9txbPyc1jaMbwtandu8xdh0Jg52pD5TUYmfQPSBDPA7HplrilP9&response_mode=form_post&nonce=639333814485561022.ZTQyZGUyN2ItMGViZS00ZTNiLWEwY2QtMDA3MmFhNTk1MWIyNzExYTE3MTMtMGEzMy00MjViLTk1ZTgtZmQzMWFiYjA2Y2I3&ui_locales=nl-NL&x-client-SKU=ID_NET472&x-client-ver=8.19.2.0",
+     "url": "https://mijn.cnv.nl/",
      "color": "#c2410c",
      "pos": 4
     },

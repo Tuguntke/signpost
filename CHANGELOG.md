@@ -1,5 +1,13 @@
 # Wijzigingen
 
+## 1.14.0 – 2026-12-20
+
+### Gewijzigd
+- **Links openen in de gewone Chrome-app** als Signpost op Android als app is geïnstalleerd. Tot nu toe opende een tegel in een browservenster dat bij Signpost hoort. Wie Signpost daarna opnieuw opende, kwam op die site terecht in plaats van op Signpost. Nu gaat de link via een Android-intent naar Chrome; is Chrome er niet, dan opent het adres zoals voorheen. Geldt niet voor adressen met een `#` erin (bijv. Benu): die openen nog op de oude manier. In de browser op een computer en op een iPhone verandert er niets.
+
+### Opgelost
+- Drie tegels wezen naar een eenmalige inlogpagina met verlopen sessiegegevens (`state`, `nonce`, `code_challenge`). Ze wijzen nu naar het vaste adres van de site, afgeleid uit het terugkeeradres in de oude link: Lloydsbank → `https://mijnhypotheek.lloydsbank.nl/`, Centraalbeheer → `https://www.centraalbeheer.nl/mijncb`, CNV → `https://mijn.cnv.nl/`.
+
 ## 1.13.1 – 2026-12-20
 
 ### Opgelost

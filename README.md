@@ -59,6 +59,7 @@ Naar een tabblad of groep springen kan met de naam achter een `#`, bijvoorbeeld 
 ## Op je telefoon installeren
 
 - **Android (Chrome)**: open de pagina → menu (⋮) → **Toevoegen aan startscherm** of **App installeren**.
+  Als app opent een tegel de site in de gewone Chrome-app, niet in het venster van Signpost (behalve adressen met een `#`).
 - **iPhone (Safari)**: open de pagina → deelknop → **Zet op beginscherm**.
 
 ## Beperkingen
