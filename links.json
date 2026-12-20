@@ -237,8 +237,8 @@
      "name": "Vitens",
      "url": "https://mijn.vitens.nl/Inloggen",
      "color": "#6d28d9",
-     "pos": 8,
-     "icon": "icons/f-www.vitens.nl.webp"
+     "icon": "icons/f-www.vitens.nl.webp",
+     "pos": 8
     }
    ]
   },
@@ -372,15 +372,6 @@
      "icon": "icons/f-www.museumkaart.nl.webp",
      "desc": "Museumkaart: musea zoeken, kaart beheren.",
      "pos": 4
-    },
-    {
-     "id": "h39",
-     "name": "Datumprikker",
-     "url": "https://datumprikker.nl/events/",
-     "color": "#b91c1c",
-     "icon": "icons/f-datumprikker.nl.webp",
-     "desc": "Datum plannen met een groep.",
-     "pos": 2
     },
     {
      "id": "h41",
@@ -1360,6 +1351,7 @@
    "id": "home-persoonlijk",
    "name": "Persoonlijk",
    "tab": "home",
+   "cols": 4,
    "tiles": [
     {
      "id": "h51",
@@ -1367,7 +1359,17 @@
      "url": "https://nl.mathworks.com/",
      "color": "#2f8a3a",
      "icon": "icons/f-nl.mathworks.com.webp",
-     "desc": "MATLAB en Simulink."
+     "desc": "MATLAB en Simulink.",
+     "pos": 0
+    },
+    {
+     "id": "h39",
+     "name": "Datumprikker",
+     "url": "https://datumprikker.nl/events/",
+     "color": "#b91c1c",
+     "icon": "icons/f-datumprikker.nl.webp",
+     "desc": "Datum plannen met een groep.",
+     "pos": 1
     }
    ]
   }
