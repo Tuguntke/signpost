@@ -221,8 +221,15 @@
      "name": "Liander",
      "url": "https://mijn-liander.web.liander.nl/dashboard",
      "color": "#b91c1c",
-     "pos": 6,
-     "icon": "icons/f-www.liander.nl.webp"
+     "icon": "icons/f-www.liander.nl.webp",
+     "pos": 6
+    },
+    {
+     "id": "72pqp5z",
+     "name": "Enphaseenergy",
+     "url": "https://enlighten.enphaseenergy.com/",
+     "color": "#a21caf",
+     "pos": 7
     }
    ]
   },
