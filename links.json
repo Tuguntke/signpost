@@ -267,7 +267,7 @@
      "color": "#a16207",
      "icon": "icons/s-airbnb.svg",
      "desc": "Overnachtingen bij particulieren.",
-     "pos": 4
+     "pos": 5
     },
     {
      "id": "h31",
@@ -276,7 +276,7 @@
      "color": "#c2410c",
      "icon": "icons/s-bookingdotcom.svg",
      "desc": "Hotels en accommodaties boeken.",
-     "pos": 7
+     "pos": 6
     },
     {
      "id": "h32",
@@ -285,7 +285,7 @@
      "color": "#b91c1c",
      "icon": "icons/f-www.skyscanner.nl.webp",
      "desc": "Vliegtickets vergelijken.",
-     "pos": 5
+     "pos": 4
     }
    ]
   },
