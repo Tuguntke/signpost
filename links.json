@@ -52,7 +52,7 @@
     {
      "id": "psd1hw1",
      "name": "Centraalbeheer",
-     "url": "https://login.centraalbeheer.nl/",
+     "url": "https://login.centraalbeheer.nl/e1a5f0d2-013b-48b4-bf3c-442ce8d33644/b2c_1a_signin/oauth2/v2.0/authorize?client_id=77a94281-7c06-4779-a338-1906d5bd4c33&redirect_uri=https%3A%2F%2Fbroker.nxtid.nl%2Fsignin-oidc-cb-ownidpv3&response_type=code&scope=openid%2077a94281-7c06-4779-a338-1906d5bd4c33&code_challenge=04SVrszW8e9gUB2vhobL1Jb0V-22m3f38arAOd4DkGE&code_challenge_method=S256&response_mode=form_post&nonce=639333678775711033.YzYyNzBjMjMtYzQ5YS00MjRmLWJhOTItMDk1ZGRlMmFlMjNkYTU3MWE4NzEtMzQxOS00ZjQ5LWE5YTYtZjc2YjgwMWYwMTY1&ocl=d7322232e7654856adea6801da65c293&cust_type=prive&env=https%3A%2F%2Fwww.centraalbeheer.nl%2Fmijncb%3Ftype%3Daffiliate%26pla%3Dzanox-284723%26sv1%3Daffiliate%26awc%3D8357_1797771071_fac6ee8f096303b90e0768be9c534385&state=CfDJ8JGdY79gY35EggLTiwVpWKhwEP5gLyHZgBR2xl7s12X7pO2PAowuY1lfEWpn560_j5D72NheB1ia_Hb_3-M5YDjizmeYc1lXA5XHHE_2PzyURXc-ahXQ1wow9UU3lP8k7USkBjwyobmUdr3VoTw10uJQ2K0f02VeORg73pM6q6KvFuUgZJ7EpBkdR8n2dcFkOLH7UxoJLaFCiFYCUi5W19X6ub27x8QirJDg6baeaz3LHRmKvEI3Zxs5Mo6BlMi_uMjPUe69cRgJZX5LBn2mi8-DyH250fPTu336nopOkTFEsBjTyR2I-yRb55EoC_Xvw4s20yBNDPLEqrMNGEf_aCDqG14TTNp33hGVS8guY2hSof70Ty2BOzyZllqcjCnT_NDCOjrys9Z8sLhjslO5LUTRZ39K26Y_ioF5wnoIvEoPQ5ZR3Irc6L5Bs0C-1Fgp0FZrCjrMXdj5AqqvRv_8zQCh181YNFQx2nt6tXn5hWfHZ-tkJx1Dy9jbZ9hgza_Vui4xO09_HTod3naCMYJGBGGwsz2zMjH-LRbkP5_bY89Twny2ArDxm_OEKkog8bxefV5jONdOehWSIBydsbm8DPuI4XsTrhi2w5yoPXwd8IaB8N4-auydiF5A0RZCRds_uvC9NW2MnAfbnJAGVWM9OfCQuInGfNzfOhnMpnvPuxq4aiYXwzhpV6hTt1to16r1q-QF1z7nnYxM2piaY2ktOjt4QtjfppJMlHlvc8W_pYJ-&x-client-SKU=ID_NET10_0&x-client-ver=8.19.2.0",
      "color": "#0f8a7e",
      "icon": "icons/f-www.centraalbeheer.nl.webp",
      "pos": 2
