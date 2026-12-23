@@ -136,7 +136,7 @@ section h2{font:800 15px/1.2 var(--m-heading-font);letter-spacing:.01em;text-tra
 .tile b.lg{background:transparent}
 /* Donkere huisstijl (bijv. HvA): logo's op een licht vlak, anders vallen donkere logo's weg */
 :root.dark .tile b.lg{background:#fff;padding:calc(var(--ts)*.03)}
-.tile span{font-weight:600;font-size:max(10px,calc(var(--ts)*.115))}
+.tile span{font-weight:600;font-size:max(10px,calc(var(--ts)*.115));line-height:1.35;flex:none}
 .tile small{color:var(--m-muted)}
 .tile.add{border-radius:min(var(--m-card-radius),calc(var(--ts)*.18));background:transparent;-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:none;border:1.5px dashed var(--m-muted)}
 .edit .tile{outline:1.5px dashed var(--m-muted);outline-offset:-5px}
@@ -156,7 +156,9 @@ dialog input,dialog select,dialog textarea{border-radius:var(--m-input-radius);b
 #toast button{border-radius:var(--m-btn-radius);background:var(--m-primary-bg);color:var(--m-primary-text)}
 #status.ok i{background:var(--m-ok)}#status.warn i{background:var(--m-focus)}
 /* Vaste plekken: raster per groep; lege plekken als zachte vakjes, klik = link toevoegen */
-.grid.mx{display:grid;grid-template-columns:repeat(var(--cols),var(--ts));grid-auto-rows:var(--ts)}
+.grid.mx{display:grid;grid-template-columns:repeat(auto-fill,var(--ts));grid-auto-rows:var(--ts)}
+/* één doorlopend raster: elke groep over de hele breedte, alle vakjes in dezelfde kolommen */
+#grid:has(.grid.mx) section{flex:1 1 100%}
 .tile.slot{background:color-mix(in srgb,var(--m-card) 45%,transparent);-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:none;border:1.5px dashed color-mix(in srgb,var(--m-muted) 35%,transparent);color:var(--m-muted);padding:0}
 .tile.slot b{background:none;color:inherit;font-size:calc(var(--ts)*.36);font-weight:400;opacity:0;transition:opacity .12s}
 .tile.slot:hover,.tile.slot:focus-visible,.tile.slot.over{border-color:var(--m-focus);background:var(--m-card)}
@@ -220,9 +222,6 @@ details#tMore{margin-top:12px}details#tMore summary{cursor:pointer;font-weight:7
     <h2 id="dThemeT">Groep</h2>
     <label for="thName">Naam</label><input id="thName" required maxlength="30">
     <div id="thTabW"><label for="thTab">Tabblad</label><select id="thTab"></select></div>
-    <div id="thSize" style="display:flex;gap:12px"><div style="flex:1"><label for="thCols">Kolommen</label><input id="thCols" type="number" min="1" max="12" inputmode="numeric"></div>
-    <div style="flex:1"><label for="thRows">Rijen (minimaal)</label><input id="thRows" type="number" min="1" max="40" inputmode="numeric"></div></div>
-    <p class="hint">Tegels houden hun volgorde. Er blijft altijd minstens één lege plek over.</p>
     <p><button type="button" id="thSort" class="btn">Op alfabet zetten</button></p>
     <p id="thErr" class="err"></p>
     <div class="row">
@@ -388,8 +387,8 @@ try{applyThema(themaJson?JSON.parse(themaJson):null)}catch(e){applyThema(null)}
 function valid(s){return s&&Array.isArray(s.themes)&&s.themes.length&&s.themes.every(t=>t&&typeof t.id==='string'&&typeof t.name==='string'&&Array.isArray(t.tiles))}
 /* Tabbladen zijn optioneel: {tabs:[{id,name}]} en per groep "tab". Zonder tabs werkt alles zoals voorheen. */
 function cleanTabs(s){const out=[];if(Array.isArray(s.tabs))for(const t of s.tabs)if(t&&typeof t.id==='string'&&t.id&&typeof t.name==='string'&&!out.some(x=>x.id===t.id))out.push({id:t.id,name:t.name.slice(0,30)});return out}
-function clean(s){const tabs=cleanTabs(s);return{v:1,...(tabs.length?{tabs}:{}),themes:s.themes.map(t=>({id:String(t.id),name:String(t.name).slice(0,30),...(tabs.length?{tab:tabs.some(x=>x.id===t.tab)?t.tab:tabs[0].id}:{}),...(inRange(t.cols,1,COLS_MAX)?{cols:t.cols}:{}),...(inRange(t.rows,1,40)?{rows:t.rows}:{}),tiles:t.tiles.filter(x=>x&&/^https?:\/\//.test(x.url)).map(x=>({id:String(x.id||uid()),name:String(x.name||'').slice(0,40),url:String(x.url),color:COLORS.includes(x.color)?x.color:COLORS[0],...(x.label?{label:String(x.label).slice(0,3)}:{}),...(okIcon(x.icon)?{icon:String(x.icon)}:{}),...(x.desc?{desc:String(x.desc).slice(0,120)}:{}),...(inRange(x.pos,0,POS_MAX-1)?{pos:x.pos}:{})}))}))}}
-const COLS_MAX=12,POS_MAX=480;
+function clean(s){const tabs=cleanTabs(s);return{v:1,...(tabs.length?{tabs}:{}),themes:s.themes.map(t=>({id:String(t.id),name:String(t.name).slice(0,30),...(tabs.length?{tab:tabs.some(x=>x.id===t.tab)?t.tab:tabs[0].id}:{}),tiles:t.tiles.filter(x=>x&&/^https?:\/\//.test(x.url)).map(x=>({id:String(x.id||uid()),name:String(x.name||'').slice(0,40),url:String(x.url),color:COLORS.includes(x.color)?x.color:COLORS[0],...(x.label?{label:String(x.label).slice(0,3)}:{}),...(okIcon(x.icon)?{icon:String(x.icon)}:{}),...(x.desc?{desc:String(x.desc).slice(0,120)}:{}),...(inRange(x.pos,0,POS_MAX-1)?{pos:x.pos}:{})}))}))}}
+const POS_MAX=480;
 function inRange(v,lo,hi){return Number.isInteger(v)&&v>=lo&&v<=hi}
 function okIcon(v){return typeof v==='string'&&(/^https:\/\//.test(v)||/^icons\/[\w.-]+$/.test(v))}
 
@@ -417,19 +416,19 @@ function initials(t){if(t.label)return t.label;const w=t.name.match(/[\p{L}\p{N}
 function host(u){try{return new URL(u).hostname.replace(/^www\./,'')}catch(e){return''}}
 function theme(){return state.themes.find(t=>t.id===cur)||state.themes[0]}
 /* ---------- vaste plekken (matrix, zoals Symbaloo) ----------
-   Elke groep is een raster van cols kolommen; een tegel staat op plek pos (0 = linksboven, dan per rij).
-   Tegels zonder pos (oude bestanden, lokale tegels) vullen op alfabet de eerste vrije plekken. Er is altijd minstens
-   één lege plek; rows is het minimale aantal rijen. */
+   Alle groepen delen één raster: het aantal kolommen volgt uit de schermbreedte, voor elke groep gelijk.
+   Een tegel staat op plek pos (0 = eerste vakje, dan van links naar rechts en per rij). Tegels zonder pos (oude
+   bestanden, lokale tegels) vullen op alfabet de eerste vrije plekken. Elke groep eindigt met precies één leeg
+   vakje om een link toe te voegen. Gaten worden gedicht: pos bepaalt de volgorde, de plek volgt daaruit.
+   (cols/rows uit versie 1.11–1.13 worden genegeerd.) */
 function byName(a,b){return a.name.localeCompare(b.name,'nl',{sensitivity:'base',numeric:true})}
-function colsOf(t){return t.cols||Math.min(8,Math.max(4,t.tiles.filter(x=>!x._l).length+1))}
-function cells(t){const cols=colsOf(t),out=[],rest=[];
+function cells(t){const out=[],rest=[];
  for(const x of t.tiles){if(inRange(x.pos,0,POS_MAX-1)&&!out[x.pos])out[x.pos]=x;else rest.push(x)}
  rest.sort(byName);
  let i=0;for(const x of rest){while(out[i])i++;out[i]=x}
- const n=Math.min(Math.max((t.rows||1)*cols,Math.ceil((out.length+1)/cols)*cols),Math.ceil(POS_MAX/cols)*cols);
- return Array.from({length:n},(_,k)=>out[k]||null)}
+ const dense=out.filter(Boolean);dense.push(null);return dense}
 /* legt de huidige plekken van een groep vast, zodat ze niet verschuiven als er iets verandert */
-function freeze(t){t.cols=colsOf(t);cells(t).forEach((x,k)=>{if(x)x.pos=k})}
+function freeze(t){delete t.cols;delete t.rows;cells(t).forEach((x,k)=>{if(x)x.pos=k})}
 function freePos(t,from){const c=cells(t);let k=from||0;while(k<c.length&&c[k])k++;return k}
 
 /* ---------- logo's: rechtstreeks van de site zelf, geen externe dienst ---------- */
@@ -460,16 +459,9 @@ document.addEventListener('error',e=>{const im=e.target;if(im.tagName!=='IMG'||!
  im.remove();if(navigator.onLine){icoMem[icoKey(x)]={none:Date.now()};icoSave()}},true);
 
 /* ---------- tegels zo groot mogelijk, zolang alles op het scherm past ---------- */
-const TS_MIN=56,TS_MAX=104,TS_NARROW=44;
-function fit(){const r=document.documentElement;
- /* breedte: het breedste raster moet passen; op een smal scherm kleinere tegels, en pas daaronder minder kolommen */
- const W=$('#grid').clientWidth||innerWidth,grids=[...document.querySelectorAll('.grid.mx')];
- const tsFor=c=>Math.floor((W-2*(c-1))/(c+.12*(c-1)));
- const maxCols=grids.reduce((m,g)=>Math.max(m,+g.dataset.cols),1);
- let top=Math.min(TS_MAX,tsFor(maxCols)),bottom=TS_MIN;
- if(top<TS_MIN){bottom=top=Math.max(TS_NARROW,top)}
- let cmax=maxCols;while(cmax>1&&tsFor(cmax)<top)cmax--;
- grids.forEach(g=>g.style.setProperty('--cols',Math.min(+g.dataset.cols,cmax)));
+const TS_MAX=104;
+/* tegels zo groot mogelijk zolang alles past, maar niet kleiner dan leesbaar: dan liever scrollen */
+function fit(){const r=document.documentElement;let top=TS_MAX,bottom=innerWidth<600?64:84;
  const fits=n=>{r.style.setProperty('--ts',n+'px');r.classList.toggle('nodesc',n<80);return r.scrollHeight<=innerHeight+1};
  if(fits(top))return;let lo=bottom,hi=top;
  while(hi-lo>2){const m=(lo+hi)>>1;if(fits(m))lo=m;else hi=m}
@@ -501,14 +493,14 @@ function render(){
   const vis=v.themes.filter(t=>(!tab||t.tab===tab)&&(edit||t.tiles.length)).sort(byName);
   $('#grid').innerHTML=vis.map(t=>{const ed=edit&&!t._l;return`<section data-theme="${esc(t.id)}"${t._l?' data-local':''}><h2>${esc(t.name)}${ed?`<button class="btn" data-rename>Wijzigen</button>`:''}</h2>`
    +(t._l?`<div class="grid">${t.tiles.map(x=>tileHtml(x,edit)).join('')}</div>`
-    :`<div class="grid mx" style="--cols:${colsOf(t)}" data-cols="${colsOf(t)}">${cells(t).map((x,k)=>x?tileHtml(x,edit):`<button class="tile slot" data-slot="${k}" aria-label="Lege plek: link toevoegen" title="Link toevoegen"><b aria-hidden="true">+</b></button>`).join('')}</div>`)
+    :`<div class="grid mx">${cells(t).map((x,k)=>x?tileHtml(x,edit):`<button class="tile slot" data-slot="${k}" aria-label="Lege plek: link toevoegen" title="Link toevoegen"><b aria-hidden="true">+</b></button>`).join('')}</div>`)
    +`</section>`}).join('')+(vis.length?'':'<p class="empty">Nog geen groepen in dit tabblad.</p>');
  }
  fit();
 }
 
 /* ---------- opslaan en synchroniseren via links.json ---------- */
-const APP_VERSION='1.13.1';
+const APP_VERSION='1.14.0';
 const LSB='startpagina-base',LSBJ='startpagina-base-json',LSD='startpagina-dirty',LSG='startpagina-gh';
 function setBase(j){lsSet(LSB,fnv(j));lsSet(LSBJ,j)}
 /* De workflow "Logo's zoeken" zet na een wijziging een logo bij nieuwe tegels (alleen het veld icon).
@@ -690,14 +682,11 @@ $('#tUp').onclick=()=>moveTile(-1);$('#tDown').onclick=()=>moveTile(1);
 let themeNew=false,delArmed=false;
 function openTheme(isNew){themeNew=isNew;delArmed=false;$('#dThemeT').textContent=isNew?'Nieuwe groep':'Groep wijzigen';$('#thName').value=isNew?'':theme().name;
  $('#thTabW').hidden=isNew||!state.tabs;if(state.tabs)$('#thTab').innerHTML=state.tabs.map(tb=>`<option value="${esc(tb.id)}"${!isNew&&tb.id===theme().tab?' selected':''}>${esc(tb.name)}</option>`).join('');
- const g=isNew?null:theme();$('#thSort').hidden=isNew;$('#thCols').value=g?colsOf(g):6;$('#thRows').value=g?Math.max(g.rows||1,cells(g).length/colsOf(g)):1;
+ const g=isNew?null:theme();$('#thSort').hidden=isNew;
  $('#thDel').hidden=isNew||state.themes.length<2;$('#thDel').textContent='Verwijderen';$('#thErr').textContent='';$('#dTheme').showModal();$('#thName').focus()}
 $('#fTheme').onsubmit=e=>{e.preventDefault();const n=$('#thName').value.trim();if(!n){$('#thErr').textContent='Geef de groep een naam.';return}
- const cols=Math.round(+$('#thCols').value),rows=Math.round(+$('#thRows').value);
- if(!inRange(cols,1,COLS_MAX)){$('#thErr').textContent=`Kies 1 tot ${COLS_MAX} kolommen.`;return}
- if(!inRange(rows,1,40)){$('#thErr').textContent='Kies 1 tot 40 rijen.';return}
- if(themeNew){const id=slug(n);change(()=>state.themes.push(state.tabs?{id,name:n,tab:curTab,cols,rows,tiles:[]}:{id,name:n,cols,rows,tiles:[]}));scrollTo(0,document.body.scrollHeight)}
- else{const to=$('#thTab').value;change(()=>{const t=theme();t.name=n;freeze(t);t.cols=cols;if(rows>1)t.rows=rows;else delete t.rows;if(state.tabs&&to&&to!==t.tab){t.tab=to;state.themes=state.themes.filter(x=>x!==t);state.themes.push(t)}},state.tabs&&to&&to!==theme().tab?`Groep verplaatst naar ${state.tabs.find(x=>x.id===to).name}`:'')}
+ if(themeNew){const id=slug(n);change(()=>state.themes.push(state.tabs?{id,name:n,tab:curTab,tiles:[]}:{id,name:n,tiles:[]}));scrollTo(0,document.body.scrollHeight)}
+ else{const to=$('#thTab').value;change(()=>{const t=theme();t.name=n;if(state.tabs&&to&&to!==t.tab){t.tab=to;state.themes=state.themes.filter(x=>x!==t);state.themes.push(t)}},state.tabs&&to&&to!==theme().tab?`Groep verplaatst naar ${state.tabs.find(x=>x.id===to).name}`:'')}
  $('#dTheme').close()};
 $('#thSort').onclick=()=>{const t=theme();change(()=>{freeze(t);t.tiles.forEach(x=>delete x.pos)},`“${t.name}” staat weer op alfabet`);$('#dTheme').close()};
 $('#thDel').onclick=()=>{const t=theme();if(!delArmed&&t.tiles.length){delArmed=true;$('#thDel').textContent=`Ook ${t.tiles.length} tegel${t.tiles.length>1?'s':''} weg? Klik nogmaals`;return}
