@@ -1,5 +1,16 @@
 # Wijzigingen
 
+## 1.14.0 – 2026-12-23
+
+### Gewijzigd
+- **Eén raster voor alle groepen**: de groepen staan onder elkaar en alle vakjes staan in dezelfde kolommen. Het aantal kolommen hangt af van de schermbreedte, niet meer van de groep.
+- **Elke groep eindigt met precies één leeg vakje** om een link toe te voegen. Er komen geen hele lege rijen meer bij, en er blijven geen gaten tussen tegels: een verwijderde tegel laat geen gat achter. Versleepte tegels houden hun volgorde.
+- Kolommen en rijen per groep zijn vervallen (`cols` en `rows` in `links.json` worden genegeerd en bij de volgende wijziging weggelaten).
+- Tegels worden niet kleiner dan 84 pixels (op een telefoon 64), zodat de namen leesbaar blijven; daaronder scrol je.
+
+### Opgelost
+- De onderkant van tegelnamen viel weg (bijv. de g van Synology en Planning).
+
 ## 1.13.1 – 2026-12-20
 
 ### Opgelost
