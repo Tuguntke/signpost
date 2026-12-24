@@ -69,8 +69,8 @@
      "name": "CNV",
      "url": "https://mijn.cnv.nl/",
      "color": "#c2410c",
-     "pos": 4,
-     "icon": "icons/f-www.cnv.nl.webp"
+     "icon": "icons/f-www.cnv.nl.webp",
+     "pos": 4
     },
     {
      "id": "h40",
@@ -422,6 +422,12 @@
      "color": "#0e7490",
      "icon": "icons/f-www.zeilschoolulepanne.nl.webp",
      "desc": "Ule Panne: beschikbaarheid voor lesgeven doorgeven."
+    },
+    {
+     "id": "q4wwpie",
+     "name": "Buienradar",
+     "url": "https://www.buienradar.nl/",
+     "color": "#0e7490"
     }
    ]
   },
