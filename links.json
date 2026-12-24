@@ -714,6 +714,13 @@
      "color": "#c2410c",
      "icon": "icons/f-rooster.hva.nl.webp",
      "desc": "Studiegids van de HvA."
+    },
+    {
+     "id": "q58zmb0",
+     "name": "HvA Roosters",
+     "url": "https://rooster.hva.nl/schedule",
+     "color": "#1f6fb2",
+     "desc": "Roosterweergave – Hogeschool van Amsterdam"
     }
    ]
   },
