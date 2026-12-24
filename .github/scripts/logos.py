@@ -9,7 +9,10 @@ Gebruik: python3 logos.py links.json
   (maximaal 128 pixels) of als SVG in de repo, en de tegel krijgt "icon".
 - Niets gevonden: de host komt in .github/logos-niet-gevonden.json en wordt pas na
   7 dagen opnieuw geprobeerd.
-Wijzigt in links.json alleen het veld "icon" van tegels die er nog geen hebben.
+- Heeft zo'n nieuwe tegel nog geen `desc` (korte beschrijving), dan neemt het script de
+  omschrijving van de pagina over (<meta name="description"> of og:description), ingekort tot
+  120 tekens.
+Wijzigt in links.json alleen de velden "icon" en "desc" van tegels die er nog geen icon hebben.
 """
 import io, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 from html.parser import HTMLParser
@@ -49,6 +52,59 @@ class Koppen(HTMLParser):
         rel = set(a.get('rel', '').lower().split())
         if a.get('href'):
             self.links.append((rel, a['href'], a.get('sizes', ''), a.get('type', '')))
+
+
+class Meta(HTMLParser):
+    """Verzamelt de omschrijving uit <meta name=description> en og:/twitter:description."""
+    def __init__(self):
+        super().__init__()
+        self.found = {}
+
+    def handle_starttag(self, tag, attrs):
+        if tag != 'meta':
+            return
+        a = {k.lower(): (v or '') for k, v in attrs}
+        key = (a.get('name') or a.get('property') or '').lower()
+        if key in ('description', 'og:description', 'twitter:description') and a.get('content', '').strip():
+            self.found.setdefault(key, a['content'])
+
+
+def kort(tekst, n=120):
+    tekst = re.sub(r'\s+', ' ', tekst).strip()
+    if len(tekst) <= n:
+        return tekst
+    return re.sub(r'\s+\S*$', '', tekst[:n - 1]).rstrip(' ,.;:-') + '…'
+
+
+def beschrijving(url):
+    """Korte omschrijving van de pagina, of ''."""
+    try:
+        _, typ, data = haal(url, 'text/html,*/*;q=0.8')
+    except Exception:  # noqa: BLE001
+        return ''
+    if 'html' not in typ and b'<html' not in data[:5000].lower():
+        return ''
+    p = Meta()
+    try:
+        p.feed(data.decode('utf-8', 'replace'))
+    except Exception:  # noqa: BLE001 - kapotte html: neem wat er is
+        pass
+    for key in ('description', 'og:description', 'twitter:description'):
+        if p.found.get(key):
+            return kort(p.found[key])
+    return ''
+
+
+def vul_beschrijving(t):
+    """Zet desc bij een tegel zonder desc. True als er iets is gezet."""
+    if t.get('desc'):
+        return False
+    d = beschrijving(t['url'])
+    if d:
+        t['desc'] = d
+        print(f'beschrijving: {t["name"]} -> {d}')
+        return True
+    return False
 
 
 def maat(sizes):
@@ -205,6 +261,7 @@ def main(pad):
                 if not r:
                     missers[h] = nu
                     print(f'geen logo: {t["name"]} ({h})')
+                    gewijzigd = vul_beschrijving(t) or gewijzigd
                     continue
                 icon = f'icons/f-{h}.{r[0]}'
                 with open(icon, 'wb') as f:
@@ -213,6 +270,7 @@ def main(pad):
             missers.pop(h, None)
             gevonden[h] = icon
             t['icon'] = icon
+            vul_beschrijving(t)
             gewijzigd = True
             print(f'logo: {t["name"]} -> {icon}')
     if gewijzigd:

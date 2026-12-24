@@ -105,6 +105,12 @@ dialog textarea{height:160px;padding:10px;font:13px/1.4 ui-monospace,monospace}
 .row{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;justify-content:flex-end}
 .row .grow{margin-right:auto}
 .err{color:#c0392b;font-size:14px;min-height:1.2em;margin:6px 0 0}
+.qrow{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.qrow input{flex:1 1 220px}.qrow .btn{flex:1 0 auto;height:44px}
+#tPrev{display:flex;align-items:center;gap:12px;margin:12px 0 0;font-size:14px;color:var(--soft)}
+#tPrev i{flex:none;width:48px;height:48px;border-radius:12px;background:var(--card);border:1px solid var(--line);display:grid;place-items:center;font:600 18px/1 system-ui,sans-serif;font-style:normal;color:var(--ink);overflow:hidden}
+#tPrev img{width:36px;height:36px;object-fit:contain}
+#tFast{margin-top:12px;font-size:14px}#tFast summary{cursor:pointer;padding:12px 0}
+#tBm{display:inline-block;padding:8px 14px;border:2px dashed var(--line);border-radius:22px;text-decoration:none}
 .hint{font-size:13px;color:var(--soft);margin:6px 0 0}
 #toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 12px 10px 18px;border-radius:24px;display:none;align-items:center;gap:12px;font-size:14px;box-shadow:0 8px 30px #0005}
 #toast.show{display:flex}
@@ -194,11 +200,20 @@ details#tMore{margin-top:12px}details#tMore summary{cursor:pointer;font-weight:7
 <dialog id="dTile">
   <form id="fTile">
     <h2 id="dTileT">Tegel</h2>
-    <label for="tUrl">Adres (URL)</label><input id="tUrl" required inputmode="url" placeholder="bijv. nos.nl">
+    <label for="tUrl" id="tUrlL">Adres (URL)</label>
+    <div class="qrow"><input id="tUrl" required inputmode="url" placeholder="bijv. nos.nl" autocomplete="off" enterkeyhint="go">
+      <button type="button" id="tSearch" class="btn" title="Zoek de pagina op internet">Zoeken</button>
+      <button type="button" id="tPaste" class="btn" title="Adres uit het klembord plakken">Plakken</button></div>
+    <p id="tSearchHint" class="hint" hidden></p>
+    <div id="tPrev" hidden><i aria-hidden="true"></i><span></span></div>
     <label for="tName">Naam</label><input id="tName" required maxlength="40">
-    <p id="tLogoHint" class="hint">Het logo wordt automatisch gezocht.</p>
-    <details id="tMore"><summary>Meer opties</summary>
     <label for="tDesc">Korte beschrijving</label><input id="tDesc" maxlength="120">
+    <p id="tLogoHint" class="hint"></p>
+    <details id="tFast"><summary>Sneller toevoegen vanaf een website</summary>
+      <p class="hint"><b>Android</b> (Signpost als app geïnstalleerd): open de pagina in Chrome, kies <b>Delen</b> en dan <b>Signpost</b>.</p>
+      <p class="hint"><b>Computer</b>: sleep deze knop naar je bladwijzerbalk: <a id="tBm" href="#">+ Signpost</a> Klik er daarna op als je op een pagina bent die je wilt toevoegen. Naam en beschrijving komen dan van de pagina zelf.</p>
+    </details>
+    <details id="tMore"><summary>Meer opties</summary>
     <label for="tIco">Logo-adres (leeg = automatisch zoeken)</label><input id="tIco" inputmode="url" placeholder="https://…/logo.png">
     <label for="tLbl">Letters op de tegel als er geen logo is (leeg = automatisch)</label><input id="tLbl" maxlength="3">
     <label>Kleur</label><div id="tCol" class="sw"></div>
@@ -500,17 +515,17 @@ function render(){
 }
 
 /* ---------- opslaan en synchroniseren via links.json ---------- */
-const APP_VERSION='1.14.0';
+const APP_VERSION='1.15.0';
 const LSB='startpagina-base',LSBJ='startpagina-base-json',LSD='startpagina-dirty',LSG='startpagina-gh';
 function setBase(j){lsSet(LSB,fnv(j));lsSet(LSBJ,j)}
 /* De workflow "Logo's zoeken" zet na een wijziging een logo bij nieuwe tegels (alleen het veld icon).
    Verschilt GitHub alleen daarin van de versie waarop jouw wijzigingen gebaseerd zijn, dan neemt de pagina
    die logo's stil over in plaats van te vragen welke versie je wilt houden. */
 function iconMerge(rj){const bj=lsGet(LSBJ);if(!bj||typeof rj!=='string')return false;let B,R;try{B=clean(JSON.parse(bj));R=JSON.parse(rj)}catch(e){return false}
- const had={};B.themes.forEach(t=>t.tiles.forEach(x=>{had[x.id]=!!x.icon}));const add={};
- R.themes.forEach(t=>t.tiles.forEach(x=>{if(x.icon&&had[x.id]===false){add[x.id]=x.icon;delete x.icon}}));
+ const F=['icon','desc'],had={};B.themes.forEach(t=>t.tiles.forEach(x=>{had[x.id]={icon:!!x.icon,desc:!!x.desc}}));const add={};
+ R.themes.forEach(t=>t.tiles.forEach(x=>{const h=had[x.id];if(!h)return;F.forEach(f=>{if(x[f]&&!h[f]){(add[x.id]=add[x.id]||{})[f]=x[f];delete x[f]}})}));
  if(!Object.keys(add).length||JSON.stringify(clean(R))!==JSON.stringify(B))return false;
- state.themes.forEach(t=>t.tiles.forEach(x=>{if(!x.icon&&add[x.id])x.icon=add[x.id]}));
+ state.themes.forEach(t=>t.tiles.forEach(x=>{const a=add[x.id];if(a)F.forEach(f=>{if(!x[f]&&a[f])x[f]=a[f]})}));
  state=clean(state);setBase(rj);const now=JSON.stringify(state);lsSet(LS,now);dirty=now!==rj;lsSet(LSD,dirty?'1':'');render();return true}
 /* na opslaan met tegels zonder logo: straks kijken of GitHub er een logo bij heeft gezet */
 let logoT=[];function logoPoll(){if(!state.themes.some(t=>t.tiles.some(x=>!x.icon)))return;logoT.forEach(clearTimeout);logoT=[75e3,18e4].map(ms=>setTimeout(()=>{if(document.visibilityState==='visible')loadRemote()},ms))}
@@ -636,29 +651,91 @@ $('#pCopy').onclick=async()=>{try{await navigator.clipboard.writeText($('#pTxt')
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')loadRemote()});
 addEventListener('online',()=>loadRemote());
 
+/* ---------- Android: links in de gewone Chrome-app ---------- */
+const isAndroid=/Android/i.test(navigator.userAgent);
+const isApp=()=>['standalone','minimal-ui','fullscreen'].some(m=>matchMedia('(display-mode: '+m+')').matches);
+function chromeIntent(u){let x;try{x=new URL(u)}catch(e){return null}
+ if(x.hash||!/^https?:$/.test(x.protocol))return null; /* een #-deel past niet in een intent-adres: dan het gewone gedrag */
+ return'intent://'+x.host+x.pathname+x.search+'#Intent;scheme='+x.protocol.slice(0,-1)+';package=com.android.chrome;S.browser_fallback_url='+encodeURIComponent(x.href)+';end'}
+
 /* ---------- tegel-dialoog ---------- */
 let editId=null,editColor=COLORS[0],editSlot=null;
-function openTile(id,slot){
+function openTile(id,slot,pre){
  editId=id;editSlot=Number.isInteger(slot)?slot:null;const t=theme();const x=id?t.tiles.find(y=>y.id===id):null;
- $('#tMore').open=!!x;$('#tLogoHint').hidden=!!x;
- $('#dTileT').textContent=x?'Tegel wijzigen':'Nieuwe tegel';
- $('#tName').value=x?x.name:'';nameAuto=!x;$('#tUrl').value=x?x.url:'';$('#tLbl').value=x&&x.label?x.label:'';$('#tIco').value=x&&x.icon?x.icon:'';$('#tDesc').value=x&&x.desc?x.desc:'';
+ $('#tMore').open=!!x;$('#tFast').hidden=!!x;$('#tFast').open=false;
+ $('#tSearch').hidden=$('#tPaste').hidden=!!x;$('#tSearchHint').hidden=true;
+ $('#tUrlL').textContent=x?'Adres (URL)':'Adres of zoekwoord';$('#tUrl').placeholder=x?'bijv. nos.nl':'bijv. buienradar of buienradar.nl';
+ $('#dTileT').textContent=x?'Tegel wijzigen':'Nieuwe tegel in '+t.name;
+ $('#tName').value=x?x.name:'';nameAuto=!x;descAuto=!x;$('#tUrl').value=x?x.url:'';$('#tLbl').value=x&&x.label?x.label:'';$('#tIco').value=x&&x.icon?x.icon:'';$('#tDesc').value=x&&x.desc?x.desc:'';
+ $('#tBm').href=bookmarklet();
+ if(pre)fillFrom(pre);else urlChanged();
  editColor=x?x.color:COLORS[t.tiles.length%COLORS.length];drawSw();
  const opt=th=>`<option value="${esc(th.id)}"${th.id===t.id?' selected':''}>${esc(th.name)}</option>`;
  $('#tTheme').innerHTML=state.tabs?state.tabs.map(tb=>`<optgroup label="${esc(tb.name)}">${state.themes.filter(th=>th.tab===tb.id).sort(byName).map(opt).join('')}</optgroup>`).join(''):state.themes.slice().sort(byName).map(opt).join('');
  $('#tDel').hidden=$('#tUp').hidden=$('#tDown').hidden=!x;
- $('#tErr').textContent='';$('#dTile').showModal();$('#tName').focus();
+ $('#tErr').textContent='';$('#dTile').showModal();(x||pre?$('#tName'):$('#tUrl')).focus();
 }
 function drawSw(){$('#tCol').innerHTML=COLORS.map(c=>`<button type="button" data-c="${c}" aria-pressed="${c===editColor}" aria-label="Kleur ${c}" style="background:${c}"></button>`).join('')}
 $('#tCol').onclick=e=>{const b=e.target.closest('[data-c]');if(b){editColor=b.dataset.c;drawSw()}};
 /* https is standaard; http alleen als je het zelf typt (bijv. een router of een oude site zonder https) */
 function normUrl(v){v=v.trim();if(!v)return null;if(!/^[a-z][a-z0-9+.-]*:/i.test(v))v='https://'+v;try{const u=new URL(v);return/^https?:$/.test(u.protocol)&&u.hostname.includes('.')?u.href:null}catch(e){return null}}
-let nameAuto=false;
+let nameAuto=false,descAuto=false;
 $('#tName').addEventListener('input',()=>{nameAuto=false});
-$('#tUrl').addEventListener('input',()=>{if(!nameAuto)return;const h=host(normUrl($('#tUrl').value)||'');const w=h.split('.');$('#tName').value=(w.length>1?w[w.length-2]:w[0]).replace(/^./,c=>c.toUpperCase())});
+$('#tDesc').addEventListener('input',()=>{descAuto=false});
+/* Lijkt de invoer op een adres (een punt, geen spaties)? Anders is het een zoekwoord. */
+const isAddr=v=>/^\S+\.\S+$/.test(v.trim())&&!!normUrl(v);
+function hostName(u){const h=host(u||'');const w=h.split('.');return h?(w.length>1?w[w.length-2]:w[0]).replace(/^./,c=>c.toUpperCase()):''}
+function urlChanged(){const v=$('#tUrl').value,u=isAddr(v)?normUrl(v):null;
+ if(nameAuto)$('#tName').value=u?hostName(u):'';
+ if(!editId)$('#tSearch').classList.toggle('solid',!!v.trim()&&!u);
+ prevLogo(u);
+ $('#tLogoHint').textContent=editId?'':u?($('#tDesc').value?'':'Laat je de beschrijving leeg, dan vult Signpost hem aan met de omschrijving van de site zodra de tegel op GitHub staat.'):'';}
+$('#tUrl').addEventListener('input',urlChanged);
+$('#tUrl').addEventListener('keydown',e=>{if(e.key!=='Enter'||editId)return;const v=$('#tUrl').value.trim();if(v&&!isAddr(v)&&!/^https?:\/\//i.test(v)){e.preventDefault();$('#tSearch').click()}});
+/* voorbeeld van het logo: dezelfde volgorde als op de tegel (apple-touch-icon, favicon), anders letters */
+function prevLogo(u){const box=$('#tPrev'),i=box.querySelector('i'),sp=box.querySelector('span');box.hidden=!u;if(!u)return;
+ const srcs=icoSrcs({url:u});let k=0;const letters=()=>{i.textContent=(hostName(u)[0]||'?')};
+ sp.textContent=host(u);i.textContent='';
+ const tryNext=()=>{if(k>=srcs.length){letters();sp.textContent=host(u)+' · geen logo gevonden, Signpost zoekt verder na het opslaan';return}
+  const im=new Image();im.referrerPolicy='no-referrer';im.alt='';const want=u;
+  im.onload=()=>{if($('#tPrev').dataset.u!==want)return;if(im.naturalWidth<16){k++;tryNext();return}i.textContent='';i.append(im)};
+  im.onerror=()=>{if($('#tPrev').dataset.u!==want)return;k++;tryNext()};im.src=srcs[k]};
+ box.dataset.u=u;tryNext()}
+/* naam en beschrijving uit de paginatitel halen: het deel dat op de sitenaam lijkt wordt de naam */
+function fromTitle(title,u){const parts=title.split(/\s+[|–—·•:-]\s+/).map(x=>x.trim()).filter(Boolean);if(!parts.length)return{};
+ const key=hostName(u).toLowerCase();let ni=parts.findIndex(x=>key&&x.toLowerCase().replace(/\s+/g,'').includes(key));
+ const name=(ni>=0?parts[ni]:parts.length>1?parts[parts.length-1].length<parts[0].length?parts[parts.length-1]:parts[0]:'');
+ const rest=parts.filter((x,j)=>parts[j]!==name).join(' – ');
+ return{name:name.slice(0,40),desc:(rest||(parts.length===1&&parts[0]!==name?parts[0]:'')).slice(0,120)}}
+function fillFrom(pre){$('#tUrl').value=pre.url||'';const u=normUrl(pre.url||'');
+ const t=pre.title?fromTitle(pre.title,u):{};
+ $('#tName').value=(t.name||hostName(u)).slice(0,40);nameAuto=!t.name;
+ const d=(pre.desc||t.desc||'').replace(/\s+/g,' ').trim();if(d){$('#tDesc').value=d.length>120?d.slice(0,117).replace(/\s+\S*$/,'')+'…':d;descAuto=true}
+ urlChanged()}
+/* Zoeken: Google in een nieuw tabblad (op Android in Chrome). De groep wordt een uur onthouden,
+   zodat een pagina die je daarna via Delen → Signpost terugstuurt in die groep komt. */
+const LSA='startpagina-addto';
+$('#tSearch').onclick=()=>{const q=$('#tUrl').value.trim();if(!q){$('#tErr').textContent='Typ eerst waar je naar zoekt, bijvoorbeeld buienradar.';$('#tUrl').focus();return}
+ const url='https://www.google.com/search?q='+encodeURIComponent(q);lsSet(LSA,JSON.stringify({g:theme().id,t:Date.now()}));
+ const i=isAndroid&&isApp()?chromeIntent(url):null;if(i)location.href=i;else window.open(url,'_blank','noopener');
+ $('#tErr').textContent='';const h=$('#tSearchHint');h.hidden=false;
+ h.innerHTML=isAndroid?'De pagina gevonden? Kies in Chrome <b>Delen</b> → <b>Signpost</b>. Of kopieer het adres en kies hier <b>Plakken</b>.':'De pagina gevonden? Klik in je bladwijzerbalk op <b>+ Signpost</b> (zie <i>Sneller toevoegen</i> hieronder). Of kopieer het adres uit de adresbalk en kies hier <b>Plakken</b>.'};
+$('#tPaste').onclick=async()=>{try{const t=(await navigator.clipboard.readText()).trim();const m=t.match(/https?:\/\/\S+/);
+  if(!m&&!isAddr(t)){$('#tErr').textContent='In het klembord staat geen webadres. Kopieer eerst het adres van de pagina.';return}
+  $('#tErr').textContent='';$('#tSearchHint').hidden=true;fillFrom({url:m?m[0]:t,title:m?t.replace(m[0],'').trim():''})}
+ catch(e){$('#tErr').textContent='Plakken werd geweigerd. Plak het adres zelf in het veld (lang indrukken of Ctrl+V).';$('#tUrl').focus()}};
+function bookmarklet(){const base=location.origin+location.pathname;
+ return"javascript:(()=>{const m=document.querySelector('meta[name=\\'description\\'],meta[property=\\'og:description\\']');window.open('"+base+"?url='+encodeURIComponent(location.href)+'&title='+encodeURIComponent(document.title)+'&desc='+encodeURIComponent(m?m.content:''),'_blank')})()"}
+$('#tBm').onclick=e=>{e.preventDefault();toast('Sleep deze knop naar je bladwijzerbalk')};
+/* Nieuwe tegel op zijn alfabetische plek. Staat de groep op alfabet, dan gewoon zonder vaste plek.
+   Heeft de groep vaste plekken, dan schuiven de tegels vanaf de goede plek één vakje op tot het eerste lege vakje. */
+function placeAlpha(t,x){if(!t.tiles.some(y=>inRange(y.pos,0,POS_MAX-1))){delete x.pos;t.tiles.push(x);return}
+ freeze(t);const c=cells(t);let k=c.findIndex(y=>y&&byName(x,y)<0);if(k<0){x.pos=Math.min(c.length,POS_MAX-1);t.tiles.push(x);return}
+ let carry=x;for(let p=k;carry&&p<POS_MAX;p++){const occ=c[p];carry.pos=p;carry=occ}t.tiles.push(x)}
 $('#fTile').onsubmit=e=>{
- e.preventDefault();const url=normUrl($('#tUrl').value);const name=$('#tName').value.trim();
- if(!url){$('#tErr').textContent='Dit adres klopt niet. Gebruik een webadres zoals nos.nl of https://nos.nl.';return}
+ e.preventDefault();const raw=$('#tUrl').value.trim(),url=editId||isAddr(raw)||/^https?:\/\//i.test(raw)?normUrl(raw):null;const name=$('#tName').value.trim();
+ if(!url&&!editId&&raw&&!/\./.test(raw)){$('#tSearch').click();return} /* Enter op een zoekwoord = zoeken */
+ if(!url){$('#tErr').textContent='Dit adres klopt niet. Gebruik een webadres zoals nos.nl of https://nos.nl, of kies Zoeken.';return}
  if(!name){$('#tErr').textContent='Geef de tegel een naam.';return}
  const lbl=$('#tLbl').value.trim();const to=$('#tTheme').value;
  const icoIn=$('#tIco').value.trim(),ico=icoIn?(okIcon(icoIn)&&!/^https/.test(icoIn)?icoIn:normUrl(icoIn)):'';const desc=$('#tDesc').value.trim().slice(0,120);
@@ -669,10 +746,9 @@ $('#fTile').onsubmit=e=>{
   const dst=state.themes.find(t=>t.id===to);
   if(x){Object.assign(x,data);if(lbl)x.label=lbl;else delete x.label;if(ico)x.icon=ico;else delete x.icon;if(desc)x.desc=desc;else delete x.desc;
    if(to!==src.id){freeze(src);freeze(dst);src.tiles=src.tiles.filter(y=>y!==x);x.pos=freePos(dst);dst.tiles.push(x)}}
-  else{x={id:uid(),...data};if(lbl)x.label=lbl;if(ico)x.icon=ico;if(desc)x.desc=desc;freeze(dst);
-   const c=cells(dst);x.pos=to===src.id&&editSlot!==null&&!c[editSlot]?editSlot:freePos(dst);dst.tiles.push(x)}
+  else{x={id:uid(),...data};if(lbl)x.label=lbl;if(ico)x.icon=ico;if(desc)x.desc=desc;placeAlpha(dst,x)}
  },!editId?(ico?'Tegel toegevoegd':ghTok?'Tegel toegevoegd. Het logo wordt binnen een paar minuten gezocht.':'Tegel toegevoegd. Het logo wordt gezocht zodra links.json op GitHub staat.'):'');
- $('#dTile').close();
+ lsSet(LSA,'');$('#dTile').close();
 };
 $('#tDel').onclick=()=>{const t=theme();const x=t.tiles.find(y=>y.id===editId);change(()=>{freeze(t);t.tiles=t.tiles.filter(y=>y.id!==editId)},`“${x.name}” verwijderd`);$('#dTile').close()};
 function moveTile(d){const t=theme();change(()=>{freeze(t);const x=t.tiles.find(y=>y.id===editId),p=x.pos+d;if(p<0||p>=POS_MAX)return;const o=t.tiles.find(y=>y.pos===p);if(o)o.pos=x.pos;x.pos=p})}
@@ -738,6 +814,10 @@ $('#bar').onclick=e=>{const b=e.target.closest('button');if(!b)return;
  else if(b.dataset.local!==undefined)openLocal();
  else if(b.dataset.gh!==undefined)openGh()};
 $('#tabs').onclick=e=>{const b=e.target.closest('[data-tab]');if(!b)return;setTab(b.dataset.tab);if($('#q').value){$('#q').value=''}history.replaceState(null,'','#'+b.dataset.tab);scrollTo(0,0);render()};
+/* Op Android opent een geïnstalleerde app (PWA) een link naar een andere site in een ingebouwd browservenster dat bij de app hoort.
+   Via een intent-adres opent de link in de gewone Chrome-app. Zonder Chrome valt Android terug op het gewone adres. */
+$('#grid').addEventListener('click',e=>{const a=e.target.closest('a.tile');if(!a||e.defaultPrevented||e.button||e.ctrlKey||e.metaKey||e.shiftKey||!isAndroid||!isApp())return;
+ const i=chromeIntent(a.href);if(!i)return;e.preventDefault();location.href=i});
 $('#grid').onclick=e=>{const sl=e.target.closest('[data-slot]');if(sl&&!$('#q').value.trim()){const sec=sl.closest('section');if(!sec||sec.hasAttribute('data-local'))return;cur=sec.dataset.theme;openTile(null,+sl.dataset.slot);return}
  if(!edit||$('#q').value.trim())return;if(e.target.closest('.tile.loc')){toast('Lokale tegel: wijzigen via Lokale tegels');return}const b=e.target.closest('button');if(!b)return;const sec=b.closest('section');if(!sec||sec.hasAttribute('data-local'))return;cur=sec.dataset.theme;
  if(b.dataset.newtile!==undefined)openTile(null);
@@ -768,6 +848,14 @@ $('#grid').addEventListener('drop',e=>{if(!dragId)return;const sec=e.target.clos
 
 $('#ver').textContent='Versie '+APP_VERSION;
 render();toHash();showStatus();loadRemote();loadThema();
+/* Delen → Signpost (Android, share_target in manifest.json) of de bladwijzer "+ Signpost" geven ?url=&title=(&text=&desc=) mee */
+{const q=new URLSearchParams(location.search);if(q.has('url')||q.has('text')||q.has('title')){
+ const all=['url','text','title'].map(k=>q.get(k)||'').join(' '),m=all.match(/https?:\/\/[^\s"<>]+/);
+ const title=(q.get('title')||(q.get('text')||'').replace(m?m[0]:'','')).trim();
+ try{history.replaceState(null,'',location.pathname+location.hash)}catch(e){}
+ let g=null;try{const a=JSON.parse(lsGet(LSA)||'null');if(a&&Date.now()-a.t<36e5&&state.themes.some(t=>t.id===a.g))g=a.g}catch(e){}
+ if(g)cur=g;
+ if(m)openTile(null,null,{url:m[0],title,desc:q.get('desc')||''});else toast('Er kwam geen webadres mee. Kopieer het adres en kies Plakken.')}}
 if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
 }
 </script>
