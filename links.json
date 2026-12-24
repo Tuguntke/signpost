@@ -265,7 +265,7 @@
      "color": "#0e7490",
      "icon": "icons/f-www.ov-chipkaart.nl.webp",
      "desc": "OV-chipkaart: saldo en reishistorie.",
-     "pos": 5
+     "pos": 4
     },
     {
      "id": "h28",
@@ -283,7 +283,7 @@
      "color": "#2f8a3a",
      "icon": "icons/f-www.snappcar.nl.webp",
      "desc": "Auto huren van particulieren.",
-     "pos": 4
+     "pos": 5
     },
     {
      "id": "h30",
