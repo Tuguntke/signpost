@@ -1,5 +1,20 @@
 # Wijzigingen
 
+## 1.15.0 – 2026-12-24
+
+### Toegevoegd
+- **Link toevoegen in een paar stappen.** Klik op het lege vakje van een groep. Typ een adres of een zoekwoord. **Zoeken** (of Enter) opent Google in een nieuw tabblad, **Plakken** haalt het adres uit het klembord. Signpost stelt de naam voor, laat het gevonden logo zien en toont de korte beschrijving direct. Daarna **Opslaan**.
+- **Delen → Signpost** op Android (als app geïnstalleerd): een pagina in Chrome delen opent het toevoegvenster met adres, naam en beschrijving uit de paginatitel. Ging je zoeken vanuit een groep, dan komt de tegel in die groep.
+- **Bladwijzer "+ Signpost"** voor de computer (te slepen vanuit het toevoegvenster): voegt de pagina toe waar je op bent, met titel en omschrijving van die pagina.
+- De workflow *Logo's zoeken* vult bij nieuwe tegels zonder beschrijving de omschrijving van de site in (`<meta name="description">` of `og:description`). De pagina neemt die vanzelf over, net als een nieuw logo.
+
+### Gewijzigd
+- Een nieuwe tegel komt op zijn **alfabetische plek** in de groep, ook als je op het lege vakje klikt. Heeft de groep een eigen volgorde, dan komt hij vóór de eerste tegel die alfabetisch na hem komt en schuiven de tegels daarna één vakje op.
+- **Links openen in de gewone Chrome-app** als Signpost op Android als app is geïnstalleerd. Tot nu toe opende een tegel in een browservenster dat bij Signpost hoort, en kwam je bij het opnieuw openen van Signpost op die site uit. Adressen met een `#` erin openen nog op de oude manier. Op een computer en op een iPhone verandert er niets.
+
+### Opgelost
+- Drie tegels wezen naar een eenmalige inlogpagina met verlopen sessiegegevens (`state`, `nonce`, `code_challenge`). Ze wijzen nu naar het vaste adres, afgeleid uit het terugkeeradres in de oude link: Lloydsbank → `https://mijnhypotheek.lloydsbank.nl/`, Centraalbeheer → `https://www.centraalbeheer.nl/mijncb`, CNV → `https://mijn.cnv.nl/`.
+
 ## 1.14.0 – 2026-12-23
 
 ### Gewijzigd
