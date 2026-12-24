@@ -1,5 +1,11 @@
 # Wijzigingen
 
+## 1.16.0 – 2026-12-24
+
+### Gewijzigd
+- **Bewerken is een potloodicoon** naast de zoekbalk (tijdens bewerken een vinkje: *Klaar met bewerken*). Zoekbalk en knop staan nu op één regel; de zoekbalk is breder. Het icoon komt uit Google Material Symbols, als eigen deelbestand van 676 bytes in `fonts/` (geen verzoek naar Google).
+- **Tegels vullen de breedte**: de tegelmaat wordt zo gekozen dat een heel aantal kolommen precies in de breedte past, in plaats van een vaste maat met lege ruimte rechts. Op een telefoon van 412 px breed staan er nu 5 tegels naast elkaar (was 4, tegel 67 in plaats van 68 px). Wordt een tegel daardoor kleiner dan leesbaar (64 px op een telefoon), dan blijft het een kolom minder: op 360 px breed 4 kolommen.
+
 ## 1.15.0 – 2026-12-24
 
 ### Toegevoegd
