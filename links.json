@@ -720,7 +720,8 @@
      "name": "HvA Roosters",
      "url": "https://rooster.hva.nl/schedule",
      "color": "#1f6fb2",
-     "desc": "Roosterweergave – Hogeschool van Amsterdam"
+     "desc": "Roosterweergave – Hogeschool van Amsterdam",
+     "icon": "icons/f-rooster.hva.nl.webp"
     }
    ]
   },
