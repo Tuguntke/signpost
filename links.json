@@ -256,7 +256,7 @@
      "color": "#1f6fb2",
      "icon": "icons/s-nederlandsespoorwegen.svg",
      "desc": "Mijn NS: reizen, abonnement en declaraties.",
-     "pos": 0
+     "pos": 1
     },
     {
      "id": "h27",
@@ -274,7 +274,7 @@
      "color": "#0f8a7e",
      "icon": "icons/f-greenwheels.com.webp",
      "desc": "Deelauto huren.",
-     "pos": 1
+     "pos": 2
     },
     {
      "id": "h29",
@@ -310,7 +310,7 @@
      "color": "#c2410c",
      "icon": "icons/s-bookingdotcom.svg",
      "desc": "Hotels en accommodaties boeken.",
-     "pos": 2
+     "pos": 0
     }
    ]
   },
