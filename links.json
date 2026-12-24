@@ -69,7 +69,8 @@
      "name": "CNV",
      "url": "https://mijn.cnv.nl/",
      "color": "#c2410c",
-     "pos": 4
+     "pos": 4,
+     "icon": "icons/f-www.cnv.nl.webp"
     },
     {
      "id": "h40",
