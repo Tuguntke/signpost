@@ -265,7 +265,7 @@
      "color": "#0e7490",
      "icon": "icons/f-www.ov-chipkaart.nl.webp",
      "desc": "OV-chipkaart: saldo en reishistorie.",
-     "pos": 3
+     "pos": 4
     },
     {
      "id": "h28",
@@ -283,7 +283,7 @@
      "color": "#2f8a3a",
      "icon": "icons/f-www.snappcar.nl.webp",
      "desc": "Auto huren van particulieren.",
-     "pos": 2
+     "pos": 3
     },
     {
      "id": "h30",
@@ -292,7 +292,7 @@
      "color": "#a16207",
      "icon": "icons/s-airbnb.svg",
      "desc": "Overnachtingen bij particulieren.",
-     "pos": 5
+     "pos": 6
     },
     {
      "id": "h32",
@@ -301,7 +301,7 @@
      "color": "#b91c1c",
      "icon": "icons/f-www.skyscanner.nl.webp",
      "desc": "Vliegtickets vergelijken.",
-     "pos": 4
+     "pos": 5
     },
     {
      "id": "h31",
@@ -310,7 +310,7 @@
      "color": "#c2410c",
      "icon": "icons/s-bookingdotcom.svg",
      "desc": "Hotels en accommodaties boeken.",
-     "pos": 6
+     "pos": 2
     }
    ]
   },
