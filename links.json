@@ -148,7 +148,7 @@
   },
   {
    "id": "home-apparaten",
-   "name": "Domotica",
+   "name": "Z_Domotica",
    "tab": "home",
    "tiles": [
     {
@@ -720,8 +720,8 @@
      "name": "HvA Roosters",
      "url": "https://rooster.hva.nl/schedule",
      "color": "#1f6fb2",
-     "desc": "Roosterweergave – Hogeschool van Amsterdam",
-     "icon": "icons/f-rooster.hva.nl.webp"
+     "icon": "icons/f-rooster.hva.nl.webp",
+     "desc": "Roosterweergave – Hogeschool van Amsterdam"
     }
    ]
   },
