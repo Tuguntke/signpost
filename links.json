@@ -37,40 +37,35 @@
      "name": "Ing",
      "url": "https://mijn.ing.nl/login/",
      "color": "#1f6fb2",
-     "icon": "icons/f-www.ing.nl.webp",
-     "pos": 0
+     "icon": "icons/f-www.ing.nl.webp"
     },
     {
      "id": "f7qar5y",
      "name": "Lloydsbank",
      "url": "https://mijnhypotheek.lloydsbank.nl/",
      "color": "#0e7490",
-     "icon": "icons/f-www.lloydsbank.nl.webp",
-     "pos": 1
+     "icon": "icons/f-www.lloydsbank.nl.webp"
     },
     {
      "id": "psd1hw1",
      "name": "Centraalbeheer",
      "url": "https://www.centraalbeheer.nl/mijncb",
      "color": "#0f8a7e",
-     "icon": "icons/f-www.centraalbeheer.nl.webp",
-     "pos": 2
+     "icon": "icons/f-www.centraalbeheer.nl.webp"
     },
     {
      "id": "nao9tlw",
      "name": "Zilverenkruis",
      "url": "https://www.zilverenkruis.nl/consumenten/inloggen",
      "color": "#a16207",
-     "icon": "icons/f-www.zilverenkruis.nl.webp",
-     "pos": 3
+     "icon": "icons/f-www.zilverenkruis.nl.webp"
     },
     {
      "id": "0io705s",
      "name": "CNV",
      "url": "https://mijn.cnv.nl/",
      "color": "#c2410c",
-     "icon": "icons/f-www.cnv.nl.webp",
-     "pos": 4
+     "icon": "icons/f-www.cnv.nl.webp"
     },
     {
      "id": "h40",
@@ -78,8 +73,7 @@
      "url": "https://nkbv.nl/mijn-nkbv/profiel",
      "color": "#a21caf",
      "icon": "icons/f-nkbv.nl.webp",
-     "desc": "Mijn NKBV: klim- en bergsportvereniging.",
-     "pos": 5
+     "desc": "Mijn NKBV: klim- en bergsportvereniging."
     }
    ]
   },
