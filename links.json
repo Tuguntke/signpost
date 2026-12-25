@@ -94,8 +94,7 @@
      "url": "https://mijn.belastingdienst.nl/mbd-pmb/Overzicht",
      "color": "#1f6fb2",
      "icon": "icons/f-mijn.belastingdienst.nl.webp",
-     "desc": "Mijn Belastingdienst: overzicht.",
-     "pos": 2
+     "desc": "Mijn Belastingdienst: overzicht."
     },
     {
      "id": "h7",
@@ -103,8 +102,7 @@
      "url": "https://www.mijnoverheid.nl/startpagina/index",
      "color": "#0e7490",
      "icon": "icons/f-www.mijnoverheid.nl.webp",
-     "desc": "Berichtenbox en persoonlijke gegevens bij de overheid.",
-     "pos": 0
+     "desc": "Berichtenbox en persoonlijke gegevens bij de overheid."
     },
     {
      "id": "h12",
@@ -112,8 +110,7 @@
      "url": "https://www.arnhem.nl/",
      "color": "#1f6fb2",
      "icon": "icons/f-www.arnhem.nl.webp",
-     "desc": "Gemeente Arnhem.",
-     "pos": 1
+     "desc": "Gemeente Arnhem."
     },
     {
      "id": "h8",
@@ -121,16 +118,14 @@
      "url": "https://www.mijnpensioenoverzicht.nl/",
      "color": "#0f8a7e",
      "icon": "icons/f-www.mijnpensioenoverzicht.nl.webp",
-     "desc": "Mijnpensioenoverzicht.nl: al je pensioenen bij elkaar.",
-     "pos": 3
+     "desc": "Mijnpensioenoverzicht.nl: al je pensioenen bij elkaar."
     },
     {
      "id": "zcp0xah",
      "name": "Abp",
      "url": "https://mijn.abp.nl/account/login?TAM_OP",
      "color": "#c2410c",
-     "icon": "icons/f-www.abp.nl.webp",
-     "pos": 4
+     "icon": "icons/f-www.abp.nl.webp"
     }
    ]
   },
