@@ -427,7 +427,8 @@
      "name": "Home",
      "url": "https://huisartsenpraktijkarnhemcentrum.onzehuisartsen.nl/",
      "color": "#2f8a3a",
-     "desc": "Huisartsenpraktijk Arnhem Centrum"
+     "desc": "Huisartsenpraktijk Arnhem Centrum",
+     "icon": "icons/f-huisartsenpraktijkarnhemcentrum.onzehuisartsen.nl.webp"
     }
    ]
   },
