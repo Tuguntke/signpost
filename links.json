@@ -421,6 +421,13 @@
      "url": "https://mijn.benu.nl/#/home",
      "color": "#374151",
      "icon": "icons/f-www.benu.nl.webp"
+    },
+    {
+     "id": "fdc4tya",
+     "name": "Home",
+     "url": "https://huisartsenpraktijkarnhemcentrum.onzehuisartsen.nl/",
+     "color": "#2f8a3a",
+     "desc": "Huisartsenpraktijk Arnhem Centrum"
     }
    ]
   },
