@@ -308,8 +308,7 @@
      "url": "https://www.youtube.com/",
      "color": "#1f6fb2",
      "icon": "icons/s-youtube.svg",
-     "desc": "Video's kijken.",
-     "pos": 9
+     "desc": "Video's kijken."
     },
     {
      "id": "h34",
@@ -317,8 +316,7 @@
      "url": "https://www.netflix.com/",
      "color": "#0e7490",
      "icon": "icons/s-netflix.svg",
-     "desc": "Films en series.",
-     "pos": 10
+     "desc": "Films en series."
     },
     {
      "id": "h35",
@@ -326,8 +324,7 @@
      "url": "https://web.whatsapp.com/",
      "color": "#0f8a7e",
      "icon": "icons/s-whatsapp.svg",
-     "desc": "WhatsApp Web.",
-     "pos": 8
+     "desc": "WhatsApp Web."
     },
     {
      "id": "h36",
@@ -335,8 +332,7 @@
      "url": "https://www.focusarnhem.nl/",
      "color": "#2f8a3a",
      "icon": "icons/f-www.focusarnhem.nl.webp",
-     "desc": "Focus Filmtheater Arnhem.",
-     "pos": 0
+     "desc": "Focus Filmtheater Arnhem."
     },
     {
      "id": "h37",
@@ -344,8 +340,7 @@
      "url": "https://mijn.rozet.nl/",
      "color": "#a16207",
      "icon": "icons/f-mijn.rozet.nl.webp",
-     "desc": "Mijn Rozet (Arnhem): cursussen en tickets.",
-     "pos": 1
+     "desc": "Mijn Rozet (Arnhem): cursussen en tickets."
     },
     {
      "id": "h38",
@@ -353,8 +348,7 @@
      "url": "https://www.museumkaart.nl/",
      "color": "#c2410c",
      "icon": "icons/f-www.museumkaart.nl.webp",
-     "desc": "Museumkaart: musea zoeken, kaart beheren.",
-     "pos": 2
+     "desc": "Museumkaart: musea zoeken, kaart beheren."
     },
     {
      "id": "h41",
@@ -362,8 +356,7 @@
      "url": "https://www.bol.com/",
      "color": "#6d28d9",
      "icon": "icons/f-www.bol.com.webp",
-     "desc": "Webwinkel bol.",
-     "pos": 4
+     "desc": "Webwinkel bol."
     },
     {
      "id": "h42",
@@ -371,16 +364,14 @@
      "url": "https://ah.nl/",
      "color": "#374151",
      "icon": "icons/s-albertheijn.svg",
-     "desc": "Albert Heijn: boodschappen.",
-     "pos": 3
+     "desc": "Albert Heijn: boodschappen."
     },
     {
      "id": "uqkz1eb",
      "name": "Bfnl",
      "url": "https://app.epassi.nl/sports?transition=fade",
      "color": "#6d28d9",
-     "icon": "icons/f-deelnemer.bfnl.nl.webp",
-     "pos": 5
+     "icon": "icons/f-deelnemer.bfnl.nl.webp"
     }
    ]
   },
