@@ -6,16 +6,16 @@
    "name": "Home"
   },
   {
+   "id": "ai",
+   "name": "AI"
+  },
+  {
    "id": "ce-next",
    "name": "CERE2"
   },
   {
    "id": "hva",
    "name": "HvA"
-  },
-  {
-   "id": "ai",
-   "name": "AI"
   },
   {
    "id": "mmci",
