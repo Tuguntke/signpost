@@ -839,16 +839,7 @@
    "id": "mmci-eigen",
    "name": "Eigen bestanden",
    "tab": "mmci",
-   "tiles": [
-    {
-     "id": "m8",
-     "name": "Instagram",
-     "url": "https://www.instagram.com/p/B32Jr3UnXqy/",
-     "color": "#2f8a3a",
-     "icon": "icons/s-instagram.svg",
-     "desc": "Een Instagram-bericht (uit de webmix, inhoud niet gecontroleerd)."
-    }
-   ]
+   "tiles": []
   },
   {
    "id": "mmci-tools",
@@ -861,7 +852,8 @@
      "url": "https://go.glideapps.com/o/0",
      "color": "#1f6fb2",
      "icon": "icons/t20.svg",
-     "desc": "No-code apps maken op basis van spreadsheets."
+     "desc": "No-code apps maken op basis van spreadsheets.",
+     "pos": 1
     },
     {
      "id": "m10",
@@ -869,7 +861,8 @@
      "url": "https://typeset.io/",
      "color": "#0e7490",
      "icon": "icons/f-typeset.io.webp",
-     "desc": "AI-hulp bij wetenschappelijke artikelen (in Symbaloo: \"AI Sciene\")."
+     "desc": "AI-hulp bij wetenschappelijke artikelen (in Symbaloo: \"AI Sciene\").",
+     "pos": 6
     },
     {
      "id": "m11",
@@ -877,7 +870,8 @@
      "url": "https://app.pitch.com/",
      "color": "#0f8a7e",
      "icon": "icons/f-pitch.com.webp",
-     "desc": "Presentaties maken."
+     "desc": "Presentaties maken.",
+     "pos": 2
     },
     {
      "id": "m12",
@@ -885,7 +879,8 @@
      "url": "https://replicate.com/",
      "color": "#2f8a3a",
      "icon": "icons/t23.svg",
-     "desc": "AI-modellen draaien via een API."
+     "desc": "AI-modellen draaien via een API.",
+     "pos": 5
     },
     {
      "id": "m13",
@@ -893,7 +888,8 @@
      "url": "https://playground.com/",
      "color": "#a16207",
      "icon": "icons/f-playground.com.webp",
-     "desc": "Afbeeldingen maken met AI."
+     "desc": "Afbeeldingen maken met AI.",
+     "pos": 3
     },
     {
      "id": "m15",
@@ -901,7 +897,8 @@
      "url": "https://www.figma.com/",
      "color": "#b91c1c",
      "icon": "icons/s-figma-color.svg",
-     "desc": "Ontwerpen en prototypes."
+     "desc": "Ontwerpen en prototypes.",
+     "pos": 0
     },
     {
      "id": "m16",
@@ -909,7 +906,17 @@
      "url": "https://www.qrcode-monkey.com/",
      "color": "#a21caf",
      "icon": "icons/f-www.qrcode-monkey.com.webp",
-     "desc": "QR-codes maken."
+     "desc": "QR-codes maken.",
+     "pos": 4
+    },
+    {
+     "id": "m8",
+     "name": "Instagram",
+     "url": "https://www.instagram.com/p/B32Jr3UnXqy/",
+     "color": "#2f8a3a",
+     "icon": "icons/s-instagram.svg",
+     "desc": "Een Instagram-bericht (uit de webmix, inhoud niet gecontroleerd).",
+     "pos": 7
     }
    ]
   },
