@@ -289,7 +289,8 @@
      "name": "NS",
      "url": "https://www.ns.nl/mijnns#/dashboard",
      "color": "#b91c1c",
-     "desc": "Dashboard"
+     "desc": "Dashboard",
+     "icon": "icons/f-ns.nl.webp"
     }
    ]
   },
