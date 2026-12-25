@@ -14,12 +14,12 @@
    "name": "HvA"
   },
   {
-   "id": "mmci",
-   "name": "MMCI"
-  },
-  {
    "id": "ai",
    "name": "AI"
+  },
+  {
+   "id": "mmci",
+   "name": "MMCI"
   },
   {
    "id": "vabok",
