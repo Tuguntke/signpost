@@ -1397,8 +1397,7 @@
      "url": "https://nl.mathworks.com/",
      "color": "#2f8a3a",
      "icon": "icons/f-nl.mathworks.com.webp",
-     "desc": "MATLAB en Simulink.",
-     "pos": 0
+     "desc": "MATLAB en Simulink."
     },
     {
      "id": "h39",
@@ -1406,24 +1405,21 @@
      "url": "https://datumprikker.nl/events/",
      "color": "#b91c1c",
      "icon": "icons/f-datumprikker.nl.webp",
-     "desc": "Datum plannen met een groep.",
-     "pos": 1
+     "desc": "Datum plannen met een groep."
     },
     {
      "id": "kmgpi6u",
      "name": "Buurtquiz",
      "url": "https://www.buurtquiz.nl/lombok-heijenoord/wp-admin/",
      "color": "#0f8a7e",
-     "icon": "icons/f-buurtquiz.nl.webp",
-     "pos": 2
+     "icon": "icons/f-buurtquiz.nl.webp"
     },
     {
      "id": "fc8lfqn",
      "name": "Benu",
      "url": "https://mijn.benu.nl/#/home",
      "color": "#374151",
-     "icon": "icons/f-www.benu.nl.webp",
-     "pos": 3
+     "icon": "icons/f-www.benu.nl.webp"
     }
    ]
   }
