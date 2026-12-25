@@ -146,8 +146,7 @@
      "url": "https://account.synology.com/",
      "color": "#0f8a7e",
      "icon": "icons/s-synology.svg",
-     "desc": "Synology-account: apparaten en licenties.",
-     "pos": 2
+     "desc": "Synology-account: apparaten en licenties."
     },
     {
      "id": "h22",
@@ -155,8 +154,7 @@
      "url": "https://www.google.com/android/devicemanager",
      "color": "#2f8a3a",
      "icon": "icons/s-android.svg",
-     "desc": "Google Find My Device: telefoon zoeken.",
-     "pos": 3
+     "desc": "Google Find My Device: telefoon zoeken."
     },
     {
      "id": "h23",
@@ -164,8 +162,7 @@
      "url": "https://www.acer.com/nl-nl/account/sign-in",
      "color": "#a16207",
      "icon": "icons/s-acer.svg",
-     "desc": "Contact met Acer-service.",
-     "pos": 0
+     "desc": "Contact met Acer-service."
     },
     {
      "id": "h17",
@@ -173,47 +170,41 @@
      "url": "https://www.ziggo.nl/",
      "color": "#a16207",
      "icon": "icons/s-ziggo.svg",
-     "desc": "Website van Ziggo: internet en tv.",
-     "pos": 4
+     "desc": "Website van Ziggo: internet en tv."
     },
     {
      "id": "hygymb9",
      "name": "NAS Black",
      "url": "https://tuguntke.de8.quickconnect.to/",
      "color": "#374151",
-     "icon": "https://www.synology.com/img/company/branding/synology_logo_variations2-1.jpg",
-     "pos": 1
+     "icon": "https://www.synology.com/img/company/branding/synology_logo_variations2-1.jpg"
     },
     {
      "id": "8m296xb",
      "name": "Ziggo Router",
      "url": "https://192.168.178.1/login",
-     "color": "#c2410c",
-     "pos": 5
+     "color": "#c2410c"
     },
     {
      "id": "rdqb0o7",
      "name": "Liander",
      "url": "https://mijn-liander.web.liander.nl/dashboard",
      "color": "#b91c1c",
-     "icon": "icons/f-www.liander.nl.webp",
-     "pos": 6
+     "icon": "icons/f-www.liander.nl.webp"
     },
     {
      "id": "72pqp5z",
      "name": "Enphaseenergy",
      "url": "https://enlighten.enphaseenergy.com/",
      "color": "#a21caf",
-     "icon": "icons/f-enlighten.enphaseenergy.com.webp",
-     "pos": 7
+     "icon": "icons/f-enlighten.enphaseenergy.com.webp"
     },
     {
      "id": "6cn46fb",
      "name": "Vitens",
      "url": "https://mijn.vitens.nl/Inloggen",
      "color": "#6d28d9",
-     "icon": "icons/f-www.vitens.nl.webp",
-     "pos": 8
+     "icon": "icons/f-www.vitens.nl.webp"
     },
     {
      "id": "h18",
@@ -221,16 +212,14 @@
      "url": "https://www.gaslicht.com/",
      "color": "#c2410c",
      "icon": "icons/f-www.gaslicht.com.webp",
-     "desc": "Energieprijzen vergelijken.",
-     "pos": 9
+     "desc": "Energieprijzen vergelijken."
     },
     {
      "id": "orfwuf7",
      "name": "Frankenergie",
      "url": "https://www.frankenergie.nl/",
      "color": "#1f6fb2",
-     "icon": "icons/f-frankenergie.nl.webp",
-     "pos": 10
+     "icon": "icons/f-frankenergie.nl.webp"
     }
    ]
   },
