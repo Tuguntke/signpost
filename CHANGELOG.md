@@ -1,5 +1,15 @@
 # Wijzigingen
 
+## 1.17.0 – 2026-12-25
+
+### Gewijzigd
+- **Tabbladen op één regel** die je opzij schuift, in plaats van over twee regels. Een vervaagde rand laat zien dat er links of rechts nog tabbladen zijn; het actieve tabblad schuift vanzelf in beeld.
+- **Tabbladen zien eruit als tabbladen**: afgeronde bovenhoeken, het actieve tabblad hoger, in de kleur van de inhoud eronder en met een gekleurde rand bovenaan, zodat het aan de tegels vastzit. De andere tabbladen zijn half doorzichtig.
+
+### Toegevoegd
+- **Vegen** over de tegels wisselt van tabblad: naar links naar het volgende, naar rechts naar het vorige, met een korte schuifbeweging van de inhoud. Alleen bij een duidelijk horizontale veeg (minstens 60 px, binnen 0,8 s), niet tijdens slepen, zoeken of met een venster open.
+- Pijltjestoetsen links en rechts wisselen van tabblad als een tabblad de focus heeft.
+
 ## 1.16.0 – 2026-12-24
 
 ### Gewijzigd
