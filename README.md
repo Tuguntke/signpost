@@ -21,7 +21,7 @@ Een link mag ook met `http://` beginnen (voor een router of een oude site zonder
 
 ### Lokale tegels (alleen op dit apparaat)
 
-Links die niet openbaar mogen (bank, verzekering, pensioen, gezondheid, NAS, router, SharePoint-mappen, Claude-artifacts) staan **niet** in `links.json`, maar in een apart bestand dat je zelf bewaart (`Signpost lokale tegels.json`). Zet het op elk apparaat via **Bewerken → Lokale tegels → Bestand kiezen → Opslaan**. Daarna verschijnen die tegels gewoon in hun tabblad en groep, met een oranje stip. Ze gaan nooit naar GitHub en zitten niet in de Back-up. Wijzigen of wissen doe je in hetzelfde venster. Rechtsklik op een lokale tegel opent dus niet het tegelvenster.
+Gewone inlogpagina's (bank, verzekering, NAS en dergelijke) mogen in `links.json`: zonder inloggen geven ze geen toegang. Links die zelf toegang geven (met een toegangscode, token of deelsleutel) of die je om een andere reden niet openbaar wilt hebben, staan **niet** in `links.json`, maar in een apart bestand dat je zelf bewaart (`Signpost lokale tegels.json`). Zet het op elk apparaat via **Bewerken → Lokale tegels → Bestand kiezen → Opslaan**. Daarna verschijnen die tegels gewoon in hun tabblad en groep, met een oranje stip. Ze gaan nooit naar GitHub en zitten niet in de Back-up. Wijzigen of wissen doe je in hetzelfde venster. Rechtsklik op een lokale tegel opent dus niet het tegelvenster.
 
 ### Link toevoegen
 
