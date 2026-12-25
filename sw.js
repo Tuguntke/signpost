@@ -1,5 +1,5 @@
 // Netwerk eerst, bij geen verbinding de laatst bewaarde versie. Verhoog CACHE bij elke nieuwe versie.
-const CACHE = 'startpagina-1.16.0';
+const CACHE = 'startpagina-1.17.0';
 self.addEventListener('install', e => self.skipWaiting());
 self.addEventListener('activate', e => e.waitUntil(
   caches.keys().then(keys => Promise.all(keys.filter(k => k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())
