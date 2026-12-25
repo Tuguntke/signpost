@@ -245,8 +245,7 @@
      "url": "https://www.ns.nl/selfservice/home",
      "color": "#1f6fb2",
      "icon": "icons/s-nederlandsespoorwegen.svg",
-     "desc": "Mijn NS: reizen, abonnement en declaraties.",
-     "pos": 3
+     "desc": "Mijn NS: reizen, abonnement en declaraties."
     },
     {
      "id": "h27",
@@ -254,8 +253,7 @@
      "url": "https://www.ov-chipkaart.nl/",
      "color": "#0e7490",
      "icon": "icons/f-www.ov-chipkaart.nl.webp",
-     "desc": "OV-chipkaart: saldo en reishistorie.",
-     "pos": 4
+     "desc": "OV-chipkaart: saldo en reishistorie."
     },
     {
      "id": "h28",
@@ -263,8 +261,7 @@
      "url": "https://greenwheels.com/",
      "color": "#0f8a7e",
      "icon": "icons/f-greenwheels.com.webp",
-     "desc": "Deelauto huren.",
-     "pos": 2
+     "desc": "Deelauto huren."
     },
     {
      "id": "h29",
@@ -272,8 +269,7 @@
      "url": "https://www.snappcar.nl/",
      "color": "#2f8a3a",
      "icon": "icons/f-www.snappcar.nl.webp",
-     "desc": "Auto huren van particulieren.",
-     "pos": 6
+     "desc": "Auto huren van particulieren."
     },
     {
      "id": "h30",
@@ -281,8 +277,7 @@
      "url": "https://www.airbnb.nl/",
      "color": "#a16207",
      "icon": "icons/s-airbnb.svg",
-     "desc": "Overnachtingen bij particulieren.",
-     "pos": 0
+     "desc": "Overnachtingen bij particulieren."
     },
     {
      "id": "h32",
@@ -290,8 +285,7 @@
      "url": "https://www.skyscanner.nl/",
      "color": "#b91c1c",
      "icon": "icons/f-www.skyscanner.nl.webp",
-     "desc": "Vliegtickets vergelijken.",
-     "pos": 5
+     "desc": "Vliegtickets vergelijken."
     },
     {
      "id": "h31",
@@ -299,8 +293,7 @@
      "url": "https://www.booking.com/",
      "color": "#c2410c",
      "icon": "icons/s-bookingdotcom.svg",
-     "desc": "Hotels en accommodaties boeken.",
-     "pos": 1
+     "desc": "Hotels en accommodaties boeken."
     }
    ]
   },
