@@ -416,6 +416,14 @@
      "color": "#0e7490",
      "icon": "icons/f-home.mijngezondheid.net.webp",
      "pos": 1
+    },
+    {
+     "id": "fc8lfqn",
+     "name": "Benu",
+     "url": "https://mijn.benu.nl/#/home",
+     "color": "#374151",
+     "icon": "icons/f-www.benu.nl.webp",
+     "pos": 2
     }
    ]
   },
@@ -1369,7 +1377,8 @@
      "url": "https://nl.mathworks.com/",
      "color": "#2f8a3a",
      "icon": "icons/f-nl.mathworks.com.webp",
-     "desc": "MATLAB en Simulink."
+     "desc": "MATLAB en Simulink.",
+     "pos": 3
     },
     {
      "id": "h39",
@@ -1377,21 +1386,16 @@
      "url": "https://datumprikker.nl/events/",
      "color": "#b91c1c",
      "icon": "icons/f-datumprikker.nl.webp",
-     "desc": "Datum plannen met een groep."
+     "desc": "Datum plannen met een groep.",
+     "pos": 2
     },
     {
      "id": "kmgpi6u",
      "name": "Buurtquiz",
      "url": "https://www.buurtquiz.nl/lombok-heijenoord/wp-admin/",
      "color": "#0f8a7e",
-     "icon": "icons/f-buurtquiz.nl.webp"
-    },
-    {
-     "id": "fc8lfqn",
-     "name": "Benu",
-     "url": "https://mijn.benu.nl/#/home",
-     "color": "#374151",
-     "icon": "icons/f-www.benu.nl.webp"
+     "icon": "icons/f-buurtquiz.nl.webp",
+     "pos": 1
     }
    ]
   }
