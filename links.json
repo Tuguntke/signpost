@@ -6,10 +6,6 @@
    "name": "🏠"
   },
   {
-   "id": "ai",
-   "name": "AI"
-  },
-  {
    "id": "ce-next",
    "name": "CE"
   },
@@ -24,6 +20,10 @@
   {
    "id": "vabok",
    "name": "📽️"
+  },
+  {
+   "id": "ai",
+   "name": "AI"
   }
  ],
  "themes": [
