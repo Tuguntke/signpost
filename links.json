@@ -18,12 +18,12 @@
    "name": "MMCI"
   },
   {
-   "id": "vabok",
-   "name": "Vabok 4"
-  },
-  {
    "id": "ai",
    "name": "AI"
+  },
+  {
+   "id": "vabok",
+   "name": "Vabok 4"
   }
  ],
  "themes": [
