@@ -406,24 +406,21 @@
      "url": "https://www.thuisarts.nl/",
      "color": "#1f6fb2",
      "icon": "icons/f-www.thuisarts.nl.webp",
-     "desc": "Betrouwbare informatie over gezondheid (NHG).",
-     "pos": 0
+     "desc": "Betrouwbare informatie over gezondheid (NHG)."
     },
     {
      "id": "h3tht1m",
      "name": "Mijngezondheid",
      "url": "https://home.mijngezondheid.net/",
      "color": "#0e7490",
-     "icon": "icons/f-home.mijngezondheid.net.webp",
-     "pos": 1
+     "icon": "icons/f-home.mijngezondheid.net.webp"
     },
     {
      "id": "fc8lfqn",
      "name": "Benu",
      "url": "https://mijn.benu.nl/#/home",
      "color": "#374151",
-     "icon": "icons/f-www.benu.nl.webp",
-     "pos": 2
+     "icon": "icons/f-www.benu.nl.webp"
     }
    ]
   },
