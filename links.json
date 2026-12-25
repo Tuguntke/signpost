@@ -283,6 +283,13 @@
      "color": "#c2410c",
      "icon": "icons/s-bookingdotcom.svg",
      "desc": "Hotels en accommodaties boeken."
+    },
+    {
+     "id": "lda6hae",
+     "name": "NS",
+     "url": "https://www.ns.nl/mijnns#/dashboard",
+     "color": "#b91c1c",
+     "desc": "Dashboard"
     }
    ]
   },
