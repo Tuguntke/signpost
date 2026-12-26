@@ -106,3 +106,6 @@ Het logo is een eigen ontwerp: een wegwijzer boven golvend water (`signpost.svg`
 
 Lettertypen: dezelfde als in MemoMax (Nunito, Open Sans, Work Sans, Jost, Fraunces, Playfair Display, Lora; latin en latin-ext, variabel). Ze staan zelf in de map `fonts/`, onder de SIL Open Font License 1.1 (zie `fonts/OFL-*.txt`); de browser laadt alleen de letters die de huisstijl gebruikt. Er wordt niets van Google Fonts geladen. De iconen (potlood, vinkje) komen uit Google Material Symbols Outlined: een deelbestand van een paar honderd bytes met alleen de gebruikte tekens (`fonts/material-symbols-outlined-sub.woff2`, Apache 2.0, zie `fonts/Apache-MaterialSymbols.txt`). Een nieuw icoon vraagt een nieuw deelbestand (tekens via hun codepunt, bijvoorbeeld `&#xe3c9;` voor edit).
 
+## Tijdelijk: passkey-test
+
+`https://tuguntke.github.io/linkwijzer/passkey-test.html` test of passkeys op een apparaat een sleutel voor versleuteling kunnen leveren (PRF). Maak op het eerste apparaat een proef-passkey, log er op elk apparaat mee in en vergelijk de code. De pagina verstuurt niets; verwijder na de test de passkey *Linkwijzer test* uit je wachtwoordbeheerder. De pagina gaat weg zodra de keuze voor accounts is gemaakt.

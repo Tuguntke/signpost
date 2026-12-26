@@ -1,5 +1,10 @@
 # Wijzigingen
 
+## 1.18.1 – 2026-12-26
+
+### Toegevoegd
+- **Tijdelijke testpagina voor passkeys** (`passkey-test.html`, niet gelinkt vanuit de app): laat zien of een apparaat uit een passkey een geheime sleutel kan halen (WebAuthn-uitbreiding PRF) en of twee apparaten dezelfde sleutel krijgen. Voorbereiding op eigen accounts met versleutelde opslag. De pagina verstuurt niets. Verwijderen zodra de test klaar is.
+
 ## 1.18.0 – 2026-12-26
 
 ### Gewijzigd
