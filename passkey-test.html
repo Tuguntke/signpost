@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Passkey-test – Linkwijzer</title>
+<link rel="icon" href="signpost.svg" type="image/svg+xml">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4efe4,#15202b);--card:light-dark(#fff,#1f2d3a);--ink:light-dark(#1f2937,#e8eef4);--soft:light-dark(#52606d,#a9b7c4);--line:light-dark(#c9d1d8,#3b4c5b);--acc:light-dark(#0f5f8a,#7cc4ec);--onacc:light-dark(#fff,#10223a);--ok:light-dark(#1b6b3a,#7fd6a0);--bad:light-dark(#a3271c,#ffa59b)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+main{max-width:640px;margin:0 auto;padding:20px 16px 40px}
+h1{font-size:24px;margin:0 0 8px}h2{font-size:18px;margin:0 0 8px}
+p{margin:0 0 12px}.soft{color:var(--soft);font-size:14px}
+section{background:var(--card);border-radius:14px;padding:16px;margin:16px 0}
+button{min-height:48px;width:100%;padding:8px 16px;border-radius:12px;border:2px solid var(--acc);background:transparent;color:var(--acc);font:600 16px/1.3 system-ui,sans-serif;cursor:pointer}
+button.solid{background:var(--acc);color:var(--onacc)}
+button:disabled{opacity:.5;cursor:default}
+button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+button+button{margin-top:10px}
+#verdict{font-weight:600}#verdict.ok{color:var(--ok)}#verdict.bad{color:var(--bad)}
+#code{font:700 30px/1.2 ui-monospace,monospace;letter-spacing:.06em;margin:4px 0 12px}
+dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:0 0 14px;font-size:15px}
+dt{color:var(--soft)}dd{margin:0;overflow-wrap:anywhere}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main>
+<h1>Passkey-test</h1>
+<p>Deze pagina kijkt of je apparaat uit een passkey een geheime sleutel kan maken. Die is nodig om links te versleutelen als Linkwijzer accounts krijgt.</p>
+<p class="soft">Er wordt niets verstuurd of bewaard, behalve de proef-passkey <b>Linkwijzer test</b> in je eigen wachtwoordbeheerder. Die kun je daarna verwijderen.</p>
+
+<section>
+<h2>Stap 1: op je eerste apparaat</h2>
+<p>Maak één keer een proef-passkey. Kies als dat gevraagd wordt voor Google Wachtwoordmanager.</p>
+<button id="make" class="solid">Proef-passkey maken</button>
+</section>
+
+<section>
+<h2>Stap 2: op elk apparaat</h2>
+<p>Log in met de proef-passkey. Maak op je tweede apparaat géén nieuwe, maar begin hier. Vergelijk daarna de code.</p>
+<button id="login" class="solid">Inloggen met proef-passkey</button>
+</section>
+
+<section aria-labelledby="hRes">
+<h2 id="hRes">Uitslag</h2>
+<p id="verdict" role="status">Nog niet getest.</p>
+<div id="res" hidden>
+<div id="codeBox"><div class="soft">Code (moet op elk apparaat gelijk zijn)</div><div id="code"></div></div>
+<dl id="list"></dl>
+<button id="copy">Uitslag kopiëren</button>
+</div>
+</section>
+</main>
+<script>
+'use strict';
+const $=s=>document.querySelector(s),enc=new TextEncoder();
+const RP=location.hostname,SALT=enc.encode('linkwijzer-passkey-test-v1');
+const rnd=n=>crypto.getRandomValues(new Uint8Array(n));
+let text='';
+/* korte, niet terug te rekenen code om twee apparaten te vergelijken; de sleutel zelf komt nooit in beeld */
+async function short(label,bytes){const l=enc.encode(label),b=new Uint8Array(bytes),a=new Uint8Array(l.length+b.length);a.set(l);a.set(b,l.length);
+ const h=[...new Uint8Array(await crypto.subtle.digest('SHA-256',a))].slice(0,4).map(x=>x.toString(16).padStart(2,'0')).join('').toUpperCase();return h.slice(0,4)+'-'+h.slice(4)}
+/* proef: met de sleutel uit de passkey een tekst versleutelen en weer leesbaar maken */
+async function roundtrip(secret){const base=await crypto.subtle.importKey('raw',secret,'HKDF',false,['deriveKey']);
+ const key=await crypto.subtle.deriveKey({name:'HKDF',hash:'SHA-256',salt:new Uint8Array(32),info:enc.encode('linkwijzer-test')},base,{name:'AES-GCM',length:256},false,['encrypt','decrypt']);
+ const iv=rnd(12),msg='https://voorbeeld.nl/',c=await crypto.subtle.encrypt({name:'AES-GCM',iv},key,enc.encode(msg));
+ return new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv},key,c))===msg}
+/* bits uit de authenticator-gegevens: 0x08 = mag synchroniseren, 0x10 = is gesynchroniseerd */
+function synced(authData){const f=new Uint8Array(authData)[32];return f&16?'ja':f&8?'kan wel, nu nog niet':'nee, alleen op dit apparaat'}
+async function device(){const d=navigator.userAgentData;if(d){let v='';try{v=(await d.getHighEntropyValues(['platformVersion'])).platformVersion||''}catch(e){}
+  const b=d.brands.filter(x=>!/not.*brand/i.test(x.brand)).map(x=>x.brand+' '+x.version).pop()||'';return d.platform+(v?' '+v:'')+', '+b}
+ return navigator.userAgent}
+function verdict(cls,t){const v=$('#verdict');v.className=cls;v.textContent=t}
+async function show(cls,t,code,rows){verdict(cls,t);rows.unshift(['Apparaat',await device()]);
+ $('#codeBox').hidden=!code;$('#code').textContent=code||'';$('#list').replaceChildren(...rows.flatMap(([k,v])=>{const a=document.createElement('dt'),b=document.createElement('dd');a.textContent=k;b.textContent=v;return[a,b]}));
+ text=['Passkey-test Linkwijzer',t,...(code?['Code: '+code]:[]),...rows.map(r=>r.join(': '))].join('\n');$('#res').hidden=false}
+async function fail(e){const m={NotAllowedError:'Geannuleerd, te lang gewacht, of op dit apparaat staat geen proef-passkey.',NotSupportedError:'Dit apparaat ondersteunt dit soort passkey niet.',SecurityError:'De browser staat passkeys op dit adres niet toe.',InvalidStateError:'De browser of wachtwoordbeheerder weigert dit nu.'}[e.name]||'Er ging iets mis.';
+ await show('bad',m,'',[['Foutcode',e.name+(e.message?': '+e.message:'')]])}
+async function run(fn){$('#res').hidden=true;verdict('','Bezig… volg de vragen van je apparaat.');$('#make').disabled=$('#login').disabled=true;
+ try{await fn()}catch(e){await fail(e)}finally{$('#make').disabled=$('#login').disabled=false}}
+
+$('#make').onclick=()=>run(async()=>{
+ const c=await navigator.credentials.create({publicKey:{rp:{id:RP,name:'Linkwijzer test'},user:{id:rnd(16),name:'Linkwijzer test',displayName:'Linkwijzer test'},challenge:rnd(32),
+  pubKeyCredParams:[{type:'public-key',alg:-7},{type:'public-key',alg:-257}],authenticatorSelection:{residentKey:'required',requireResidentKey:true,userVerification:'required'},timeout:120000,extensions:{prf:{}}}});
+ const p=c.getClientExtensionResults().prf,on=!!(p&&p.enabled);
+ await show(on?'ok':'',on?'Proef-passkey gemaakt, en hij kan een sleutel leveren. Ga verder met stap 2.':'Proef-passkey gemaakt. Of hij een sleutel kan leveren, blijkt pas bij stap 2.','',[
+  ['Stap','1, maken'],['Passkey',await short('id',c.rawId)],['Sleutel (PRF)',on?'ja':'niet gemeld bij het maken'],['Gesynchroniseerd',c.response.getAuthenticatorData?synced(c.response.getAuthenticatorData()):'onbekend']])});
+
+$('#login').onclick=()=>run(async()=>{
+ const c=await navigator.credentials.get({publicKey:{rpId:RP,challenge:rnd(32),userVerification:'required',timeout:120000,extensions:{prf:{eval:{first:SALT}}}}});
+ const r=c.getClientExtensionResults().prf,key=r&&r.results&&r.results.first;
+ const rows=[['Stap','2, inloggen'],['Passkey',await short('id',c.rawId)],['Sleutel (PRF)',key?'ja':'nee'],['Gebruikt via',c.authenticatorAttachment==='cross-platform'?'ander apparaat (QR-code) of beveiligingssleutel':c.authenticatorAttachment==='platform'?'dit apparaat':'onbekend'],['Gesynchroniseerd',synced(c.response.authenticatorData)]];
+ if(!key)return show('bad','Inloggen lukt, maar dit apparaat levert geen sleutel. Hier is een wachtwoordzin nodig.','',rows);
+ const ok=await roundtrip(key);rows.push(['Versleutelen en terug',ok?'gelukt':'mislukt']);
+ await show(ok?'ok':'bad',ok?'Gelukt: dit apparaat levert een sleutel. Is de code op je andere apparaat gelijk, dan is inloggen met alleen je vingerafdruk of pincode genoeg.':'De sleutel is er, maar versleutelen mislukte.',await short('prf',key),rows)});
+
+$('#copy').onclick=async()=>{const b=$('#copy');try{await navigator.clipboard.writeText(text);b.textContent='Gekopieerd'}catch(e){b.textContent='Kopiëren lukt niet, maak een schermafbeelding'}setTimeout(()=>b.textContent='Uitslag kopiëren',2500)};
+if(!window.PublicKeyCredential||!navigator.credentials){$('#make').disabled=$('#login').disabled=true;verdict('bad','Deze browser ondersteunt geen passkeys.')}
+</script>
+</body>
+</html>
