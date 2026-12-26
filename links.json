@@ -392,6 +392,12 @@
      "color": "#0e7490",
      "icon": "icons/f-buienradar.nl.webp",
      "desc": "Actuele buienradar en actueel weer voor Nederland en Europa, actuele satellietbeelden, actuele temperaturen, neerslag…"
+    },
+    {
+     "id": "8g0lysd",
+     "name": "Occ-yachting",
+     "url": "https://www.occ-yachting.nl/vacatures",
+     "color": "#a21caf"
     }
    ]
   },
