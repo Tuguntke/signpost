@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Signpost</title>
-<meta name="description" content="Signpost: persoonlijke startpagina met tegels in groepen, zonder reclame.">
+<title>Linkwijzer</title>
+<meta name="description" content="Linkwijzer: persoonlijke startpagina met tegels in groepen, zonder reclame.">
 <meta name="theme-color" content="#FBE9E6">
 <meta name="referrer" content="no-referrer">
 <link rel="preload" href="fonts/nunito-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -202,7 +202,7 @@ details#tMore{margin-top:12px}details#tMore summary{cursor:pointer;font-weight:7
 <body>
 <header><div class="wrap">
   <div class="top">
-    <h1><svg class="logo" viewBox="0 0 512 512" aria-hidden="true"><rect width="512" height="512" rx="104" fill="#F4EFE4"/><path d="M0 340h512v68q0 104-104 104H104Q0 512 0 408z" fill="#0F6E9E"/><path d="M24 396c24-12 48-12 72 0s64 16 96 0 64-16 96 0 64 16 96 0 48-12 72 0" fill="none" stroke="#E3F1F4" stroke-width="14" stroke-linecap="round"/><rect x="236" y="92" width="40" height="252" fill="#13456B"/><path d="M140 120h232l48 40-48 40H140z" fill="#fff" stroke="#13456B" stroke-width="12" stroke-linejoin="round"/><path d="M372 220H140l-48 40 48 40h232z" fill="#E8613C"/></svg>Signpost</h1>
+    <h1><svg class="logo" viewBox="0 0 512 512" aria-hidden="true"><rect width="512" height="512" rx="104" fill="#F4EFE4"/><path d="M0 340h512v68q0 104-104 104H104Q0 512 0 408z" fill="#0F6E9E"/><path d="M24 396c24-12 48-12 72 0s64 16 96 0 64-16 96 0 64 16 96 0 48-12 72 0" fill="none" stroke="#E3F1F4" stroke-width="14" stroke-linecap="round"/><rect x="236" y="92" width="40" height="252" fill="#13456B"/><path d="M140 120h232l48 40-48 40H140z" fill="#fff" stroke="#13456B" stroke-width="12" stroke-linejoin="round"/><path d="M372 220H140l-48 40 48 40h232z" fill="#E8613C"/></svg>Linkwijzer</h1>
     <div class="tools">
       <input id="q" type="search" placeholder="Zoek in alle tegels  ( / )" aria-label="Zoek in alle tegels" autocomplete="off">
       <button id="editBtn" class="btn icon" aria-pressed="false" aria-label="Bewerken" title="Bewerken"><span class="ms" aria-hidden="true">&#xe3c9;</span></button>
@@ -230,8 +230,8 @@ details#tMore{margin-top:12px}details#tMore summary{cursor:pointer;font-weight:7
     <label for="tDesc">Korte beschrijving</label><input id="tDesc" maxlength="120">
     <p id="tLogoHint" class="hint"></p>
     <details id="tFast"><summary>Sneller toevoegen vanaf een website</summary>
-      <p class="hint"><b>Android</b> (Signpost als app geïnstalleerd): open de pagina in Chrome, kies <b>Delen</b> en dan <b>Signpost</b>.</p>
-      <p class="hint"><b>Computer</b>: sleep deze knop naar je bladwijzerbalk: <a id="tBm" href="#">+ Signpost</a> Klik er daarna op als je op een pagina bent die je wilt toevoegen. Naam en beschrijving komen dan van de pagina zelf.</p>
+      <p class="hint"><b>Android</b> (Linkwijzer als app geïnstalleerd): open de pagina in Chrome, kies <b>Delen</b> en dan <b>Linkwijzer</b>.</p>
+      <p class="hint"><b>Computer</b>: sleep deze knop naar je bladwijzerbalk: <a id="tBm" href="#">+ Linkwijzer</a> Klik er daarna op als je op een pagina bent die je wilt toevoegen. Naam en beschrijving komen dan van de pagina zelf.</p>
     </details>
     <details id="tMore"><summary>Meer opties</summary>
     <label for="tIco">Logo-adres (leeg = automatisch zoeken)</label><input id="tIco" inputmode="url" placeholder="https://…/logo.png">
@@ -297,7 +297,7 @@ details#tMore{margin-top:12px}details#tMore summary{cursor:pointer;font-weight:7
   <p class="hint">Met een GitHub-sleutel op dit apparaat gaat elke wijziging vanzelf naar links.json, en zie je wijzigingen van je andere apparaten meteen. Doe dit één keer per apparaat.</p>
   <ol id="ghSteps">
     <li>Open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">een nieuwe sleutel maken</a> (ingelogd op GitHub).</li>
-    <li>Naam: bijv. <i>Signpost laptop</i>. Vervaldatum: kies er een (bijv. 1 jaar).</li>
+    <li>Naam: bijv. <i>Linkwijzer laptop</i>. Vervaldatum: kies er een (bijv. 1 jaar).</li>
     <li><b>Repository access</b>: <i>Only select repositories</i> → <b id="ghRepo"></b>.</li>
     <li><b>Permissions</b> → <b>Contents</b>: <i>Read and write</i>. Verder niets.</li>
     <li>Kies <b>Generate token</b>, kopieer de sleutel en plak hem hieronder.</li>
@@ -542,7 +542,7 @@ function render(){
 }
 
 /* ---------- opslaan en synchroniseren via links.json ---------- */
-const APP_VERSION='1.17.0';
+const APP_VERSION='1.18.0';
 const LSB='startpagina-base',LSBJ='startpagina-base-json',LSD='startpagina-dirty',LSG='startpagina-gh';
 function setBase(j){lsSet(LSB,fnv(j));lsSet(LSBJ,j)}
 /* De workflow "Logo's zoeken" zet na een wijziging een logo bij nieuwe tegels (alleen het veld icon).
@@ -556,7 +556,7 @@ function iconMerge(rj){const bj=lsGet(LSBJ);if(!bj||typeof rj!=='string')return 
  state=clean(state);setBase(rj);const now=JSON.stringify(state);lsSet(LS,now);dirty=now!==rj;lsSet(LSD,dirty?'1':'');render();return true}
 /* na opslaan met tegels zonder logo: straks kijken of GitHub er een logo bij heeft gezet */
 let logoT=[];function logoPoll(){if(!state.themes.some(t=>t.tiles.some(x=>!x.icon)))return;logoT.forEach(clearTimeout);logoT=[75e3,18e4].map(ms=>setTimeout(()=>{if(document.visibilityState==='visible')loadRemote()},ms))}
-const REPO=location.hostname.endsWith('.github.io')&&location.pathname.split('/')[1]?location.hostname.split('.')[0]+'/'+location.pathname.split('/')[1]:'Tuguntke/signpost';
+const REPO=location.hostname.endsWith('.github.io')&&location.pathname.split('/')[1]?location.hostname.split('.')[0]+'/'+location.pathname.split('/')[1]:'Tuguntke/linkwijzer';
 const API='https://api.github.com/repos/'+REPO+'/contents/links.json';
 let dirty=lsGet(LSD)==='1',remoteJson; /* undefined = laden, false = niet bereikbaar, tekst = inhoud */
 /* GitHub-koppeling: met een sleutel lezen en schrijven we links.json via de GitHub-API (meteen actueel, geen wachten op Pages) */
@@ -639,7 +639,7 @@ async function ghPush(force){
   if(!dirty){ghState='';showStatus();return}
   ghState='saving';showStatus();
   const body=JSON.stringify(state,null,1)+'\n',sent=JSON.stringify(state);
-  const r=await fetch(API,{method:'PUT',headers:{...ghHead(),'Content-Type':'application/json'},body:JSON.stringify({message:'Signpost: tegels bijgewerkt',content:b64enc(body),sha:ghSha,branch:'main'})});
+  const r=await fetch(API,{method:'PUT',headers:{...ghHead(),'Content-Type':'application/json'},body:JSON.stringify({message:'Linkwijzer: tegels bijgewerkt',content:b64enc(body),sha:ghSha,branch:'main'})});
   if(r.status===401||r.status===403){ghState='auth';showStatus();return}
   if(r.status===409||r.status===422){/* iemand anders was eerder: nieuwe versie ophalen en laten kiezen */
    ghSha=null;try{const p=await fetchRemote();if(valid(p))remoteJson=JSON.stringify(clean(p))}catch(e){}
@@ -716,14 +716,14 @@ function urlChanged(){const v=$('#tUrl').value,u=isAddr(v)?normUrl(v):null;
  if(nameAuto)$('#tName').value=u?hostName(u):'';
  if(!editId)$('#tSearch').classList.toggle('solid',!!v.trim()&&!u);
  prevLogo(u);
- $('#tLogoHint').textContent=editId?'':u?($('#tDesc').value?'':'Laat je de beschrijving leeg, dan vult Signpost hem aan met de omschrijving van de site zodra de tegel op GitHub staat.'):'';}
+ $('#tLogoHint').textContent=editId?'':u?($('#tDesc').value?'':'Laat je de beschrijving leeg, dan vult Linkwijzer hem aan met de omschrijving van de site zodra de tegel op GitHub staat.'):'';}
 $('#tUrl').addEventListener('input',urlChanged);
 $('#tUrl').addEventListener('keydown',e=>{if(e.key!=='Enter'||editId)return;const v=$('#tUrl').value.trim();if(v&&!isAddr(v)&&!/^https?:\/\//i.test(v)){e.preventDefault();$('#tSearch').click()}});
 /* voorbeeld van het logo: dezelfde volgorde als op de tegel (apple-touch-icon, favicon), anders letters */
 function prevLogo(u){const box=$('#tPrev'),i=box.querySelector('i'),sp=box.querySelector('span');box.hidden=!u;if(!u)return;
  const srcs=icoSrcs({url:u});let k=0;const letters=()=>{i.textContent=(hostName(u)[0]||'?')};
  sp.textContent=host(u);i.textContent='';
- const tryNext=()=>{if(k>=srcs.length){letters();sp.textContent=host(u)+' · geen logo gevonden, Signpost zoekt verder na het opslaan';return}
+ const tryNext=()=>{if(k>=srcs.length){letters();sp.textContent=host(u)+' · geen logo gevonden, Linkwijzer zoekt verder na het opslaan';return}
   const im=new Image();im.referrerPolicy='no-referrer';im.alt='';const want=u;
   im.onload=()=>{if($('#tPrev').dataset.u!==want)return;if(im.naturalWidth<16){k++;tryNext();return}i.textContent='';i.append(im)};
   im.onerror=()=>{if($('#tPrev').dataset.u!==want)return;k++;tryNext()};im.src=srcs[k]};
@@ -740,13 +740,13 @@ function fillFrom(pre){$('#tUrl').value=pre.url||'';const u=normUrl(pre.url||'')
  const d=(pre.desc||t.desc||'').replace(/\s+/g,' ').trim();if(d){$('#tDesc').value=d.length>120?d.slice(0,117).replace(/\s+\S*$/,'')+'…':d;descAuto=true}
  urlChanged()}
 /* Zoeken: Google in een nieuw tabblad (op Android in Chrome). De groep wordt een uur onthouden,
-   zodat een pagina die je daarna via Delen → Signpost terugstuurt in die groep komt. */
+   zodat een pagina die je daarna via Delen → Linkwijzer terugstuurt in die groep komt. */
 const LSA='startpagina-addto';
 $('#tSearch').onclick=()=>{const q=$('#tUrl').value.trim();if(!q){$('#tErr').textContent='Typ eerst waar je naar zoekt, bijvoorbeeld buienradar.';$('#tUrl').focus();return}
  const url='https://www.google.com/search?q='+encodeURIComponent(q);lsSet(LSA,JSON.stringify({g:theme().id,t:Date.now()}));
  const i=isAndroid&&isApp()?chromeIntent(url):null;if(i)location.href=i;else window.open(url,'_blank','noopener');
  $('#tErr').textContent='';const h=$('#tSearchHint');h.hidden=false;
- h.innerHTML=isAndroid?'De pagina gevonden? Kies in Chrome <b>Delen</b> → <b>Signpost</b>. Of kopieer het adres en kies hier <b>Plakken</b>.':'De pagina gevonden? Klik in je bladwijzerbalk op <b>+ Signpost</b> (zie <i>Sneller toevoegen</i> hieronder). Of kopieer het adres uit de adresbalk en kies hier <b>Plakken</b>.'};
+ h.innerHTML=isAndroid?'De pagina gevonden? Kies in Chrome <b>Delen</b> → <b>Linkwijzer</b>. Of kopieer het adres en kies hier <b>Plakken</b>.':'De pagina gevonden? Klik in je bladwijzerbalk op <b>+ Linkwijzer</b> (zie <i>Sneller toevoegen</i> hieronder). Of kopieer het adres uit de adresbalk en kies hier <b>Plakken</b>.'};
 $('#tPaste').onclick=async()=>{try{const t=(await navigator.clipboard.readText()).trim();const m=t.match(/https?:\/\/\S+/);
   if(!m&&!isAddr(t)){$('#tErr').textContent='In het klembord staat geen webadres. Kopieer eerst het adres van de pagina.';return}
   $('#tErr').textContent='';$('#tSearchHint').hidden=true;fillFrom({url:m?m[0]:t,title:m?t.replace(m[0],'').trim():''})}
@@ -890,7 +890,7 @@ $('#grid').addEventListener('drop',e=>{if(!dragId)return;const sec=e.target.clos
 
 $('#ver').textContent='Versie '+APP_VERSION;
 render();toHash();showStatus();loadRemote();loadThema();
-/* Delen → Signpost (Android, share_target in manifest.json) of de bladwijzer "+ Signpost" geven ?url=&title=(&text=&desc=) mee */
+/* Delen → Linkwijzer (Android, share_target in manifest.json) of de bladwijzer "+ Linkwijzer" geven ?url=&title=(&text=&desc=) mee */
 {const q=new URLSearchParams(location.search);if(q.has('url')||q.has('text')||q.has('title')){
  const all=['url','text','title'].map(k=>q.get(k)||'').join(' '),m=all.match(/https?:\/\/[^\s"<>]+/);
  const title=(q.get('title')||(q.get('text')||'').replace(m?m[0]:'','')).trim();

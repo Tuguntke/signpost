@@ -1,7 +1,7 @@
 {
-  "name": "Signpost",
-  "short_name": "Signpost",
-  "description": "Signpost: persoonlijke startpagina met tegels in groepen, zonder reclame.",
+  "name": "Linkwijzer",
+  "short_name": "Linkwijzer",
+  "description": "Linkwijzer: persoonlijke startpagina met tegels in groepen, zonder reclame.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

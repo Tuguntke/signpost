@@ -1,9 +1,9 @@
-# Signpost
+# Linkwijzer
 
-Signpost is een persoonlijke startpagina met tegels in groepen, vergelijkbaar met Symbaloo, maar zonder reclame, zonder account en zonder trackers. Het is één HTML-bestand en draait op GitHub Pages.
+Linkwijzer is een persoonlijke startpagina met tegels in groepen, vergelijkbaar met Symbaloo, maar zonder reclame, zonder account en zonder trackers. Het is één HTML-bestand en draait op GitHub Pages.
 
-- **Live pagina**: `https://tuguntke.github.io/signpost/` (werkt pas als GitHub Pages aanstaat, zie hieronder)
-- **Repo (broncode)**: `https://github.com/Tuguntke/signpost`. Dit is níet de pagina zelf.
+- **Live pagina**: `https://tuguntke.github.io/linkwijzer/` (werkt pas als GitHub Pages aanstaat, zie hieronder)
+- **Repo (broncode)**: `https://github.com/Tuguntke/linkwijzer`. Dit is níet de pagina zelf.
 
 ## Wat het doet
 
@@ -21,20 +21,20 @@ Een link mag ook met `http://` beginnen (voor een router of een oude site zonder
 
 ### Lokale tegels (alleen op dit apparaat)
 
-Gewone inlogpagina's (bank, verzekering, NAS en dergelijke) mogen in `links.json`: zonder inloggen geven ze geen toegang. Links die zelf toegang geven (met een toegangscode, token of deelsleutel) of die je om een andere reden niet openbaar wilt hebben, staan **niet** in `links.json`, maar in een apart bestand dat je zelf bewaart (`Signpost lokale tegels.json`). Zet het op elk apparaat via **Bewerken → Lokale tegels → Bestand kiezen → Opslaan**. Daarna verschijnen die tegels gewoon in hun tabblad en groep, met een oranje stip. Ze gaan nooit naar GitHub en zitten niet in de Back-up. Wijzigen of wissen doe je in hetzelfde venster. Rechtsklik op een lokale tegel opent dus niet het tegelvenster.
+Gewone inlogpagina's (bank, verzekering, NAS en dergelijke) mogen in `links.json`: zonder inloggen geven ze geen toegang. Links die zelf toegang geven (met een toegangscode, token of deelsleutel) of die je om een andere reden niet openbaar wilt hebben, staan **niet** in `links.json`, maar in een apart bestand dat je zelf bewaart (`Linkwijzer lokale tegels.json`). Zet het op elk apparaat via **Bewerken → Lokale tegels → Bestand kiezen → Opslaan**. Daarna verschijnen die tegels gewoon in hun tabblad en groep, met een oranje stip. Ze gaan nooit naar GitHub en zitten niet in de Back-up. Wijzigen of wissen doe je in hetzelfde venster. Rechtsklik op een lokale tegel opent dus niet het tegelvenster.
 
 ### Link toevoegen
 
 1. Klik op het lege vakje van een groep.
 2. Typ een **adres** (bijvoorbeeld `buienradar.nl`) of een **zoekwoord** (bijvoorbeeld `buienradar`). Bij een zoekwoord opent **Zoeken** (of Enter) Google in een nieuw tabblad; op Android in de Chrome-app. Heb je het adres al gekopieerd, kies dan **Plakken**.
-3. Signpost vult de naam in (uit het adres, of uit de paginatitel) en laat zien welk logo het vindt.
+3. Linkwijzer vult de naam in (uit het adres, of uit de paginatitel) en laat zien welk logo het vindt.
 4. Controleer naam en korte beschrijving en kies **Opslaan**.
 
 **Vanaf de pagina zelf** gaat het sneller, en dan komen naam en beschrijving van de pagina:
-- **Android** (Signpost als app geïnstalleerd): open de pagina in Chrome → **Delen** → **Signpost**. Heb je net in Signpost op *Zoeken* gedrukt, dan komt de tegel in die groep (een uur lang onthouden); anders in de groep die open stond.
-- **Computer**: sleep in het toevoegvenster onder *Sneller toevoegen vanaf een website* de knop **+ Signpost** naar je bladwijzerbalk. Klik erop als je op een pagina bent die je wilt toevoegen. De titel en de omschrijving (`<meta name="description">`) van de pagina gaan mee.
+- **Android** (Linkwijzer als app geïnstalleerd): open de pagina in Chrome → **Delen** → **Linkwijzer**. Heb je net in Linkwijzer op *Zoeken* gedrukt, dan komt de tegel in die groep (een uur lang onthouden); anders in de groep die open stond.
+- **Computer**: sleep in het toevoegvenster onder *Sneller toevoegen vanaf een website* de knop **+ Linkwijzer** naar je bladwijzerbalk. Klik erop als je op een pagina bent die je wilt toevoegen. De titel en de omschrijving (`<meta name="description">`) van de pagina gaan mee.
 
-Signpost zelf kan de inhoud van andere sites niet lezen: browsers blokkeren dat (CORS), en een zoek- of metadatadienst zou je links te zien krijgen of een sleutel vragen. Laat je de beschrijving leeg, dan vult de workflow *Logo's zoeken* hem aan met de omschrijving van de site zodra de tegel op GitHub staat (zie *Logo's*).
+Linkwijzer zelf kan de inhoud van andere sites niet lezen: browsers blokkeren dat (CORS), en een zoek- of metadatadienst zou je links te zien krijgen of een sleutel vragen. Laat je de beschrijving leeg, dan vult de workflow *Logo's zoeken* hem aan met de omschrijving van de site zodra de tegel op GitHub staat (zie *Logo's*).
 
 ### Logo's
 
@@ -48,37 +48,37 @@ Voor tegels zonder eigen logo haalt de pagina in de tussentijd het logo rechtstr
 
 - Het bestand **`links.json`** in deze repo is de gedeelde versie. Elk apparaat dat de pagina opent, laadt dit bestand.
 - Een wijziging die je in de pagina maakt, staat eerst **alleen op dat apparaat** (in de browser, `localStorage`). Onderaan zie je dan *Je wijzigingen staan alleen op dit apparaat*.
-- **Automatisch opslaan (aanbevolen)**: geef elk apparaat één keer een GitHub-sleutel via **Bewerken → Automatisch opslaan**. Daarna gaat elke wijziging na anderhalve seconde vanzelf naar `links.json` (een commit op `main`), en leest dat apparaat `links.json` rechtstreeks via de GitHub-API, dus zonder de vertraging van GitHub Pages. Maak de sleutel op github.com → *Settings → Developer settings → Fine-grained tokens* (of de link in het venster): alleen repo `signpost`, alleen **Contents: Read and write**, met een vervaldatum. Maak hem op de telefoon zelf aan, dan hoef je niets tussen apparaten over te zetten. Zijn op twee apparaten tegelijk wijzigingen gemaakt, dan vraagt de pagina welke versie je wilt houden. Een verlopen of ingetrokken sleutel wordt gemeld; de pagina valt dan terug op `links.json` van GitHub Pages. **Ontkoppelen** wist de sleutel uit de browser; intrekken doe je op GitHub.
+- **Automatisch opslaan (aanbevolen)**: geef elk apparaat één keer een GitHub-sleutel via **Bewerken → Automatisch opslaan**. Daarna gaat elke wijziging na anderhalve seconde vanzelf naar `links.json` (een commit op `main`), en leest dat apparaat `links.json` rechtstreeks via de GitHub-API, dus zonder de vertraging van GitHub Pages. Maak de sleutel op github.com → *Settings → Developer settings → Fine-grained tokens* (of de link in het venster): alleen repo `linkwijzer`, alleen **Contents: Read and write**, met een vervaldatum. Maak hem op de telefoon zelf aan, dan hoef je niets tussen apparaten over te zetten. Zijn op twee apparaten tegelijk wijzigingen gemaakt, dan vraagt de pagina welke versie je wilt houden. Een verlopen of ingetrokken sleutel wordt gemeld; de pagina valt dan terug op `links.json` van GitHub Pages. **Ontkoppelen** wist de sleutel uit de browser; intrekken doe je op GitHub.
 - Zonder sleutel: kies **Op al je apparaten zetten** → **Kopiëren** → open `links.json` op GitHub (potloodje, ingelogd) → selecteer alles, plak en kies **Commit changes**. Na een paar minuten is de nieuwe versie overal te zien.
 - Je kunt `links.json` ook rechtstreeks op GitHub bewerken. Apparaten zonder eigen lokale wijzigingen nemen de nieuwe versie vanzelf over.
 - Heeft een apparaat eigen wijzigingen terwijl `links.json` intussen is veranderd, dan meldt de pagina dat. Je kiest dan zelf: jouw versie op GitHub zetten, of **Gebruik versie van GitHub**.
 - **Back-up** (onder Bewerken) geeft al je tegels als tekst om te kopiëren of terug te zetten. Daarmee neem je ook tegels over uit de eerdere versie op claude.ai.
 
-**Privacy**: de pagina zelf stuurt niets naar een server (behalve, als je automatisch opslaan aanzet, je tegels en de sleutel naar api.github.com) en laadt geen lettertypen of scripts van andere sites. Voor de logo's vraagt de browser bij elke site in je lijst één afbeelding op, zonder te vermelden waar het verzoek vandaan komt (no-referrer). Die site ziet dan wel je IP-adres. Ook bij het openen van een tegel geeft de pagina niet mee dat je van Signpost komt (geen *referrer*); dat voorkomt ook dat een inlogpagina je terugstuurt naar Signpost in plaats van naar de site zelf. Wel zijn de repo en `links.json` openbaar: iedereen kan je tegels lezen. Zet er dus geen geheime links in (bijvoorbeeld links met een toegangscode).
+**Privacy**: de pagina zelf stuurt niets naar een server (behalve, als je automatisch opslaan aanzet, je tegels en de sleutel naar api.github.com) en laadt geen lettertypen of scripts van andere sites. Voor de logo's vraagt de browser bij elke site in je lijst één afbeelding op, zonder te vermelden waar het verzoek vandaan komt (no-referrer). Die site ziet dan wel je IP-adres. Ook bij het openen van een tegel geeft de pagina niet mee dat je van Linkwijzer komt (geen *referrer*); dat voorkomt ook dat een inlogpagina je terugstuurt naar Linkwijzer in plaats van naar de site zelf. Wel zijn de repo en `links.json` openbaar: iedereen kan je tegels lezen. Zet er dus geen geheime links in (bijvoorbeeld links met een toegangscode).
 
 ## GitHub Pages aanzetten (eenmalig)
 
-1. Ga naar `https://github.com/Tuguntke/signpost` → **Settings** → **Pages**.
+1. Ga naar `https://github.com/Tuguntke/linkwijzer` → **Settings** → **Pages**.
 2. Kies bij *Build and deployment* → *Source*: **Deploy from a branch**, branch **main**, map **/ (root)** en klik op **Save**.
-3. Na een à twee minuten staat de pagina op `https://tuguntke.github.io/signpost/`.
+3. Na een à twee minuten staat de pagina op `https://tuguntke.github.io/linkwijzer/`.
 
 De repo is openbaar, want GitHub Pages werkt bij een gratis GitHub-account alleen voor openbare repo's.
 
 ## Instellen als startpagina in Chrome
 
-**Instellingen** → **Bij opstarten** → **Specifieke pagina of reeks pagina's openen** → **Een nieuwe pagina toevoegen** → `https://tuguntke.github.io/signpost/`.
-Naar een tabblad of groep springen kan met de naam achter een `#`, bijvoorbeeld `…/signpost/#hva` of `…/signpost/#ai-assistenten`.
+**Instellingen** → **Bij opstarten** → **Specifieke pagina of reeks pagina's openen** → **Een nieuwe pagina toevoegen** → `https://tuguntke.github.io/linkwijzer/`.
+Naar een tabblad of groep springen kan met de naam achter een `#`, bijvoorbeeld `…/linkwijzer/#hva` of `…/linkwijzer/#ai-assistenten`.
 
 ## Op je telefoon installeren
 
-- **Android (Chrome)**: open de pagina → menu (⋮) → **Toevoegen aan startscherm** of **App installeren**. Als app opent een tegel de site in de gewone Chrome-app, niet in het venster van Signpost (behalve adressen met een `#` erin). En Signpost staat dan in het menu **Delen** van Chrome, om een pagina als tegel toe te voegen.
+- **Android (Chrome)**: open de pagina → menu (⋮) → **Toevoegen aan startscherm** of **App installeren**. Als app opent een tegel de site in de gewone Chrome-app, niet in het venster van Linkwijzer (behalve adressen met een `#` erin). En Linkwijzer staat dan in het menu **Delen** van Chrome, om een pagina als tegel toe te voegen.
 - **iPhone (Safari)**: open de pagina → deelknop → **Zet op beginscherm**.
 
 ## Beperkingen
 
 - Niet elke site heeft een logo op de standaardplek. Dan staan er letters, of je vult zelf een logo-adres in.
 - Logo's worden niet offline bewaard door de pagina, alleen door de gewone browsercache.
-- Zonder GitHub-sleutel gaat synchroniseren met kopiëren en plakken. Met sleutel automatisch, maar de sleutel geeft schrijfrechten op de hele repo `signpost` (GitHub kan het niet tot één bestand beperken). Wie de sleutel uit je browser haalt, kan dus ook `index.html` wijzigen. Gebruik daarom alleen *Contents* en een vervaldatum, en trek een sleutel in als een apparaat kwijt is.
+- Zonder GitHub-sleutel gaat synchroniseren met kopiëren en plakken. Met sleutel automatisch, maar de sleutel geeft schrijfrechten op de hele repo `linkwijzer` (GitHub kan het niet tot één bestand beperken). Wie de sleutel uit je browser haalt, kan dus ook `index.html` wijzigen. Gebruik daarom alleen *Contents* en een vervaldatum, en trek een sleutel in als een apparaat kwijt is.
 - Lokale tegels worden niet gesynchroniseerd: die gaan nooit naar GitHub.
 - Na een commit duurt het een paar minuten voordat GitHub Pages de nieuwe `links.json` toont.
 
@@ -94,9 +94,9 @@ Eén `index.html` met inline CSS en JavaScript, zonder bouwstap of externe bibli
 
 ## Huisstijl
 
-Signpost volgt sinds 1.10.0 de huisstijl die je in **MemoMax** kiest (Instellingen → Vormgeving): kleuren, letters, hoeken, schaduw, het matglas en het achtergrondmotief van een eigen huisstijl. Kies je in MemoMax een andere huisstijl, dan verandert Signpost mee.
+Linkwijzer volgt sinds 1.10.0 de huisstijl die je in **MemoMax** kiest (Instellingen → Vormgeving): kleuren, letters, hoeken, schaduw, het matglas en het achtergrondmotief van een eigen huisstijl. Kies je in MemoMax een andere huisstijl, dan verandert Linkwijzer mee.
 
-Zo werkt het: MemoMax schrijft de gekozen huisstijl in `thema.json` in deze repo (met de GitHub-sleutel van MemoMax, die daarvoor ook toegang tot deze repo moet hebben: *Contents* lezen en schrijven). Signpost leest `thema.json` bij het openen: met een GitHub-sleutel op het apparaat via de GitHub-API (meteen actueel), anders via GitHub Pages (na een paar minuten). De laatst bekende huisstijl blijft op het apparaat bewaard, zodat de pagina direct goed verschijnt en ook zonder verbinding werkt. Zonder `thema.json` geldt het standaardthema MemoMax: pastelverloop roze naar teal, diep teal (`#1F4E57`), terracotta (`#B4573A`) als actiekleur, Nunito, pilvormige knoppen en hoeken van 18 px.
+Zo werkt het: MemoMax schrijft de gekozen huisstijl in `thema.json` in deze repo (met de GitHub-sleutel van MemoMax, die daarvoor ook toegang tot deze repo moet hebben: *Contents* lezen en schrijven). Linkwijzer leest `thema.json` bij het openen: met een GitHub-sleutel op het apparaat via de GitHub-API (meteen actueel), anders via GitHub Pages (na een paar minuten). De laatst bekende huisstijl blijft op het apparaat bewaard, zodat de pagina direct goed verschijnt en ook zonder verbinding werkt. Zonder `thema.json` geldt het standaardthema MemoMax: pastelverloop roze naar teal, diep teal (`#1F4E57`), terracotta (`#B4573A`) als actiekleur, Nunito, pilvormige knoppen en hoeken van 18 px.
 
 Veiligheid: alleen bekende CSS-variabelen komen over, en waarden met `url(`, accolades, puntkomma's of `@` worden genegeerd. Het motief gaat door hetzelfde strenge filter als in MemoMax (alleen vormen, geen scripts, links of tekst) en wordt alleen als achtergrondafbeelding getoond. `thema.json` staat in een openbare repo; er staat alleen vormgeving in.
 
