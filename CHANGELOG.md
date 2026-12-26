@@ -1,5 +1,11 @@
 # Wijzigingen
 
+## 1.18.0 – 2026-12-26
+
+### Gewijzigd
+- **Signpost heet nu Linkwijzer**: in de kop, de teksten, het startscherm en het deelmenu van Android. Reden: er is een ICT-bedrijf voor het onderwijs dat Signpost heet, en de app wordt mogelijk met anderen gedeeld. Het logo en de bestandsnamen ervan (`signpost*.png`, `signpost.svg`) blijven, net als de sleutels in de browseropslag: tegels, lokale tegels en de GitHub-sleutel blijven dus bewaard.
+- Het adres wordt `https://tuguntke.github.io/linkwijzer/` zodra de repo is hernoemd. Het oude adres stuurt niet door. Installeer de app daarna opnieuw en sleep de bladwijzer *+ Linkwijzer* opnieuw naar de bladwijzerbalk (de oude verwijst naar het oude adres).
+
 ## 1.17.0 – 2026-12-25
 
 ### Gewijzigd
